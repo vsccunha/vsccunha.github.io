@@ -1,0 +1,771 @@
+@import "tailwindcss";
+
+/* Inter (body, labels, chrome) and Newsreader (headings H1–H6) are self-hosted
+ * (no external CDN). Variable woff2, latin subset, with font-display: swap so
+ * text paints immediately with the fallback and swaps in without blocking render.
+ * The page <head> preloads both files. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('fonts/inter-latin-var.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('fonts/newsreader-latin-var.woff2') format('woff2');
+}
+
+/* ===== Dark Mode Variant ===== */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ===== Theme: Auroalis =====
+ * Northern-lights identity for research / space / high-north narratives.
+ * Paper-white body wrapped by a pure-black Polar Night hero/footer.
+ * Aurora Violet (#6B2EC7) is the brand pull — pulled from the hero's
+ * blob--violet layer. Aurora Green (#54CC74) is the oxygen-emission
+ * band of the real aurora and lives only in the hero's blob--green.
+ * Two-family typography: Newsreader serif for headings, Inter for chrome.
+ */
+
+@theme {
+  --font-sans:    'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif:   'Newsreader', ui-serif, Georgia, 'Times New Roman', serif;
+  --font-mono:    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+
+  /* Nocturne palette */
+  --color-background:        #FFFFFF;
+  --color-surface:            #FFFFFF;
+  --color-surface-inverted:   #000000;
+  --color-foreground:         #171717;  /* primary ink for body/headlines */
+  --color-muted:              #F5F5F5;
+  --color-muted-foreground:   #737373;
+  --color-border:             #D4D4D4;
+  --color-border-subtle:      #E8E8E8;
+  --color-primary:            #6B2EC7;  /* Aurora Violet, from blob--violet */
+  --color-primary-hover:      #5928A8;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary:          #1E3A8A;  /* aurora dark blue, decorative only */
+  --color-tertiary:           #B8187A;  /* aurora magenta, decorative only */
+  --color-accent:             #6B2EC7;
+  --color-accent-foreground:  #FFFFFF;
+  --color-text-on-inverted:   #FFFFFF;
+
+  /* Hero shader glow palette — the auroral spectrum.
+   * Order matches the real aurora borealis from horizon to high altitude:
+   * navy → arctic blue → oxygen green → violet → high-altitude magenta. */
+  --color-aurora-dark:    #0a1a4a;
+  --color-aurora-mid:     #1e3a8a;
+  --color-aurora-green:   #54cc74;
+  --color-aurora-violet:  #6b2ec7;
+  --color-aurora-magenta: #b8187a;
+}
+
+/* ===== Dark Mode Overrides ===== */
+
+.dark {
+  --color-background:        #0A0A0A;
+  --color-surface:            #171717;
+  --color-foreground:         #FAFAFA;
+  --color-muted:              #171717;
+  --color-muted-foreground:   #A3A3A3;
+  --color-border:             #262626;
+  --color-primary:            #8B57E0;  /* lifted violet for dark mode contrast */
+  --color-primary-foreground: #FFFFFF;
+  --color-accent:             #8B57E0;
+  --color-accent-foreground:  #FFFFFF;
+}
+
+/* ===== Section vertical padding =====
+ * Single source of truth for the vertical breathing room inside every
+ * content panel (.content-panel, .content-panel--dark) and the flat
+ * Work section. The formula is a fixed base plus a viewport-height
+ * component, with a hard minimum so small screens still look generous:
+ *
+ *   max( 96px ,  40px + 10vh )
+ *
+ * Resulting values:
+ *   600vh tall  →  max(96, 100)  =  100px
+ *   800vh tall  →  max(96, 120)  =  120px
+ *   1000vh tall →  max(96, 140)  =  140px
+ *   1200vh tall →  max(96, 160)  =  160px
+ *   1400vh tall →  max(96, 180)  =  180px
+ *
+ * On phones / short viewports the 96px floor keeps the panel readable;
+ * on tall desktops the panel breathes with the screen.
+ */
+:root {
+  --section-padding-y: max(96px, calc(40px + 10vh));
+}
+
+/* ===== Headings: Newsreader serif by default for H1–H6 =====
+ * The design uses the serif on every heading. Using a base
+ * rule here keeps markup clean — no per-element font class needed.
+ */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-feature-settings: 'ss01';
+  letter-spacing: -0.02em;
+}
+
+/* ===== Base Styles ===== */
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.625;
+  color: var(--color-foreground);
+  background-color: var(--color-background);
+  font-feature-settings: 'cv11', 'ss01';
+}
+
+/* ===== Section Variants ===== */
+
+.section-muted {
+  background-color: var(--color-muted);
+}
+
+.section-inverted {
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+
+/* ===== Scroll Animations ===== */
+
+[data-animate] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+[data-animate].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-animate="fade"] {
+  transform: none;
+}
+[data-animate="fade"].is-visible {
+  opacity: 1;
+}
+
+[data-animate="slide-left"] {
+  opacity: 0;
+  transform: translateX(-30px);
+}
+[data-animate="slide-left"].is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+[data-animate="slide-right"] {
+  opacity: 0;
+  transform: translateX(30px);
+}
+[data-animate="slide-right"].is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+[data-animate="scale"] {
+  opacity: 0;
+  transform: scale(0.95);
+}
+[data-animate="scale"].is-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Stagger delay utilities */
+[data-delay="1"] { transition-delay: 100ms; }
+[data-delay="2"] { transition-delay: 200ms; }
+[data-delay="3"] { transition-delay: 300ms; }
+[data-delay="4"] { transition-delay: 400ms; }
+[data-delay="5"] { transition-delay: 500ms; }
+
+/* JS-off fallback: elements visible when JS hasn't loaded */
+html:not(.js) [data-animate] {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  [data-animate] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  [data-delay="1"],
+  [data-delay="2"],
+  [data-delay="3"],
+  [data-delay="4"],
+  [data-delay="5"] {
+    transition-delay: 0ms !important;
+  }
+}
+
+/* ===== FAQ smooth open/close animation =====
+ * <details> default hides children with display:none when closed,
+ * which can't transition. Force the content wrapper to render even
+ * when closed (display: block) and animate its height. JS in main.js
+ * sets explicit pixel heights so height: 0 → auto can transition. */
+
+details.faq-item > .faq-content {
+  display: block;
+  height: 0;
+  overflow: hidden;
+  transition: height 350ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+details.faq-item[open] > .faq-content {
+  height: auto;
+}
+
+/* ===== Card Carousel ===== */
+
+.carousel {
+  scrollbar-width: none;
+}
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel:focus-visible {
+  outline: 2px solid var(--color-foreground);
+  outline-offset: 2px;
+  border-radius: 0.75rem;
+}
+
+/* ===== Image Placeholders ===== */
+
+.img-placeholder {
+  background-color: var(--color-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img-placeholder svg {
+  color: var(--color-muted-foreground);
+  opacity: 0.5;
+}
+
+/* ===== Aurora Hero — shader-style animated gradient blobs ===== */
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.blob--mid {
+  top: -20%;
+  right: -30%;
+  width: 120vw;
+  height: 70vh;
+  background: radial-gradient(ellipse 50% 50% at 50% 50%,
+    var(--color-aurora-mid) 0%,
+    rgba(30, 58, 138, 0.8)  25%,
+    rgba(30, 58, 138, 0.4)  50%,
+    rgba(30, 58, 138, 0.12) 72%,
+    rgba(30, 58, 138, 0)    88%);
+  animation: morph-mid 32s ease-in-out infinite;
+}
+
+.blob--dark {
+  top: 15%;
+  right: -10%;
+  width: 100vw;
+  height: 65vh;
+  background: radial-gradient(ellipse 55% 45% at 50% 50%,
+    var(--color-aurora-dark) 0%,
+    rgba(10, 26, 74, 0.85) 28%,
+    rgba(10, 26, 74, 0.4)  55%,
+    rgba(10, 26, 74, 0)    80%);
+  animation: morph-dark 40s ease-in-out infinite;
+  animation-delay: -10s;
+}
+
+.blob--accent {
+  top: 20%;
+  left: 15%;
+  width: 85vw;
+  height: 55vh;
+  background: radial-gradient(ellipse 55% 40% at 50% 50%,
+    rgba(100, 150, 230, 0.5) 0%,
+    rgba(75, 110, 200, 0.3)  30%,
+    rgba(50, 85, 165, 0.12)  60%,
+    rgba(0, 0, 0, 0)         85%);
+  animation: morph-accent 48s ease-in-out infinite;
+  animation-delay: -22s;
+}
+
+.blob--violet {
+  bottom: -15%;
+  right: -20%;
+  width: 110vw;
+  height: 70vh;
+  background: radial-gradient(ellipse 50% 50% at 50% 50%,
+    var(--color-aurora-violet) 0%,
+    rgba(107, 46, 199, 0.7)  25%,
+    rgba(107, 46, 199, 0.35) 50%,
+    rgba(107, 46, 199, 0.1)  72%,
+    rgba(107, 46, 199, 0)    88%);
+  animation: morph-violet 36s ease-in-out infinite;
+  animation-delay: -14s;
+}
+
+.blob--violet-2 {
+  top: 30%;
+  left: 10%;
+  width: 75vw;
+  height: 50vh;
+  background: radial-gradient(ellipse 55% 40% at 50% 50%,
+    rgba(140, 75, 220, 0.55) 0%,
+    rgba(107, 46, 199, 0.3)  35%,
+    rgba(80, 30, 160, 0.1)   62%,
+    rgba(0, 0, 0, 0)         85%);
+  animation: morph-violet-2 44s ease-in-out infinite;
+  animation-delay: -28s;
+}
+
+/* Aurora Green — the oxygen-emission glow.
+ * One blob only, sized and shaped like the other Aurora layers
+ * (~100vw × 65vh, classic 5-stop radial fade). Replaces the previous
+ * magenta layer's footprint so the hero composition stays balanced. */
+.blob--green {
+  top: 25%;
+  right: -10%;
+  width: 100vw;
+  height: 65vh;
+  background: radial-gradient(ellipse 50% 50% at 50% 50%,
+    rgba(61, 220, 151, 0.7)  0%,
+    rgba(61, 220, 151, 0.4)  25%,
+    rgba(61, 220, 151, 0.18) 50%,
+    rgba(61, 220, 151, 0.05) 72%,
+    rgba(61, 220, 151, 0)    88%);
+  animation: morph-green 42s ease-in-out infinite;
+  animation-delay: -18s;
+}
+
+.blob--shadow {
+  top: -15%;
+  left: -25%;
+  width: 95vw;
+  height: 75vh;
+  background: radial-gradient(ellipse 45% 55% at 50% 50%,
+    #000 0%,
+    rgba(0, 0, 0, 0.92) 30%,
+    rgba(0, 0, 0, 0.7)  55%,
+    rgba(0, 0, 0, 0.25) 75%,
+    rgba(0, 0, 0, 0)    88%);
+  animation: morph-shadow 38s ease-in-out infinite;
+  animation-delay: -12s;
+}
+
+.blob--shadow-2 {
+  bottom: -10%;
+  left: -10%;
+  width: 75vw;
+  height: 55vh;
+  background: radial-gradient(ellipse 55% 45% at 50% 50%,
+    rgba(0, 0, 0, 0.88) 0%,
+    rgba(0, 0, 0, 0.6)  32%,
+    rgba(0, 0, 0, 0.2)  60%,
+    rgba(0, 0, 0, 0)    82%);
+  animation: morph-shadow-2 46s ease-in-out infinite;
+  animation-delay: -25s;
+}
+
+/* Hero glass panel — a single frosted reading surface sized to the
+ * content container (1200px max). Centered with left/right auto, full
+ * vertical bleed of the hero. On screens wider than 1200px the aurora
+ * blobs read past the panel on either side. Painted above the blobs
+ * (DOM order) and below the content (z-10), so the headline + CTA
+ * stay crisp while the moving gradients soften behind them. */
+.hero-glass-panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin-left: auto;
+  margin-right: auto;
+  /* 1200px content + 48px breathing room on each side by default; on
+   * wide screens the breathing room grows so the glass column doesn't
+   * feel cramped against an otherwise-vast aurora. The panel narrows
+   * to viewport width on smaller screens via the section's px-8. */
+  max-width: calc(1200px + 96px);
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(3, 7, 18, 0.65) 0%,
+    rgba(3, 7, 18, 0.45) 100%
+  );
+  backdrop-filter: blur(16px) saturate(120%);
+  -webkit-backdrop-filter: blur(16px) saturate(120%);
+  /* Hairline vertical edges — white at 20% opacity. Top and bottom
+   * are intentionally left bare so the panel reads as a glass column
+   * the page passes through, not a framed card. */
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Larger screens get progressively more breathing room around the
+ * glass so the aurora has more room to read at the edges. */
+@media (min-width: 1440px) {
+  .hero-glass-panel { max-width: calc(1200px + 240px); }   /* 120px each side */
+}
+@media (min-width: 1800px) {
+  .hero-glass-panel { max-width: calc(1200px + 400px); }   /* 200px each side */
+}
+
+/* Content panel — the white "paper" version of the glass panel.
+ * Same horizontal sizing rules as .hero-glass-panel (so a content
+ * section reads as a peer of the hero in width and breathing room),
+ * but flat white on the gray content canvas. No backdrop-filter, no
+ * tint — just a plain white card.
+ *
+ * Internal vertical padding gives the content room to breathe within
+ * the panel; horizontal padding is handled by the inner mx-auto
+ * max-w-[1200px] wrapper, so the 1200px content has the same 48/120/
+ * 200px responsive breathing room inside the panel that it has inside
+ * the hero glass.
+ */
+.content-panel {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: calc(1200px + 96px);
+  background: var(--color-surface);
+  padding-top: var(--section-padding-y);
+  padding-bottom: var(--section-padding-y);
+  /* Hairline borders on left, right, and bottom only — slightly darker
+   * than the surrounding stone-100 canvas so the panel reads as a
+   * defined card. Top is intentionally bare so the panel meets the
+   * hero/preceding section without a hard line. */
+  border-left: 1px solid #E7E5E4;
+  border-right: 1px solid #E7E5E4;
+  border-bottom: 1px solid #E7E5E4;
+}
+
+/* Modifier: panel sits flush at its BOTTOM (against the next dark
+ * surface or another panel) instead of at its top. Flips the open
+ * edge from top to bottom. Use on the contact panel, where the
+ * footer panel sits directly underneath. */
+.content-panel--bottom-flush {
+  border-top: 1px solid #E7E5E4;
+  border-bottom: 0;
+}
+
+/* Modifier: dark variant of .content-panel — same geometry as the
+ * white card but dark stone fill with light text and white-low-
+ * opacity hairlines (matching the footer panel's edge treatment).
+ * Used for the FAQ section so it reads as a dark moment in the
+ * gray content area. */
+.content-panel--dark {
+  background: #1C1917;
+  color: #FAFAFA;
+  border-left-color: rgba(255, 255, 255, 0.2);
+  border-right-color: rgba(255, 255, 255, 0.2);
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Card wave — colored top half of a featured-study card.
+ * Each card carries an inline SVG background composed of a base
+ * gradient plus two rising wavy bands of color drawn from the hero
+ * blob palette (navy, arctic blue, violet, aurora green). The waves
+ * are color-on-color — there are no white voids exposed. Three
+ * variants below give each card its own emission signature. */
+.card-wave {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Each variant carries a base linear gradient + blurred wavy color
+ * bands + a soft top-edge shine + a fractal-noise grain layer, all
+ * baked into a single inline SVG. Aurora green (#54CC74) is present
+ * in every variant as a clearly visible wave. */
+
+/* Variant 1 — Violet on navy with a prominent green wave. */
+.card-wave--violet {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 240' preserveAspectRatio='none'><defs><linearGradient id='vA' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%230A1A4A'/><stop offset='1' stop-color='%232A1B5A'/></linearGradient><filter id='vB'><feGaussianBlur stdDeviation='8'/></filter><filter id='vBig' x='-200' y='-200' width='800' height='800' filterUnits='userSpaceOnUse'><feGaussianBlur stdDeviation='55'/></filter><filter id='vG'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.7 0'/></filter></defs><rect width='400' height='240' fill='url(%23vA)'/><ellipse cx='30' cy='10' rx='240' ry='180' fill='%231E3A8A' fill-opacity='0.85' filter='url(%23vBig)'/><g filter='url(%23vB)'><path d='M0,80 Q100,50 200,85 T400,80 L400,240 L0,240 Z' fill='%236B2EC7' fill-opacity='0.6'/><path d='M0,135 Q90,100 180,140 T400,130 L400,240 L0,240 Z' fill='%233DDC97' fill-opacity='0.55'/><path d='M0,185 Q110,210 200,180 T400,185 L400,240 L0,240 Z' fill='%236B2EC7' fill-opacity='0.4'/></g><ellipse cx='340' cy='200' rx='90' ry='30' fill='%233DDC97' fill-opacity='0.18' filter='url(%23vB)'/><rect width='400' height='240' filter='url(%23vG)' opacity='0.16'/></svg>");
+}
+
+/* Variant 2 — Aurora green dominant over a teal-tinted base. */
+.card-wave--green {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 240' preserveAspectRatio='none'><defs><linearGradient id='gA' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%230A1A4A'/><stop offset='1' stop-color='%231A3F5A'/></linearGradient><filter id='gB'><feGaussianBlur stdDeviation='8'/></filter><filter id='gG'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.7 0'/></filter></defs><rect width='400' height='240' fill='url(%23gA)'/><g filter='url(%23gB)'><path d='M0,90 Q150,55 200,95 T400,85 L400,240 L0,240 Z' fill='%233DDC97' fill-opacity='0.6'/><path d='M0,150 Q120,180 200,145 T400,155 L400,240 L0,240 Z' fill='%231E3A8A' fill-opacity='0.55'/><path d='M0,200 Q120,170 200,205 T400,200 L400,240 L0,240 Z' fill='%233DDC97' fill-opacity='0.4'/></g><ellipse cx='160' cy='10' rx='200' ry='60' fill='white' fill-opacity='0.14'/><ellipse cx='80' cy='195' rx='100' ry='35' fill='%233DDC97' fill-opacity='0.22' filter='url(%23gB)'/><rect width='400' height='240' filter='url(%23gG)' opacity='0.16'/></svg>");
+}
+
+/* Variant 3 — Arctic blue with a green wave through the middle. */
+.card-wave--blue {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 240' preserveAspectRatio='none'><defs><linearGradient id='bA' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%230A1A4A'/><stop offset='1' stop-color='%233D2860'/></linearGradient><filter id='bB'><feGaussianBlur stdDeviation='8'/></filter><filter id='bBig' x='-200' y='-200' width='800' height='800' filterUnits='userSpaceOnUse'><feGaussianBlur stdDeviation='55'/></filter><filter id='bG'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.7 0'/></filter></defs><rect width='400' height='240' fill='url(%23bA)'/><ellipse cx='30' cy='10' rx='240' ry='180' fill='%231E3A8A' fill-opacity='0.9' filter='url(%23bBig)'/><g filter='url(%23bB)'><path d='M0,90 Q120,115 200,80 T400,90 L400,240 L0,240 Z' fill='%231E3A8A' fill-opacity='0.7'/><path d='M0,145 Q110,115 200,150 T400,140 L400,240 L0,240 Z' fill='%233DDC97' fill-opacity='0.55'/><path d='M0,200 Q130,225 200,195 T400,205 L400,240 L0,240 Z' fill='%236B2EC7' fill-opacity='0.5'/></g><ellipse cx='320' cy='160' rx='110' ry='40' fill='%233DDC97' fill-opacity='0.2' filter='url(%23bB)'/><rect width='400' height='240' filter='url(%23bG)' opacity='0.16'/></svg>");
+}
+
+@media (min-width: 1440px) {
+  .content-panel { max-width: calc(1200px + 240px); }
+}
+@media (min-width: 1800px) {
+  .content-panel { max-width: calc(1200px + 400px); }
+}
+
+/* Footer panel — the dark counterpart to .content-panel.
+ * Same horizontal sizing (1200 + 96/240/400 responsive), same internal
+ * vertical padding, same centered geometry. Background is the same
+ * polar-night dark (#1C1917) the hero uses, so the page is bookended
+ * by matching dark surfaces. Border is a single 1px hairline on all
+ * four sides at #292524 — barely visible against the dark fill, but
+ * just enough to define the panel's edges against the surrounding
+ * gray canvas. White text inside.
+ */
+.footer-panel {
+  position: relative;
+  overflow: hidden;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: calc(1200px + 96px);
+  /* White at 2.5% over the black outer footer — barely there. The
+   * 0.2-white vertical hairlines + the halo above carry the panel's
+   * definition; the fill itself is just the faintest cool lift. */
+  background: rgba(255, 255, 255, 0.025);
+  color: #FAFAFA;
+  padding-top: 144px;
+  padding-bottom: 144px;
+  /* Three-sided hairlines: left, right, bottom. Top is bare so the
+   * footer panel sits flush against the contact panel above and the
+   * seam between them carries no visible border. The vertical edges
+   * use the same rgba(255,255,255,0.2) the hero glass panel uses;
+   * the bottom edge picks up the same weight to close the page. */
+  border-left:   1px solid rgba(255, 255, 255, 0.2);
+  border-right:  1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Halbkreisförmiger Aurora-Halo — sits at the top of the footer panel,
+ * with its centre anchored above the panel edge so only the bottom half
+ * of the elliptical glow is visible. Reuses the hero blob palette
+ * (navy / arctic blue / violet / aurora green) so the page closes with
+ * an echo of the polar-sky shader at the top. */
+.footer-halo {
+  position: absolute;
+  top: -240px;
+  left: 50%;
+  width: 1200px;
+  max-width: 110%;
+  height: 480px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.5;
+  background:
+    radial-gradient(circle at 22% 50%, rgba(30, 58, 138, 0.65)  0%, transparent 50%),
+    radial-gradient(circle at 48% 62%, rgba(107, 46, 199, 0.6)  0%, transparent 52%),
+    radial-gradient(circle at 75% 48%, rgba(61, 220, 151, 0.5)  0%, transparent 52%),
+    radial-gradient(circle at 50% 30%, rgba(10, 26, 74, 0.5)    0%, transparent 60%);
+  filter: blur(60px);
+}
+
+@media (min-width: 1440px) {
+  .footer-panel { max-width: calc(1200px + 240px); }
+}
+@media (min-width: 1800px) {
+  .footer-panel { max-width: calc(1200px + 400px); }
+}
+
+/* Subtle SVG-noise grain overlay — keeps the gradients from looking plasticky */
+.hero-grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.05;
+  pointer-events: none;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+
+/* Big rotation ranges + x/y translation + 0.75–1.4 scale variation for a liquid feel */
+@keyframes morph-mid {
+  0%   { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+  20%  { transform: translate(-12vw, 6vh)  scale(1.2)  rotate(25deg); }
+  45%  { transform: translate(-5vw, -8vh)  scale(0.9)  rotate(-15deg); }
+  70%  { transform: translate(-18vw, 4vh)  scale(1.15) rotate(45deg); }
+  100% { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+}
+
+@keyframes morph-dark {
+  0%   { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+  25%  { transform: translate(-15vw, 10vh) scale(1.25) rotate(-35deg); }
+  55%  { transform: translate(8vw, -6vh)   scale(0.85) rotate(20deg); }
+  80%  { transform: translate(-6vw, 8vh)   scale(1.1)  rotate(-50deg); }
+  100% { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+}
+
+@keyframes morph-accent {
+  0%   { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+  22%  { transform: translate(18vw, -10vh) scale(1.3)  rotate(40deg); }
+  50%  { transform: translate(-8vw, 12vh)  scale(0.8)  rotate(-30deg); }
+  78%  { transform: translate(10vw, -4vh)  scale(1.15) rotate(60deg); }
+  100% { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+}
+
+@keyframes morph-violet {
+  0%   { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+  20%  { transform: translate(-8vw, -10vh) scale(1.2)  rotate(-28deg); }
+  50%  { transform: translate(6vw, 6vh)    scale(0.9)  rotate(35deg); }
+  75%  { transform: translate(-4vw, -4vh)  scale(1.1)  rotate(-45deg); }
+  100% { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+}
+
+@keyframes morph-violet-2 {
+  0%   { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+  30%  { transform: translate(12vw, 8vh)   scale(1.25) rotate(-55deg); }
+  60%  { transform: translate(-10vw, -6vh) scale(0.85) rotate(30deg); }
+  85%  { transform: translate(8vw, 4vh)    scale(1.1)  rotate(-20deg); }
+  100% { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+}
+
+@keyframes morph-green {
+  0%   { transform: translate(0, 0)       scale(1)    rotate(0deg); }
+  25%  { transform: translate(-6vw, 10vh) scale(1.2)  rotate(45deg); }
+  55%  { transform: translate(8vw, -6vh)  scale(0.8)  rotate(-35deg); }
+  80%  { transform: translate(-4vw, 4vh)  scale(1.1)  rotate(20deg); }
+  100% { transform: translate(0, 0)       scale(1)    rotate(0deg); }
+}
+
+@keyframes morph-shadow {
+  0%   { transform: translate(0, 0)       scale(1)    rotate(0deg); }
+  25%  { transform: translate(10vw, -6vh) scale(1.2)  rotate(-40deg); }
+  55%  { transform: translate(-6vw, 8vh)  scale(0.9)  rotate(30deg); }
+  80%  { transform: translate(14vw, 2vh)  scale(1.15) rotate(-55deg); }
+  100% { transform: translate(0, 0)       scale(1)    rotate(0deg); }
+}
+
+@keyframes morph-shadow-2 {
+  0%   { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+  30%  { transform: translate(-12vw, 10vh) scale(1.3)  rotate(45deg); }
+  65%  { transform: translate(8vw, -6vh)   scale(0.85) rotate(-35deg); }
+  100% { transform: translate(0, 0)        scale(1)    rotate(0deg); }
+}
+
+/* Freeze the shader motion for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .blob {
+    animation: none !important;
+  }
+}
+
+/* ===== Smooth in-page scrolling for nav jump links ===== */
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ===== Popover / modal =====
+ * A single reusable overlay opened by footer links. The page behind
+ * stays visible but blurred so focus shifts clearly to the card. Fade
+ * + lift timings mirror the [data-animate] reveal (0.6s ease-out) and
+ * the FAQ height transition (cubic-bezier(0.4,0,0.2,1)), so the popover
+ * feels like part of the same motion language. */
+
+.popover-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(10, 10, 10, 0.45);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s ease-out, visibility 0s linear 0.4s;
+}
+
+.popover-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.4s ease-out, visibility 0s linear 0s;
+}
+
+.popover-card {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  max-height: min(88vh, 760px);
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  color: var(--color-foreground);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  transform: translateY(16px) scale(0.98);
+  opacity: 0;
+  transition: opacity 0.4s ease-out,
+              transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.popover-overlay.is-open .popover-card {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.popover-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.25rem;
+  width: 2.25rem;
+  border-radius: 9999px;
+  color: var(--color-muted-foreground);
+  background: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.popover-close:hover {
+  background: var(--color-muted);
+  color: var(--color-foreground);
+}
+.popover-close:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.popover-body {
+  overflow-y: auto;
+  padding: 2.25rem;
+  padding-top: 2.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popover-overlay,
+  .popover-card {
+    transition: opacity 0.01ms linear !important;
+    transform: none !important;
+  }
+}
