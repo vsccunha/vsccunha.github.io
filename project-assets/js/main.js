@@ -175,9 +175,9 @@
     'about': {
       title: 'About this project',
       html:
-        '<p><strong>Question.</strong> [Your text]</p>' +
-        '<p><strong>Hypothesis.</strong> [Your text]</p>' +
-        '<p><strong>Main sources.</strong> [Your text]</p>'
+        '<p><strong>Question.</strong> Does money buy catching up?</p>' +
+        '<p><strong>Hypothesis.</strong> Regions that got more money did not catch up faster than those that got less.</p>' +
+        '<p><strong>Main sources.</strong> AMECO, ARDECO, European Commission Cohesion Open Data Platform, Eurostat, Kohesio, INE</p>'
     }
   };
 
