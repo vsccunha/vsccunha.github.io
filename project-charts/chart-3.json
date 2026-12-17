@@ -1,0 +1,196 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "EU cohesion policy payments (ERDF, Cohesion Fund, ESF) per person per year in Portugal's NUTS 2 regions, by funding period. Data: European Commission (DG REGIO historic payments), ARDECO population, Eurostat GISCO boundaries.",
+  "width": "container",
+  "height": 560,
+  "autosize": {"type": "fit-x", "contains": "padding"},
+  "projection": {"type": "mercator"},
+  "params": [
+    {
+      "name": "period",
+      "value": "All periods",
+      "bind": {
+        "input": "select",
+        "options": [
+          "All periods",
+          "1989-1993",
+          "1994-1999",
+          "2000-2006",
+          "2007-2013",
+          "2014-2020"
+        ],
+        "labels": [
+          "All periods (1989–2020)",
+          "1989–93",
+          "1994–99",
+          "2000–06",
+          "2007–13",
+          "2014–20"
+        ],
+        "name": "Funding period: "
+      }
+    }
+  ],
+  "layer": [
+    {
+      "description": "Boxes showing that the Azores and Madeira are moved closer to the mainland",
+      "data": {
+        "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/pt_nuts2.geojson",
+        "format": {"type": "json", "property": "features"}
+      },
+      "transform": [{"filter": "datum.properties.kind === 'frame'"}],
+      "mark": {
+        "type": "geoshape",
+        "fill": null,
+        "stroke": "#c9c5bb",
+        "strokeDash": [3, 3]
+      }
+    },
+    {
+      "description": "Inset labels",
+      "data": {
+        "values": [
+          {"name": "Moved closer, not to scale", "lon": -12.3, "lat": 41.75},
+          {"name": "Moved closer", "lon": -12.3, "lat": 38.75}
+        ]
+      },
+      "mark": {"type": "text", "fontSize": 10, "color": "#8a8f96"},
+      "encoding": {
+        "longitude": {"field": "lon", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "text": {"field": "name"}
+      }
+    },
+    {
+      "description": "Invisible copy of every period, so the colour scale stays the same when the period changes",
+      "data": {
+        "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/chart3_funds_by_region.csv",
+        "format": {"type": "csv"}
+      },
+      "transform": [
+        {"calculate": "toNumber(datum.eur_per_person_year)", "as": "value"},
+        {
+          "lookup": "region_id",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/pt_nuts2.geojson",
+              "format": {"type": "json", "property": "features"}
+            },
+            "key": "properties.NUTS_ID"
+          },
+          "as": "geo"
+        }
+      ],
+      "mark": {"type": "geoshape", "opacity": 0},
+      "encoding": {
+        "shape": {"field": "geo", "type": "geojson"},
+        "color": {"field": "value", "type": "quantitative"}
+      }
+    },
+    {
+      "description": "The map for the selected period",
+      "data": {
+        "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/chart3_funds_by_region.csv",
+        "format": {"type": "csv"}
+      },
+      "transform": [
+        {"filter": "datum.period === period"},
+        {"calculate": "toNumber(datum.eur_per_person_year)", "as": "value"},
+        {"calculate": "toNumber(datum.total_eur_m)", "as": "total"},
+        {"calculate": "toNumber(datum.population)", "as": "people"},
+        {
+          "lookup": "region_id",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/pt_nuts2.geojson",
+              "format": {"type": "json", "property": "features"}
+            },
+            "key": "properties.NUTS_ID"
+          },
+          "as": "geo"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {"type": "geoshape", "stroke": "#ffffff", "strokeWidth": 1},
+          "encoding": {
+            "shape": {"field": "geo", "type": "geojson"},
+            "color": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {"scheme": "blues", "zero": true},
+              "legend": {
+                "title": "€ per person per year (2020 prices)",
+                "orient": "bottom",
+                "direction": "horizontal",
+                "format": ",.0f",
+                "gradientLength": 220,
+                "titleAnchor": "middle",
+                "titleLimit": 300
+              }
+            },
+            "tooltip": [
+              {"field": "region_name", "title": "Region"},
+              {"field": "period", "title": "Period"},
+              {
+                "field": "value",
+                "title": "€ per person per year (2020 prices)",
+                "format": ",.0f"
+              },
+              {
+                "field": "total",
+                "title": "Total, € million (2020 prices)",
+                "format": ",.0f"
+              },
+              {
+                "field": "people",
+                "title": "Average population",
+                "format": ",.0f"
+              }
+            ]
+          }
+        },
+        {
+          "mark": {"type": "text", "fontSize": 11, "fontWeight": 600, "dy": -7},
+          "encoding": {
+            "longitude": {"field": "label_lon", "type": "quantitative"},
+            "latitude": {"field": "label_lat", "type": "quantitative"},
+            "text": {"field": "short_name"},
+            "color": {
+              "condition": {
+                "test": "datum.label_white === 'True'",
+                "value": "#ffffff"
+              },
+              "value": "#222222"
+            }
+          }
+        },
+        {
+          "mark": {"type": "text", "fontSize": 10, "dy": 7},
+          "encoding": {
+            "longitude": {"field": "label_lon", "type": "quantitative"},
+            "latitude": {"field": "label_lat", "type": "quantitative"},
+            "text": {"field": "value", "format": ",.0f"},
+            "color": {
+              "condition": {
+                "test": "datum.label_white === 'True'",
+                "value": "#ffffff"
+              },
+              "value": "#222222"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "config": {
+    "background": null,
+    "font": "Public Sans, system-ui, sans-serif",
+    "view": {"stroke": null},
+    "legend": {
+      "labelColor": "#5d6671",
+      "titleColor": "#5d6671",
+      "titleFontWeight": 400
+    }
+  }
+}
