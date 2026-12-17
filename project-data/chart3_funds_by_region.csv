@@ -1,0 +1,43 @@
+region_id,period,total_eur_m,population,eur_per_person_year,region_name,short_name,label_lon,label_lat,label_white
+PT11,1989-1993,2265.4,3514344,128.9,Norte,Norte,-7.539,41.459,False
+PT15,1989-1993,268.6,346446,155.0,Algarve,Algarve,-8.189,37.251,False
+PT16,1989-1993,1441.1,2284190,126.2,Centro,Centro,-8.103,39.979,False
+PT17,1989-1993,2134.1,2543054,167.8,Lisboa,Lisbon,-8.998,38.738,False
+PT18,1989-1993,527.9,789926,133.7,Alentejo,Alentejo,-7.963,38.493,False
+PT20,1989-1993,515.2,240748,428.0,Região Autónoma dos Açores,Azores,-12.3,39.95,False
+PT30,1989-1993,545.5,254472,428.7,Região Autónoma da Madeira,Madeira,-12.3,37.55,False
+PT11,1994-1999,6425.5,3589888,298.3,Norte,Norte,-7.539,41.459,False
+PT15,1994-1999,982.1,367853,445.0,Algarve,Algarve,-8.189,37.251,False
+PT16,1994-1999,4145.9,2299183,300.5,Centro,Centro,-8.103,39.979,False
+PT17,1994-1999,5622.6,2576822,363.7,Lisboa,Lisbon,-8.998,38.738,False
+PT18,1994-1999,2154.7,776888,462.2,Alentejo,Alentejo,-7.963,38.493,False
+PT20,1994-1999,1287.1,239995,893.9,Região Autónoma dos Açores,Azores,-12.3,39.95,False
+PT30,1994-1999,1095.2,244147,747.6,Região Autónoma da Madeira,Madeira,-12.3,37.55,False
+PT11,2000-2006,8726.5,3702723,336.7,Norte,Norte,-7.539,41.459,False
+PT15,2000-2006,1867.1,409263,651.7,Algarve,Algarve,-8.189,37.251,True
+PT16,2000-2006,5892.3,2349646,358.2,Centro,Centro,-8.103,39.979,False
+PT17,2000-2006,4462.3,2703144,235.8,Lisboa,Lisbon,-8.998,38.738,False
+PT18,2000-2006,3059.5,774136,564.6,Alentejo,Alentejo,-7.963,38.493,False
+PT20,2000-2006,1628.9,243426,955.9,Região Autónoma dos Açores,Azores,-12.3,39.95,False
+PT30,2000-2006,1510.1,252031,856.0,Região Autónoma da Madeira,Madeira,-12.3,37.55,False
+PT11,2007-2013,9353.6,3694284,361.7,Norte,Norte,-7.539,41.459,False
+PT15,2007-2013,1088.7,445004,349.5,Algarve,Algarve,-8.189,37.251,False
+PT16,2007-2013,5804.5,2326724,356.4,Centro,Centro,-8.103,39.979,False
+PT17,2007-2013,1393.6,2803959,71.0,Lisboa,Lisbon,-8.998,38.738,False
+PT18,2007-2013,4091.7,758909,770.2,Alentejo,Alentejo,-7.963,38.493,True
+PT20,2007-2013,1863.1,246589,1079.4,Região Autónoma dos Açores,Azores,-12.3,39.95,False
+PT30,2007-2013,687.6,265331,370.2,Região Autónoma da Madeira,Madeira,-12.3,37.55,False
+PT11,2014-2020,8275.0,3603770,328.0,Norte,Norte,-7.539,41.459,False
+PT15,2014-2020,438.3,456599,137.1,Algarve,Algarve,-8.189,37.251,False
+PT16,2014-2020,5074.8,2240679,323.5,Centro,Centro,-8.103,39.979,False
+PT17,2014-2020,1707.3,2832107,86.1,Lisboa,Lisbon,-8.998,38.738,False
+PT18,2014-2020,1912.8,717029,381.1,Alentejo,Alentejo,-7.963,38.493,False
+PT20,2014-2020,1134.0,240060,674.8,Região Autónoma dos Açores,Azores,-12.3,39.95,False
+PT30,2014-2020,447.7,253354,252.5,Região Autónoma da Madeira,Madeira,-12.3,37.55,False
+PT11,All periods,35046.1,3628640,301.8,Norte,Norte,-7.539,41.459,False
+PT15,All periods,4644.8,409857,354.1,Algarve,Algarve,-8.189,37.251,False
+PT16,All periods,22358.6,2301106,303.6,Centro,Centro,-8.103,39.979,False
+PT17,All periods,15319.9,2704708,177.0,Lisboa,Lisbon,-8.998,38.738,False
+PT18,All periods,11746.6,761296,482.2,Alentejo,Alentejo,-7.963,38.493,False
+PT20,All periods,6428.3,242320,829.0,Região Autónoma dos Açores,Azores,-12.3,39.95,False
+PT30,All periods,4286.2,254133,527.1,Região Autónoma da Madeira,Madeira,-12.3,37.55,False
