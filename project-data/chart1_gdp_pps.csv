@@ -1,0 +1,541 @@
+year,country,benchmark,value,status
+1980,Greece,EU of the time,84.7,Actual
+1981,Greece,EU of the time,83.1,Actual
+1982,Greece,EU of the time,81.2,Actual
+1983,Greece,EU of the time,78.5,Actual
+1984,Greece,EU of the time,77.7,Actual
+1985,Greece,EU of the time,77.5,Actual
+1986,Greece,EU of the time,79.8,Actual
+1987,Greece,EU of the time,75.7,Actual
+1988,Greece,EU of the time,75.6,Actual
+1989,Greece,EU of the time,75.6,Actual
+1990,Greece,EU of the time,73.0,Actual
+1991,Greece,EU of the time,75.3,Actual
+1992,Greece,EU of the time,74.6,Actual
+1993,Greece,EU of the time,73.3,Actual
+1994,Greece,EU of the time,72.6,Actual
+1995,Greece,EU of the time,72.0,Actual
+1996,Greece,EU of the time,72.1,Actual
+1997,Greece,EU of the time,73.0,Actual
+1998,Greece,EU of the time,73.3,Actual
+1999,Greece,EU of the time,71.9,Actual
+2000,Greece,EU of the time,71.4,Actual
+2001,Greece,EU of the time,73.7,Actual
+2002,Greece,EU of the time,76.8,Actual
+2003,Greece,EU of the time,79.7,Actual
+2004,Greece,EU of the time,88.7,Actual
+2005,Greece,EU of the time,86.4,Actual
+2006,Greece,EU of the time,89.8,Actual
+2007,Greece,EU of the time,90.5,Actual
+2008,Greece,EU of the time,91.3,Actual
+2009,Greece,EU of the time,91.9,Actual
+2010,Greece,EU of the time,82.6,Actual
+2011,Greece,EU of the time,73.1,Actual
+2012,Greece,EU of the time,68.9,Actual
+2013,Greece,EU of the time,70.0,Actual
+2014,Greece,EU of the time,69.9,Actual
+2015,Greece,EU of the time,68.2,Actual
+2016,Greece,EU of the time,66.7,Actual
+2017,Greece,EU of the time,66.2,Actual
+2018,Greece,EU of the time,65.9,Actual
+2019,Greece,EU of the time,65.7,Actual
+2020,Greece,EU of the time,62.4,Actual
+2021,Greece,EU of the time,64.6,Actual
+2022,Greece,EU of the time,67.4,Actual
+2023,Greece,EU of the time,69.5,Actual
+2024,Greece,EU of the time,69.5,Actual
+2025,Greece,EU of the time,69.6,Actual
+2025,Greece,EU of the time,69.6,Forecast
+2026,Greece,EU of the time,69.9,Forecast
+2027,Greece,EU of the time,70.0,Forecast
+2028,Greece,EU of the time,70.0,Forecast
+1980,Ireland,EU of the time,65.3,Actual
+1981,Ireland,EU of the time,67.0,Actual
+1982,Ireland,EU of the time,67.4,Actual
+1983,Ireland,EU of the time,65.6,Actual
+1984,Ireland,EU of the time,66.4,Actual
+1985,Ireland,EU of the time,66.6,Actual
+1986,Ireland,EU of the time,68.6,Actual
+1987,Ireland,EU of the time,69.9,Actual
+1988,Ireland,EU of the time,70.3,Actual
+1989,Ireland,EU of the time,72.7,Actual
+1990,Ireland,EU of the time,76.5,Actual
+1991,Ireland,EU of the time,78.5,Actual
+1992,Ireland,EU of the time,79.8,Actual
+1993,Ireland,EU of the time,82.1,Actual
+1994,Ireland,EU of the time,84.6,Actual
+1995,Ireland,EU of the time,89.9,Actual
+1996,Ireland,EU of the time,93.9,Actual
+1997,Ireland,EU of the time,99.6,Actual
+1998,Ireland,EU of the time,105.5,Actual
+1999,Ireland,EU of the time,109.5,Actual
+2000,Ireland,EU of the time,114.7,Actual
+2001,Ireland,EU of the time,118.3,Actual
+2002,Ireland,EU of the time,123.1,Actual
+2003,Ireland,EU of the time,124.3,Actual
+2004,Ireland,EU of the time,138.3,Actual
+2005,Ireland,EU of the time,139.7,Actual
+2006,Ireland,EU of the time,141.4,Actual
+2007,Ireland,EU of the time,146.5,Actual
+2008,Ireland,EU of the time,132.1,Actual
+2009,Ireland,EU of the time,127.0,Actual
+2010,Ireland,EU of the time,128.0,Actual
+2011,Ireland,EU of the time,129.2,Actual
+2012,Ireland,EU of the time,130.6,Actual
+2013,Ireland,EU of the time,132.2,Actual
+2014,Ireland,EU of the time,138.4,Actual
+2015,Ireland,EU of the time,182.6,Actual
+2016,Ireland,EU of the time,176.2,Actual
+2017,Ireland,EU of the time,184.4,Actual
+2018,Ireland,EU of the time,189.8,Actual
+2019,Ireland,EU of the time,188.0,Actual
+2020,Ireland,EU of the time,203.9,Actual
+2021,Ireland,EU of the time,224.3,Actual
+2022,Ireland,EU of the time,238.0,Actual
+2023,Ireland,EU of the time,215.7,Actual
+2024,Ireland,EU of the time,219.8,Actual
+2025,Ireland,EU of the time,223.5,Actual
+2025,Ireland,EU of the time,223.5,Forecast
+2026,Ireland,EU of the time,216.8,Forecast
+2027,Ireland,EU of the time,219.7,Forecast
+2028,Ireland,EU of the time,222.0,Forecast
+1980,Portugal,EU of the time,54.5,Actual
+1981,Portugal,EU of the time,55.5,Actual
+1982,Portugal,EU of the time,56.1,Actual
+1983,Portugal,EU of the time,55.4,Actual
+1984,Portugal,EU of the time,53.3,Actual
+1985,Portugal,EU of the time,52.7,Actual
+1986,Portugal,EU of the time,56.0,Actual
+1987,Portugal,EU of the time,58.7,Actual
+1988,Portugal,EU of the time,59.5,Actual
+1989,Portugal,EU of the time,61.5,Actual
+1990,Portugal,EU of the time,64.8,Actual
+1991,Portugal,EU of the time,68.0,Actual
+1992,Portugal,EU of the time,69.6,Actual
+1993,Portugal,EU of the time,69.4,Actual
+1994,Portugal,EU of the time,68.5,Actual
+1995,Portugal,EU of the time,68.2,Actual
+1996,Portugal,EU of the time,68.2,Actual
+1997,Portugal,EU of the time,69.3,Actual
+1998,Portugal,EU of the time,70.2,Actual
+1999,Portugal,EU of the time,71.7,Actual
+2000,Portugal,EU of the time,71.7,Actual
+2001,Portugal,EU of the time,70.9,Actual
+2002,Portugal,EU of the time,71.2,Actual
+2003,Portugal,EU of the time,71.5,Actual
+2004,Portugal,EU of the time,76.7,Actual
+2005,Portugal,EU of the time,78.5,Actual
+2006,Portugal,EU of the time,78.9,Actual
+2007,Portugal,EU of the time,80.7,Actual
+2008,Portugal,EU of the time,79.9,Actual
+2009,Portugal,EU of the time,81.2,Actual
+2010,Portugal,EU of the time,81.0,Actual
+2011,Portugal,EU of the time,76.1,Actual
+2012,Portugal,EU of the time,74.0,Actual
+2013,Portugal,EU of the time,75.7,Actual
+2014,Portugal,EU of the time,75.6,Actual
+2015,Portugal,EU of the time,75.4,Actual
+2016,Portugal,EU of the time,75.9,Actual
+2017,Portugal,EU of the time,75.3,Actual
+2018,Portugal,EU of the time,76.2,Actual
+2019,Portugal,EU of the time,76.7,Actual
+2020,Portugal,EU of the time,74.6,Actual
+2021,Portugal,EU of the time,73.7,Actual
+2022,Portugal,EU of the time,76.9,Actual
+2023,Portugal,EU of the time,80.9,Actual
+2024,Portugal,EU of the time,82.3,Actual
+2025,Portugal,EU of the time,81.4,Actual
+2025,Portugal,EU of the time,81.4,Forecast
+2026,Portugal,EU of the time,81.6,Forecast
+2027,Portugal,EU of the time,81.5,Forecast
+2028,Portugal,EU of the time,81.6,Forecast
+1980,Spain,EU of the time,69.4,Actual
+1981,Spain,EU of the time,69.1,Actual
+1982,Spain,EU of the time,69.2,Actual
+1983,Spain,EU of the time,68.9,Actual
+1984,Spain,EU of the time,68.2,Actual
+1985,Spain,EU of the time,67.8,Actual
+1986,Spain,EU of the time,71.8,Actual
+1987,Spain,EU of the time,73.6,Actual
+1988,Spain,EU of the time,74.2,Actual
+1989,Spain,EU of the time,75.2,Actual
+1990,Spain,EU of the time,76.1,Actual
+1991,Spain,EU of the time,78.7,Actual
+1992,Spain,EU of the time,78.4,Actual
+1993,Spain,EU of the time,77.6,Actual
+1994,Spain,EU of the time,77.2,Actual
+1995,Spain,EU of the time,77.1,Actual
+1996,Spain,EU of the time,77.6,Actual
+1997,Spain,EU of the time,78.6,Actual
+1998,Spain,EU of the time,80.3,Actual
+1999,Spain,EU of the time,80.7,Actual
+2000,Spain,EU of the time,81.9,Actual
+2001,Spain,EU of the time,83.5,Actual
+2002,Spain,EU of the time,85.2,Actual
+2003,Spain,EU of the time,85.9,Actual
+2004,Spain,EU of the time,93.6,Actual
+2005,Spain,EU of the time,95.5,Actual
+2006,Spain,EU of the time,98.4,Actual
+2007,Spain,EU of the time,101.9,Actual
+2008,Spain,EU of the time,99.9,Actual
+2009,Spain,EU of the time,98.8,Actual
+2010,Spain,EU of the time,94.4,Actual
+2011,Spain,EU of the time,91.0,Actual
+2012,Spain,EU of the time,89.3,Actual
+2013,Spain,EU of the time,88.5,Actual
+2014,Spain,EU of the time,88.9,Actual
+2015,Spain,EU of the time,89.9,Actual
+2016,Spain,EU of the time,90.8,Actual
+2017,Spain,EU of the time,91.4,Actual
+2018,Spain,EU of the time,90.2,Actual
+2019,Spain,EU of the time,89.9,Actual
+2020,Spain,EU of the time,82.3,Actual
+2021,Spain,EU of the time,84.9,Actual
+2022,Spain,EU of the time,87.8,Actual
+2023,Spain,EU of the time,90.3,Actual
+2024,Spain,EU of the time,90.8,Actual
+2025,Spain,EU of the time,91.3,Actual
+2025,Spain,EU of the time,91.3,Forecast
+2026,Spain,EU of the time,91.6,Forecast
+2027,Spain,EU of the time,91.5,Forecast
+2028,Spain,EU of the time,91.3,Forecast
+1980,Greece,EU-15,88.9,Actual
+1981,Greece,EU-15,86.8,Actual
+1982,Greece,EU-15,84.7,Actual
+1983,Greece,EU-15,82.0,Actual
+1984,Greece,EU-15,81.3,Actual
+1985,Greece,EU-15,81.1,Actual
+1986,Greece,EU-15,79.3,Actual
+1987,Greece,EU-15,75.2,Actual
+1988,Greece,EU-15,75.2,Actual
+1989,Greece,EU-15,75.2,Actual
+1990,Greece,EU-15,72.6,Actual
+1991,Greece,EU-15,74.9,Actual
+1992,Greece,EU-15,74.3,Actual
+1993,Greece,EU-15,73.1,Actual
+1994,Greece,EU-15,72.4,Actual
+1995,Greece,EU-15,72.0,Actual
+1996,Greece,EU-15,72.1,Actual
+1997,Greece,EU-15,73.0,Actual
+1998,Greece,EU-15,73.3,Actual
+1999,Greece,EU-15,71.9,Actual
+2000,Greece,EU-15,71.4,Actual
+2001,Greece,EU-15,73.7,Actual
+2002,Greece,EU-15,76.8,Actual
+2003,Greece,EU-15,79.7,Actual
+2004,Greece,EU-15,81.6,Actual
+2005,Greece,EU-15,79.7,Actual
+2006,Greece,EU-15,83.0,Actual
+2007,Greece,EU-15,81.2,Actual
+2008,Greece,EU-15,82.6,Actual
+2009,Greece,EU-15,83.5,Actual
+2010,Greece,EU-15,75.3,Actual
+2011,Greece,EU-15,67.0,Actual
+2012,Greece,EU-15,63.4,Actual
+2013,Greece,EU-15,64.2,Actual
+2014,Greece,EU-15,64.2,Actual
+2015,Greece,EU-15,62.9,Actual
+2016,Greece,EU-15,61.6,Actual
+2017,Greece,EU-15,61.4,Actual
+2018,Greece,EU-15,61.4,Actual
+2019,Greece,EU-15,61.6,Actual
+2020,Greece,EU-15,58.8,Actual
+2021,Greece,EU-15,61.1,Actual
+2022,Greece,EU-15,63.3,Actual
+2023,Greece,EU-15,65.9,Actual
+2024,Greece,EU-15,66.2,Actual
+2025,Greece,EU-15,66.6,Actual
+2025,Greece,EU-15,66.6,Forecast
+2026,Greece,EU-15,67.1,Forecast
+2027,Greece,EU-15,67.4,Forecast
+2028,Greece,EU-15,67.7,Forecast
+1980,Ireland,EU-15,68.5,Actual
+1981,Ireland,EU-15,69.9,Actual
+1982,Ireland,EU-15,70.3,Actual
+1983,Ireland,EU-15,68.5,Actual
+1984,Ireland,EU-15,69.4,Actual
+1985,Ireland,EU-15,69.6,Actual
+1986,Ireland,EU-15,68.2,Actual
+1987,Ireland,EU-15,69.5,Actual
+1988,Ireland,EU-15,69.9,Actual
+1989,Ireland,EU-15,72.3,Actual
+1990,Ireland,EU-15,76.1,Actual
+1991,Ireland,EU-15,78.1,Actual
+1992,Ireland,EU-15,79.6,Actual
+1993,Ireland,EU-15,81.9,Actual
+1994,Ireland,EU-15,84.3,Actual
+1995,Ireland,EU-15,89.9,Actual
+1996,Ireland,EU-15,93.9,Actual
+1997,Ireland,EU-15,99.6,Actual
+1998,Ireland,EU-15,105.5,Actual
+1999,Ireland,EU-15,109.5,Actual
+2000,Ireland,EU-15,114.7,Actual
+2001,Ireland,EU-15,118.3,Actual
+2002,Ireland,EU-15,123.1,Actual
+2003,Ireland,EU-15,124.3,Actual
+2004,Ireland,EU-15,127.3,Actual
+2005,Ireland,EU-15,128.9,Actual
+2006,Ireland,EU-15,130.7,Actual
+2007,Ireland,EU-15,131.3,Actual
+2008,Ireland,EU-15,119.6,Actual
+2009,Ireland,EU-15,115.4,Actual
+2010,Ireland,EU-15,116.8,Actual
+2011,Ireland,EU-15,118.4,Actual
+2012,Ireland,EU-15,120.1,Actual
+2013,Ireland,EU-15,121.2,Actual
+2014,Ireland,EU-15,127.2,Actual
+2015,Ireland,EU-15,168.4,Actual
+2016,Ireland,EU-15,162.7,Actual
+2017,Ireland,EU-15,171.1,Actual
+2018,Ireland,EU-15,176.9,Actual
+2019,Ireland,EU-15,176.2,Actual
+2020,Ireland,EU-15,192.1,Actual
+2021,Ireland,EU-15,212.3,Actual
+2022,Ireland,EU-15,223.8,Actual
+2023,Ireland,EU-15,204.7,Actual
+2024,Ireland,EU-15,209.4,Actual
+2025,Ireland,EU-15,213.8,Actual
+2025,Ireland,EU-15,213.8,Forecast
+2026,Ireland,EU-15,208.2,Forecast
+2027,Ireland,EU-15,211.8,Forecast
+2028,Ireland,EU-15,214.7,Forecast
+1980,Portugal,EU-15,57.2,Actual
+1981,Portugal,EU-15,58.0,Actual
+1982,Portugal,EU-15,58.5,Actual
+1983,Portugal,EU-15,57.8,Actual
+1984,Portugal,EU-15,55.7,Actual
+1985,Portugal,EU-15,55.2,Actual
+1986,Portugal,EU-15,55.6,Actual
+1987,Portugal,EU-15,58.3,Actual
+1988,Portugal,EU-15,59.1,Actual
+1989,Portugal,EU-15,61.1,Actual
+1990,Portugal,EU-15,64.5,Actual
+1991,Portugal,EU-15,67.7,Actual
+1992,Portugal,EU-15,69.3,Actual
+1993,Portugal,EU-15,69.2,Actual
+1994,Portugal,EU-15,68.3,Actual
+1995,Portugal,EU-15,68.2,Actual
+1996,Portugal,EU-15,68.2,Actual
+1997,Portugal,EU-15,69.3,Actual
+1998,Portugal,EU-15,70.2,Actual
+1999,Portugal,EU-15,71.7,Actual
+2000,Portugal,EU-15,71.7,Actual
+2001,Portugal,EU-15,70.9,Actual
+2002,Portugal,EU-15,71.2,Actual
+2003,Portugal,EU-15,71.5,Actual
+2004,Portugal,EU-15,70.6,Actual
+2005,Portugal,EU-15,72.5,Actual
+2006,Portugal,EU-15,72.9,Actual
+2007,Portugal,EU-15,72.3,Actual
+2008,Portugal,EU-15,72.3,Actual
+2009,Portugal,EU-15,73.8,Actual
+2010,Portugal,EU-15,73.9,Actual
+2011,Portugal,EU-15,69.7,Actual
+2012,Portugal,EU-15,68.0,Actual
+2013,Portugal,EU-15,69.4,Actual
+2014,Portugal,EU-15,69.5,Actual
+2015,Portugal,EU-15,69.5,Actual
+2016,Portugal,EU-15,70.1,Actual
+2017,Portugal,EU-15,69.8,Actual
+2018,Portugal,EU-15,71.0,Actual
+2019,Portugal,EU-15,71.9,Actual
+2020,Portugal,EU-15,70.3,Actual
+2021,Portugal,EU-15,69.8,Actual
+2022,Portugal,EU-15,72.4,Actual
+2023,Portugal,EU-15,76.7,Actual
+2024,Portugal,EU-15,78.4,Actual
+2025,Portugal,EU-15,77.9,Actual
+2025,Portugal,EU-15,77.9,Forecast
+2026,Portugal,EU-15,78.3,Forecast
+2027,Portugal,EU-15,78.6,Forecast
+2028,Portugal,EU-15,78.9,Forecast
+1980,Spain,EU-15,72.8,Actual
+1981,Spain,EU-15,72.2,Actual
+1982,Spain,EU-15,72.2,Actual
+1983,Spain,EU-15,72.0,Actual
+1984,Spain,EU-15,71.3,Actual
+1985,Spain,EU-15,71.0,Actual
+1986,Spain,EU-15,71.3,Actual
+1987,Spain,EU-15,73.1,Actual
+1988,Spain,EU-15,73.8,Actual
+1989,Spain,EU-15,74.8,Actual
+1990,Spain,EU-15,75.7,Actual
+1991,Spain,EU-15,78.4,Actual
+1992,Spain,EU-15,78.1,Actual
+1993,Spain,EU-15,77.4,Actual
+1994,Spain,EU-15,76.9,Actual
+1995,Spain,EU-15,77.1,Actual
+1996,Spain,EU-15,77.6,Actual
+1997,Spain,EU-15,78.6,Actual
+1998,Spain,EU-15,80.3,Actual
+1999,Spain,EU-15,80.7,Actual
+2000,Spain,EU-15,81.9,Actual
+2001,Spain,EU-15,83.5,Actual
+2002,Spain,EU-15,85.2,Actual
+2003,Spain,EU-15,85.9,Actual
+2004,Spain,EU-15,86.1,Actual
+2005,Spain,EU-15,88.1,Actual
+2006,Spain,EU-15,90.9,Actual
+2007,Spain,EU-15,91.4,Actual
+2008,Spain,EU-15,90.4,Actual
+2009,Spain,EU-15,89.8,Actual
+2010,Spain,EU-15,86.1,Actual
+2011,Spain,EU-15,83.4,Actual
+2012,Spain,EU-15,82.1,Actual
+2013,Spain,EU-15,81.1,Actual
+2014,Spain,EU-15,81.7,Actual
+2015,Spain,EU-15,82.9,Actual
+2016,Spain,EU-15,83.8,Actual
+2017,Spain,EU-15,84.8,Actual
+2018,Spain,EU-15,84.0,Actual
+2019,Spain,EU-15,84.2,Actual
+2020,Spain,EU-15,77.5,Actual
+2021,Spain,EU-15,80.4,Actual
+2022,Spain,EU-15,82.6,Actual
+2023,Spain,EU-15,85.7,Actual
+2024,Spain,EU-15,86.5,Actual
+2025,Spain,EU-15,87.4,Actual
+2025,Spain,EU-15,87.4,Forecast
+2026,Spain,EU-15,87.9,Forecast
+2027,Spain,EU-15,88.2,Forecast
+2028,Spain,EU-15,88.3,Forecast
+1995,Greece,EU-27,85.5,Actual
+1996,Greece,EU-27,85.7,Actual
+1997,Greece,EU-27,86.9,Actual
+1998,Greece,EU-27,87.0,Actual
+1999,Greece,EU-27,85.2,Actual
+2000,Greece,EU-27,84.8,Actual
+2001,Greece,EU-27,87.2,Actual
+2002,Greece,EU-27,90.4,Actual
+2003,Greece,EU-27,93.6,Actual
+2004,Greece,EU-27,95.4,Actual
+2005,Greece,EU-27,92.6,Actual
+2006,Greece,EU-27,95.7,Actual
+2007,Greece,EU-27,92.4,Actual
+2008,Greece,EU-27,93.0,Actual
+2009,Greece,EU-27,93.3,Actual
+2010,Greece,EU-27,84.0,Actual
+2011,Greece,EU-27,74.1,Actual
+2012,Greece,EU-27,70.0,Actual
+2013,Greece,EU-27,70.9,Actual
+2014,Greece,EU-27,70.9,Actual
+2015,Greece,EU-27,69.1,Actual
+2016,Greece,EU-27,67.4,Actual
+2017,Greece,EU-27,66.8,Actual
+2018,Greece,EU-27,66.4,Actual
+2019,Greece,EU-27,66.1,Actual
+2020,Greece,EU-27,62.4,Actual
+2021,Greece,EU-27,64.6,Actual
+2022,Greece,EU-27,67.4,Actual
+2023,Greece,EU-27,69.5,Actual
+2024,Greece,EU-27,69.5,Actual
+2025,Greece,EU-27,69.6,Actual
+2025,Greece,EU-27,69.6,Forecast
+2026,Greece,EU-27,69.9,Forecast
+2027,Greece,EU-27,70.0,Forecast
+2028,Greece,EU-27,70.0,Forecast
+1995,Ireland,EU-27,106.6,Actual
+1996,Ireland,EU-27,111.6,Actual
+1997,Ireland,EU-27,118.6,Actual
+1998,Ireland,EU-27,125.2,Actual
+1999,Ireland,EU-27,129.7,Actual
+2000,Ireland,EU-27,136.2,Actual
+2001,Ireland,EU-27,139.9,Actual
+2002,Ireland,EU-27,144.8,Actual
+2003,Ireland,EU-27,146.0,Actual
+2004,Ireland,EU-27,148.8,Actual
+2005,Ireland,EU-27,149.7,Actual
+2006,Ireland,EU-27,150.7,Actual
+2007,Ireland,EU-27,149.4,Actual
+2008,Ireland,EU-27,134.6,Actual
+2009,Ireland,EU-27,129.0,Actual
+2010,Ireland,EU-27,130.1,Actual
+2011,Ireland,EU-27,130.9,Actual
+2012,Ireland,EU-27,132.6,Actual
+2013,Ireland,EU-27,134.0,Actual
+2014,Ireland,EU-27,140.4,Actual
+2015,Ireland,EU-27,185.1,Actual
+2016,Ireland,EU-27,178.0,Actual
+2017,Ireland,EU-27,186.3,Actual
+2018,Ireland,EU-27,191.1,Actual
+2019,Ireland,EU-27,188.9,Actual
+2020,Ireland,EU-27,203.9,Actual
+2021,Ireland,EU-27,224.3,Actual
+2022,Ireland,EU-27,238.0,Actual
+2023,Ireland,EU-27,215.7,Actual
+2024,Ireland,EU-27,219.8,Actual
+2025,Ireland,EU-27,223.5,Actual
+2025,Ireland,EU-27,223.5,Forecast
+2026,Ireland,EU-27,216.8,Forecast
+2027,Ireland,EU-27,219.7,Forecast
+2028,Ireland,EU-27,222.0,Forecast
+1995,Portugal,EU-27,80.9,Actual
+1996,Portugal,EU-27,81.1,Actual
+1997,Portugal,EU-27,82.5,Actual
+1998,Portugal,EU-27,83.3,Actual
+1999,Portugal,EU-27,85.0,Actual
+2000,Portugal,EU-27,85.1,Actual
+2001,Portugal,EU-27,83.8,Actual
+2002,Portugal,EU-27,83.7,Actual
+2003,Portugal,EU-27,83.9,Actual
+2004,Portugal,EU-27,82.5,Actual
+2005,Portugal,EU-27,84.1,Actual
+2006,Portugal,EU-27,84.1,Actual
+2007,Portugal,EU-27,82.3,Actual
+2008,Portugal,EU-27,81.4,Actual
+2009,Portugal,EU-27,82.4,Actual
+2010,Portugal,EU-27,82.3,Actual
+2011,Portugal,EU-27,77.1,Actual
+2012,Portugal,EU-27,75.1,Actual
+2013,Portugal,EU-27,76.8,Actual
+2014,Portugal,EU-27,76.6,Actual
+2015,Portugal,EU-27,76.4,Actual
+2016,Portugal,EU-27,76.7,Actual
+2017,Portugal,EU-27,76.0,Actual
+2018,Portugal,EU-27,76.8,Actual
+2019,Portugal,EU-27,77.1,Actual
+2020,Portugal,EU-27,74.6,Actual
+2021,Portugal,EU-27,73.7,Actual
+2022,Portugal,EU-27,76.9,Actual
+2023,Portugal,EU-27,80.9,Actual
+2024,Portugal,EU-27,82.3,Actual
+2025,Portugal,EU-27,81.4,Actual
+2025,Portugal,EU-27,81.4,Forecast
+2026,Portugal,EU-27,81.6,Forecast
+2027,Portugal,EU-27,81.5,Forecast
+2028,Portugal,EU-27,81.6,Forecast
+1995,Spain,EU-27,91.4,Actual
+1996,Spain,EU-27,92.2,Actual
+1997,Spain,EU-27,93.6,Actual
+1998,Spain,EU-27,95.3,Actual
+1999,Spain,EU-27,95.7,Actual
+2000,Spain,EU-27,97.3,Actual
+2001,Spain,EU-27,98.7,Actual
+2002,Spain,EU-27,100.3,Actual
+2003,Spain,EU-27,100.8,Actual
+2004,Spain,EU-27,100.7,Actual
+2005,Spain,EU-27,102.3,Actual
+2006,Spain,EU-27,104.8,Actual
+2007,Spain,EU-27,104.0,Actual
+2008,Spain,EU-27,101.8,Actual
+2009,Spain,EU-27,100.3,Actual
+2010,Spain,EU-27,95.9,Actual
+2011,Spain,EU-27,92.2,Actual
+2012,Spain,EU-27,90.6,Actual
+2013,Spain,EU-27,89.7,Actual
+2014,Spain,EU-27,90.2,Actual
+2015,Spain,EU-27,91.2,Actual
+2016,Spain,EU-27,91.7,Actual
+2017,Spain,EU-27,92.3,Actual
+2018,Spain,EU-27,90.8,Actual
+2019,Spain,EU-27,90.3,Actual
+2020,Spain,EU-27,82.3,Actual
+2021,Spain,EU-27,84.9,Actual
+2022,Spain,EU-27,87.8,Actual
+2023,Spain,EU-27,90.3,Actual
+2024,Spain,EU-27,90.8,Actual
+2025,Spain,EU-27,91.3,Actual
+2025,Spain,EU-27,91.3,Forecast
+2026,Spain,EU-27,91.6,Forecast
+2027,Spain,EU-27,91.5,Forecast
+2028,Spain,EU-27,91.3,Forecast
