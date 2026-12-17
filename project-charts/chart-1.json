@@ -1,0 +1,310 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Portugal's GDP per head in PPS relative to the EU average, with optional comparison to Spain, Greece and Ireland. Data: AMECO (HVGDPR) via DBnomics. 'EU of the time' compares with the population-weighted average of the countries that were members in each year.",
+  "width": "container",
+  "height": 440,
+  "autosize": {"type": "fit-x", "contains": "padding"},
+  "params": [
+    {
+      "name": "benchmark",
+      "value": "EU-15",
+      "bind": {
+        "input": "radio",
+        "options": ["EU-15", "EU of the time", "EU-27"],
+        "labels": ["EU-15", "EU of the time", "EU-27 (from 1995)"],
+        "name": "EU average: "
+      }
+    },
+    {
+      "name": "show_spain",
+      "value": false,
+      "bind": {"input": "checkbox", "name": "Spain "}
+    },
+    {
+      "name": "show_greece",
+      "value": false,
+      "bind": {"input": "checkbox", "name": "Greece "}
+    },
+    {
+      "name": "show_ireland",
+      "value": false,
+      "bind": {"input": "checkbox", "name": "Ireland "}
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {"domain": [1980, 2028], "nice": false},
+      "axis": {"format": "d", "title": null, "tickCount": 10, "grid": false}
+    }
+  },
+  "layer": [
+    {
+      "description": "Shaded EU funding periods",
+      "data": {
+        "values": [
+          {"start": 1986, "end": 1989, "label": "", "shade": 0, "short": ""},
+          {
+            "start": 1989,
+            "end": 1994,
+            "label": "1989–93",
+            "shade": 1,
+            "short": "’89–93"
+          },
+          {
+            "start": 1994,
+            "end": 2000,
+            "label": "1994–99",
+            "shade": 0,
+            "short": "’94–99"
+          },
+          {
+            "start": 2000,
+            "end": 2007,
+            "label": "2000–06",
+            "shade": 1,
+            "short": "’00–06"
+          },
+          {
+            "start": 2007,
+            "end": 2014,
+            "label": "2007–13",
+            "shade": 0,
+            "short": "’07–13"
+          },
+          {
+            "start": 2014,
+            "end": 2021,
+            "label": "2014–20",
+            "shade": 1,
+            "short": "’14–20"
+          },
+          {
+            "start": 2021,
+            "end": 2028,
+            "label": "2021–27",
+            "shade": 0,
+            "short": "’21–27"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "mark": {"type": "rect", "y": 0, "y2": {"expr": "height"}},
+          "encoding": {
+            "x": {"field": "start", "type": "quantitative"},
+            "x2": {"field": "end"},
+            "color": {
+              "condition": {"test": "datum.shade === 1", "value": "#efece6"},
+              "value": "#f7f5f1"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "y": 10,
+            "fontSize": 10,
+            "color": "#8a8f96",
+            "align": "center",
+            "text": {"expr": "width < 650 ? datum.short : datum.label"},
+            "opacity": {"expr": "width < 350 ? 0 : 1"}
+          },
+          "transform": [
+            {"calculate": "(datum.start + datum.end) / 2", "as": "mid"}
+          ],
+          "encoding": {"x": {"field": "mid", "type": "quantitative"}}
+        }
+      ]
+    },
+    {
+      "description": "Milestones: EU accession (1986) and euro launch (1999)",
+      "data": {
+        "values": [
+          {"year": 1986, "label": "Joins EU"},
+          {"year": 1999, "label": "Joins euro"}
+        ]
+      },
+      "layer": [
+        {"mark": {"type": "rule", "strokeDash": [2, 3], "color": "#5d6671"}},
+        {
+          "mark": {
+            "type": "text",
+            "y": -8,
+            "dx": 0,
+            "align": "center",
+            "fontSize": 10,
+            "fontWeight": 600,
+            "color": "#5d6671"
+          },
+          "encoding": {"text": {"field": "label"}}
+        }
+      ]
+    },
+    {
+      "description": "Enlargements, shown only with the 'EU of the time' benchmark",
+      "data": {
+        "values": [
+          {"year": 1981, "label": "EU-10", "row": 0},
+          {"year": 1995, "label": "EU-15", "row": 0},
+          {"year": 2004, "label": "EU-25", "row": 0},
+          {"year": 2007, "label": "EU-27", "row": 1},
+          {"year": 2013, "label": "EU-28", "row": 0},
+          {"year": 2020, "label": "UK leaves", "row": 0}
+        ]
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#24527a",
+            "strokeDash": [1, 2],
+            "opacity": {"expr": "benchmark === 'EU of the time' ? 0.7 : 0"}
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "y": {"expr": "height - 8 - datum.row * 12"},
+            "dx": 3,
+            "align": "left",
+            "fontSize": 9,
+            "color": "#24527a",
+            "opacity": {
+              "expr": "benchmark === 'EU of the time' && width >= 350 ? 1 : 0"
+            }
+          },
+          "encoding": {"text": {"field": "label"}}
+        }
+      ]
+    },
+    {
+      "description": "EU average line",
+      "data": {"values": [{"y": 100}]},
+      "layer": [
+        {
+          "mark": {"type": "rule", "color": "#222222", "strokeWidth": 1},
+          "encoding": {"y": {"field": "y", "type": "quantitative"}, "x": null}
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "right",
+            "x": {"expr": "width - 4"},
+            "dy": -7,
+            "fontSize": 10,
+            "color": "#222222"
+          },
+          "encoding": {
+            "y": {"field": "y", "type": "quantitative"},
+            "x": null,
+            "text": {"value": "EU average = 100"}
+          }
+        }
+      ]
+    },
+    {
+      "description": "Country lines",
+      "data": {
+        "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/chart1_gdp_pps.csv",
+        "format": {
+          "type": "csv",
+          "parse": {"year": "number", "value": "number"}
+        }
+      },
+      "transform": [
+        {"filter": "datum.benchmark === benchmark"},
+        {
+          "filter": "datum.country === 'Portugal' || (datum.country === 'Spain' && show_spain) || (datum.country === 'Greece' && show_greece) || (datum.country === 'Ireland' && show_ireland)"
+        }
+      ],
+      "encoding": {
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "scale": {"zero": false, "nice": true, "padding": 14},
+          "axis": {
+            "title": "GDP per head, % of EU average (PPS)",
+            "titleFontWeight": 400,
+            "titleColor": "#5d6671",
+            "gridColor": "#e0ddd3"
+          }
+        },
+        "color": {
+          "field": "country",
+          "type": "nominal",
+          "scale": {
+            "domain": ["Portugal", "Spain", "Greece", "Ireland"],
+            "range": ["#24527a", "#e69f00", "#009e73", "#cc79a7"]
+          },
+          "legend": null
+        }
+      },
+      "layer": [
+        {
+          "mark": {"type": "line", "interpolate": "linear"},
+          "encoding": {
+            "strokeDash": {
+              "field": "status",
+              "type": "nominal",
+              "scale": {
+                "domain": ["Actual", "Forecast"],
+                "range": [[1, 0], [4, 3]]
+              },
+              "legend": null
+            },
+            "strokeWidth": {
+              "condition": {"test": "datum.country === 'Portugal'", "value": 3},
+              "value": 1.8
+            }
+          }
+        },
+        {
+          "description": "Invisible points that show a tooltip on hover",
+          "mark": {"type": "point", "size": 120, "opacity": 0},
+          "encoding": {
+            "tooltip": [
+              {"field": "country", "title": "Country"},
+              {"field": "year", "title": "Year", "format": "d"},
+              {"field": "value", "title": "% of EU average", "format": ".1f"},
+              {"field": "status", "title": "Data"}
+            ]
+          }
+        },
+        {
+          "description": "Country name at the end of each line",
+          "transform": [
+            {
+              "joinaggregate": [
+                {"op": "max", "field": "year", "as": "last_year"}
+              ],
+              "groupby": ["country"]
+            },
+            {"filter": "datum.year === datum.last_year"}
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 6,
+            "fontSize": 11,
+            "fontWeight": 600
+          },
+          "encoding": {"text": {"field": "country"}}
+        }
+      ]
+    }
+  ],
+  "config": {
+    "background": null,
+    "font": "Public Sans, system-ui, sans-serif",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#5d6671",
+      "labelFontSize": 11,
+      "domainColor": "#c9c5bb",
+      "tickColor": "#c9c5bb"
+    }
+  },
+  "padding": {"left": 5, "top": 22, "bottom": 5, "right": 75}
+}
