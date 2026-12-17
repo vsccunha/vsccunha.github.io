@@ -164,25 +164,31 @@
     </section>
 
 
-    <!-- ===== Chart 3: where the money went (map) ===== -->
+       <!-- ===== Chart 3: where the money went (map) ===== -->
     <section id="money" class="bg-stone-100 px-8 py-0 text-neutral-900">
       <div class="content-panel">
         <div class="mx-auto max-w-[1200px]">
           <div class="grid gap-12 md:grid-cols-[1fr_2fr] md:gap-24 lg:gap-32">
+
+            <!-- Left column: label, heading, commentary, big figure -->
             <div>
               <p class="mb-6 font-sans text-xs font-medium uppercase tracking-[0.3px] text-neutral-500" data-animate>The money</p>
               <h2 class="mb-6 max-w-[14ch] text-4xl font-normal leading-[1.05] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">[Your heading]</h2>
               <p class="max-w-[36ch] text-[15px] leading-relaxed text-neutral-600" data-animate data-delay="2">[Your commentary on the map]</p>
+
+              <!-- Big figure, same style as the three under chart 1 -->
+              <div class="mt-12" data-animate data-delay="3">
+                <p class="fact-number">[Figure]</p>
+                <p class="max-w-[36ch] text-[0.95rem] leading-relaxed text-neutral-600">[What it measures, e.g. EU funds received by Portugal, 1989–2022]</p>
+              </div>
             </div>
-            <!-- Big figure, same style as the three under chart 1 -->
-            <div class="mt-12" data-animate data-delay="3">
-            <p class="fact-number">[Figure]</p>
-            <p class="max-w-[36ch] text-[0.95rem] leading-relaxed text-neutral-600">[What it measures, e.g. EU funds received by Portugal, 1989–2022]</p>
-            </div>
+
+            <!-- Right column: the map -->
             <figure>
               <div id="chart3" class="chart chart--tall"></div>
               <figcaption class="source">Source: European Commission, Historic EU payments; ARDECO population. [Links]</figcaption>
             </figure>
+
           </div>
         </div>
       </div>
