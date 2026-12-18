@@ -63,6 +63,17 @@
     }
         .two-up { display: grid; gap: 3rem; }
     @media (min-width: 768px) { .two-up { grid-template-columns: 1fr 1fr; } }
+
+    .chart-with-controls { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 1rem; align-items: start; }
+    .side-controls .vega-bind { display: block; margin: 0 0 .6rem; font-size: .85rem; color: #5d6671; }
+    .side-controls .vega-bind-name { display: block; font-weight: 600; color: #222; margin-bottom: .2rem; }
+    .side-controls .vega-bind label:has(input[type=checkbox]) { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: .4rem; }
+    .side-controls .vega-bind label:has(input[type=checkbox]) .vega-bind-name { display: inline; font-weight: 400; color: #5d6671; margin: 0; }
+    .side-controls .vega-bind-radio label { display: block; }
+    .side-controls input[type=range] { width: 100%; }
+    .side-controls .vega-bind:has(input[type=checkbox]) { margin-bottom: .25rem; }
+@media (max-width: 767px) { .chart-with-controls { grid-template-columns: 1fr; } }
+  
   </style>
 </head>
 <body class="font-sans antialiased">
@@ -227,17 +238,30 @@
     </section>
 
 
-    <!-- ===== Chart 4: regional catching up ===== -->
+        <!-- ===== Chart 4: regional catching up ===== -->
     <section id="regions" class="bg-stone-100 px-8 py-0 text-neutral-900">
       <div class="content-panel">
         <div class="mx-auto max-w-[1200px]">
           <p class="mb-6 font-sans text-xs font-medium uppercase tracking-[0.3px] text-neutral-500" data-animate>The regions</p>
           <h2 class="mb-12 max-w-[22ch] text-4xl font-normal leading-[1.1] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">[Your heading]</h2>
           <p class="max-w-[60ch] text-lg leading-relaxed text-neutral-700" data-animate data-delay="2">[Your commentary on regional convergence]</p>
-          <figure class="mt-16">
-            <div id="chart4" class="chart"></div>
-            <figcaption class="source">Source: ARDECO (JRC). [Link]</figcaption>
-          </figure>
+
+          <div class="two-up mt-16">
+            <!-- Left: regions vs the EU, with controls -->
+            <figure>
+              <div class="chart-with-controls">
+                <div id="chart4-controls" class="side-controls"></div>
+                <div id="chart4" class="chart"></div>
+              </div>
+              <figcaption class="source">[Your caption: regions vs the EU]</figcaption>
+            </figure>
+
+            <!-- Right: the gap between Portugal's regions -->
+            <figure>
+              <div id="chart4-gap" class="chart"></div>
+              <figcaption class="source">[Your caption: the gap between regions]</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -545,7 +569,8 @@
       { id: '#chart1', spec: 'project-charts/chart-1.json' },
       { id: '#chart2', spec: 'project-charts/chart-2.json' },
       { id: '#chart3', spec: 'project-charts/chart-3.json' },
-      { id: '#chart4', spec: 'charts/chart4_regional_convergence.json' },
+      { id: '#chart4', spec: 'project-charts/chart4_regional_convergence.json' },
+      { id: '#chart4-gap', spec: 'project-charts/chart4_dispersion.json' },
       { id: '#chart4-PT11', spec: 'charts/chart4_PT11.json' },
       { id: '#chart4-PT16', spec: 'charts/chart4_PT16.json' },
       { id: '#chart4-PT17', spec: 'charts/chart4_PT17.json' },
