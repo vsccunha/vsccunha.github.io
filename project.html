@@ -73,7 +73,9 @@
     .side-controls input[type=range] { width: 100%; }
     .side-controls .vega-bind:has(input[type=checkbox]) { margin-bottom: .25rem; }
 @media (max-width: 767px) { .chart-with-controls { grid-template-columns: 1fr; } }
-  
+
+    .chart4-row { display: grid; gap: 3rem; }
+@media (min-width: 768px) { .chart4-row { grid-template-columns: 2fr 1fr; } }
   </style>
 </head>
 <body class="font-sans antialiased">
@@ -246,7 +248,7 @@
           <h2 class="mb-12 max-w-[22ch] text-4xl font-normal leading-[1.1] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">[Your heading]</h2>
           <p class="max-w-[60ch] text-lg leading-relaxed text-neutral-700" data-animate data-delay="2">[Your commentary on regional convergence]</p>
 
-          <div class="two-up mt-16">
+         <div class="chart4-row mt-16">
             <!-- Left: regions vs the EU, with controls -->
             <figure>
               <div class="chart-with-controls">
@@ -588,14 +590,29 @@
       document.querySelector(c.id).innerHTML = '<div class="chart-missing">' + message + '</div>';
     }
 
+         var views = {};
+
+    // Link chart 4's year sliders to the gap chart next to it
+    function linkChart4() {
+      var main = views['#chart4'], gap = views['#chart4-gap'];
+      if (!main || !gap || linkChart4.done) return;
+      linkChart4.done = true;
+      ['start_year', 'end_year'].forEach(function (s) {
+        gap.signal(s, main.signal(s)).runAsync();
+        main.addSignalListener(s, function (name, value) {
+          gap.signal(name, value).runAsync();
+        });
+      });
+    }
+
     charts.forEach(function (c) {
       if (typeof vegaEmbed === 'undefined') {
         showMissing(c, 'Vega-Lite did not load. Check your internet connection.');
         return;
       }
-      vegaEmbed(c.id, c.spec, { actions: false }).catch(function () {
-        showMissing(c, 'Chart not added yet: ' + c.spec);
-      });
+      vegaEmbed(c.id, c.spec, { actions: false })
+        .then(function (result) { views[c.id] = result.view; linkChart4(); })
+        .catch(function () { showMissing(c, 'Chart not added yet: ' + c.spec); });
     });
   </script>
 </body>
