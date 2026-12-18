@@ -144,8 +144,8 @@
           <figure class="mt-16">
           <div id="chart1" class="chart"></div>
           <figcaption class="source">
-              Source: <a href="https://webgate.ec.europa.eu/ecfin/redisstat/databrowser/explore/all/AMECO?lang=en&display=card&sort=category" target="_blank" rel="noopener">European Commission, AMECO</a>
-              (autumn 2026 release). GDP per head in PPS, as a percentage of the EU average (100 = EU average). The dashed lines (2026 onwards) are European Commission forecasts.
+              Source: <a href="https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en" target="_blank" rel="noopener">European Commission, AMECO</a>
+              (autumn 2026 release). GDP per head in PPS, as a percentage of the EU average (100 = EU average). The dashed lines (2026 onwards) are European Commission forecasts.<br>
               Notebook: <a href="https://colab.research.google.com/drive/1-js6d2bTqTCrViFnkJYMjlvJRG_UKOah?usp=sharing" target="_blank" rel="noopener">Google Colab</a>.
           </figure>
 
@@ -171,10 +171,10 @@
 
           <!-- Intro, full width -->
           <p class="mb-6 font-sans text-xs font-medium uppercase tracking-[0.3px] text-neutral-500" data-animate>The money</p>
-          <h2 class="mb-6 max-w-[26ch] text-4xl font-normal leading-[1.1] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">More than a third of public investment was matched by EU funds</h2>
+          <h2 class="mb-6 max-w-[26ch] text-4xl font-normal leading-[1.1] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">More than a third of public investment<br> was matched by EU funds</h2>
           <p class="max-w-[66ch] text-lg leading-relaxed text-neutral-700" data-animate data-delay="2">
             Although the ERDF and Cohesion Fund averaged only 2% of Portugal's GDP in 1989–2022, they were equivalent to 37% of public investment.
-            This is an upper bound estimate, since some of the money can go to companies and other non-government projects.
+            This is an upper bound estimate, since some of the money can go to companies and other non-government projects.<br>
             The share peaked at 83% in 2012, when Portugal cut public investment sharply during the bailout and the EU raised its co-financing rates for countries under financial assistance.
           </p>
 
@@ -182,7 +182,14 @@
           <figure class="mt-12">
             <div id="chart2-controls" class="chart-controls"></div>
             <div id="chart2" class="chart"></div>
-            <figcaption class="source">[Sources and notes for chart 2]</figcaption>
+            <figcaption class="source">
+              Sources<br>
+              EU funds: <a href="https://webgate.ec.europa.eu/ecfin/redisstat/databrowser/explore/all/AMECO?lang=en&display=card&sort=category" target="_blank" rel="noopener">European Commission, DG REGIO, Historic EU payments, regionalised and modelled.</a> <br>
+              Public investments: <a href="https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en" target="_blank" rel="noopener">European Commission, AMECO, gross fixed capital formation of general government.</a> <br> 
+              GDP: <a href="https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en" target="_blank" rel="noopener">European Commission, AMECO, gross domestic product.</a> <br>
+              Only ERDF and Cohesion Fund are included; ESF and YEI are left out, because they aren't investment.<br>
+              Notebook: <a href="https://colab.research.google.com/drive/17YwKJ_rfb6LiJz_1Vzq9FNKGQbH-6HWU?usp=sharing" target="_blank" rel="noopener">Google Colab</a>.
+            </figcaption>
           </figure>
 
           <!-- Chart 3: the map, with heading, commentary and big figure on the left -->
@@ -202,7 +209,14 @@
             <!-- Right column: the map -->
             <figure>
               <div id="chart3" class="chart chart--tall"></div>
-              <figcaption class="source">[Your map caption]</figcaption>
+              <figcaption class="source">
+                Sources<br>
+                EU funds: <a href="https://webgate.ec.europa.eu/ecfin/redisstat/databrowser/explore/all/AMECO?lang=en&display=card&sort=category" target="_blank" rel="noopener">European Commission, DG REGIO, Historic EU payments, regionalised and modelled.</a> <br>
+                Population: <a href="https://territorial.ec.europa.eu/ardeco?lng=en" target="_blank" rel="noopener">European Commission, ARDECO, annual average population by NUTS 2 region.</a> <br>
+                Prices: <a href="https://territorial.ec.europa.eu/ardeco?lng=en" target="_blank" rel="noopener">European Commission, ARDECO, GDP price deflator for Portugal.</a> <br>
+                Used boudaries from <a href="https://ec.europa.eu/eurostat/web/gisco" target="_blank" rel="noopener">Eurostar GISCO.</a><br>
+                Notebook: <a href="https://colab.research.google.com/drive/1bsdmgBttcnulqLiUHqZqyhdfGqHHtaPZ?usp=sharing" target="_blank" rel="noopener">Google Colab.</a>
+              </figcaption>
             </figure>
 
           </div>
