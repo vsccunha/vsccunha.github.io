@@ -1,0 +1,289 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "EU cohesion funds for investment (ERDF and Cohesion Fund) paid to Portugal, compared with public investment (general government gross fixed capital formation) or with GDP, by year. Current prices. Data: DG REGIO historic EU payments (modelled), AMECO.",
+  "width": "container",
+  "height": 380,
+  "autosize": {
+    "type": "fit-x",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 5,
+    "top": 22,
+    "right": 10,
+    "bottom": 45
+  },
+  "params": [
+    {
+      "name": "compare",
+      "value": "Public investment",
+      "bind": {
+        "input": "radio",
+        "options": [
+          "Public investment",
+          "GDP"
+        ],
+        "name": "Compare EU funds with: ",
+        "element": "#chart2-controls"
+      }
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/chart2_investment_share.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "year": "number",
+        "amount_bn": "number",
+        "eu_share_of_investment": "number",
+        "eu_share_of_gdp": "number",
+        "public_investment_bn": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "filter": "datum.part === 'EU cohesion funds (ERDF + CF)'"
+    },
+    {
+      "calculate": "compare === 'GDP' ? datum.eu_share_of_gdp : datum.eu_share_of_investment",
+      "as": "share"
+    },
+    {
+      "calculate": "1",
+      "as": "top"
+    },
+    {
+      "calculate": "compare === 'GDP' ? 'Rest of GDP' : 'Nationally funded public investment'",
+      "as": "rest_label"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          1989,
+          2022
+        ],
+        "nice": false
+      },
+      "axis": {
+        "format": "d",
+        "title": null,
+        "tickCount": 8,
+        "grid": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "description": "Everything that is not EU funds: the rest of public investment, or the rest of GDP",
+      "mark": {
+        "type": "area",
+        "color": "#dcd8cf",
+        "clip": true
+      },
+      "encoding": {
+        "y": {
+          "field": "top",
+          "type": "quantitative",
+          "scale": {
+            "zero": true,
+            "nice": false
+          },
+          "axis": {
+            "format": ".0%",
+            "title": null,
+            "gridColor": "#e0ddd3"
+          }
+        },
+        "y2": {
+          "field": "share"
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "title": "Year",
+            "format": "d"
+          },
+          {
+            "field": "rest_label",
+            "title": "Part"
+          }
+        ]
+      }
+    },
+    {
+      "description": "EU cohesion funds for investment",
+      "mark": {
+        "type": "area",
+        "color": "#24527a"
+      },
+      "encoding": {
+        "y": {
+          "field": "share",
+          "type": "quantitative"
+        },
+        "y2": {
+          "datum": 0
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "title": "Year",
+            "format": "d"
+          },
+          {
+            "field": "amount_bn",
+            "title": "EU funds (ERDF + CF), € billion (current prices)",
+            "format": ",.2f"
+          },
+          {
+            "field": "eu_share_of_investment",
+            "title": "Share of public investment",
+            "format": ".0%"
+          },
+          {
+            "field": "eu_share_of_gdp",
+            "title": "Share of GDP",
+            "format": ".1%"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Legend, which follows the toggle",
+      "data": {
+        "values": [
+          {
+            "i": 0
+          },
+          {
+            "i": 1
+          }
+        ]
+      },
+      "transform": [
+        {
+          "calculate": "datum.i === 0 ? 'EU cohesion funds (ERDF + CF)' : (compare === 'GDP' ? 'Rest of GDP' : 'Nationally funded public investment')",
+          "as": "label"
+        },
+        {
+          "calculate": "datum.i === 0 ? '#24527a' : '#dcd8cf'",
+          "as": "swatch"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "square",
+            "size": 110,
+            "x": {
+              "expr": "datum.i === 0 ? 0 : 230"
+            },
+            "y": {
+              "expr": "height + 38"
+            }
+          },
+          "encoding": {
+            "color": {
+              "field": "swatch",
+              "type": "nominal",
+              "scale": null
+            },
+            "x": null
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "fontSize": 12,
+            "color": "#222222",
+            "x": {
+              "expr": "datum.i === 0 ? 10 : 240"
+            },
+            "y": {
+              "expr": "height + 38"
+            }
+          },
+          "encoding": {
+            "text": {
+              "field": "label"
+            },
+            "x": null
+          }
+        }
+      ]
+    },
+    {
+      "description": "Start of each funding period",
+      "data": {
+        "values": [
+          {
+            "year": 1994,
+            "label": "1994–99"
+          },
+          {
+            "year": 2000,
+            "label": "2000–06"
+          },
+          {
+            "year": 2007,
+            "label": "2007–13"
+          },
+          {
+            "year": 2014,
+            "label": "2014–20"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#ffffff",
+            "strokeDash": [
+              2,
+              3
+            ],
+            "strokeWidth": 1.2
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "y": -8,
+            "fontSize": 10,
+            "color": "#8a8f96",
+            "align": "left",
+            "dx": 3,
+            "opacity": {
+              "expr": "width < 400 ? 0 : 1"
+            }
+          },
+          "encoding": {
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "config": {
+    "background": null,
+    "font": "Public Sans, system-ui, sans-serif",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#5d6671",
+      "labelFontSize": 11,
+      "domainColor": "#c9c5bb",
+      "tickColor": "#c9c5bb"
+    }
+  }
+}
