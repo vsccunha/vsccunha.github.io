@@ -1,0 +1,1366 @@
+region_id,country,region_name,year,benchmark,gdp_per_head,value,status
+EL30,EL,Attiki,1995,EU-27,16200.0,108.7,Actual
+EL41,EL,Voreio Aigaio,1995,EU-27,9000.0,60.4,Actual
+EL42,EL,Notio Aigaio,1995,EU-27,15300.0,102.7,Actual
+EL43,EL,Kriti,1995,EU-27,11900.0,79.9,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",1995,EU-27,9600.0,64.4,Actual
+EL52,EL,Kentriki Makedonia,1995,EU-27,10700.0,71.8,Actual
+EL53,EL,Dytiki Makedonia,1995,EU-27,9700.0,65.1,Actual
+EL54,EL,Ipeiros,1995,EU-27,9700.0,65.1,Actual
+EL61,EL,Thessalia,1995,EU-27,9900.0,66.4,Actual
+EL62,EL,Ionia Nisia,1995,EU-27,13400.0,89.9,Actual
+EL63,EL,Dytiki Ellada,1995,EU-27,9700.0,65.1,Actual
+EL64,EL,Sterea Ellada,1995,EU-27,13300.0,89.3,Actual
+EL65,EL,Peloponnisos,1995,EU-27,9900.0,66.4,Actual
+ES11,ES,Galicia,1995,EU-27,11100.0,74.5,Actual
+ES12,ES,Principado de Asturias,1995,EU-27,12100.0,81.2,Actual
+ES13,ES,Cantabria,1995,EU-27,12700.0,85.2,Actual
+ES21,ES,País Vasco,1995,EU-27,16300.0,109.4,Actual
+ES22,ES,Comunidad Foral de Navarra,1995,EU-27,17200.0,115.4,Actual
+ES23,ES,La Rioja,1995,EU-27,15300.0,102.7,Actual
+ES24,ES,Aragón,1995,EU-27,14800.0,99.3,Actual
+ES30,ES,Comunidad de Madrid,1995,EU-27,17700.0,118.8,Actual
+ES41,ES,Castilla y León,1995,EU-27,13100.0,87.9,Actual
+ES42,ES,Castilla-la Mancha,1995,EU-27,11200.0,75.2,Actual
+ES43,ES,Extremadura,1995,EU-27,8700.0,58.4,Actual
+ES51,ES,Cataluña,1995,EU-27,16500.0,110.7,Actual
+ES52,ES,Comunidad Valenciana,1995,EU-27,12800.0,85.9,Actual
+ES53,ES,Illes Balears,1995,EU-27,16300.0,109.4,Actual
+ES61,ES,Andalucía,1995,EU-27,10300.0,69.1,Actual
+ES62,ES,Región de Murcia,1995,EU-27,11300.0,75.8,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,1995,EU-27,12200.0,81.9,Actual
+ES64,ES,Ciudad Autónoma de Melilla,1995,EU-27,12600.0,84.6,Actual
+ES70,ES,Canarias,1995,EU-27,13100.0,87.9,Actual
+IE04,IE,Northern and Western,1995,EU-27,10300.0,69.1,Actual
+IE05,IE,Southern,1995,EU-27,14900.0,100.0,Actual
+IE06,IE,Eastern and Midland,1995,EU-27,18800.0,126.2,Actual
+PT11,PT,Norte,1995,EU-27,10100.0,67.8,Actual
+PT15,PT,Algarve,1995,EU-27,12500.0,83.9,Actual
+PT20,PT,Azores,1995,EU-27,9400.0,63.1,Actual
+PT30,PT,Madeira,1995,EU-27,9800.0,65.8,Actual
+EL30,EL,Attiki,1996,EU-27,17100.0,109.7,Actual
+EL41,EL,Voreio Aigaio,1996,EU-27,9500.0,61.0,Actual
+EL42,EL,Notio Aigaio,1996,EU-27,15800.0,101.4,Actual
+EL43,EL,Kriti,1996,EU-27,12400.0,79.6,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",1996,EU-27,10000.0,64.2,Actual
+EL52,EL,Kentriki Makedonia,1996,EU-27,11200.0,71.9,Actual
+EL53,EL,Dytiki Makedonia,1996,EU-27,10500.0,67.4,Actual
+EL54,EL,Ipeiros,1996,EU-27,10200.0,65.5,Actual
+EL61,EL,Thessalia,1996,EU-27,10400.0,66.7,Actual
+EL62,EL,Ionia Nisia,1996,EU-27,14000.0,89.9,Actual
+EL63,EL,Dytiki Ellada,1996,EU-27,10200.0,65.5,Actual
+EL64,EL,Sterea Ellada,1996,EU-27,13800.0,88.6,Actual
+EL65,EL,Peloponnisos,1996,EU-27,10400.0,66.7,Actual
+ES11,ES,Galicia,1996,EU-27,11600.0,74.4,Actual
+ES12,ES,Principado de Asturias,1996,EU-27,12600.0,80.9,Actual
+ES13,ES,Cantabria,1996,EU-27,13200.0,84.7,Actual
+ES21,ES,País Vasco,1996,EU-27,17100.0,109.7,Actual
+ES22,ES,Comunidad Foral de Navarra,1996,EU-27,18300.0,117.4,Actual
+ES23,ES,La Rioja,1996,EU-27,16100.0,103.3,Actual
+ES24,ES,Aragón,1996,EU-27,15700.0,100.8,Actual
+ES30,ES,Comunidad de Madrid,1996,EU-27,18600.0,119.4,Actual
+ES41,ES,Castilla y León,1996,EU-27,13700.0,87.9,Actual
+ES42,ES,Castilla-la Mancha,1996,EU-27,11800.0,75.7,Actual
+ES43,ES,Extremadura,1996,EU-27,9200.0,59.0,Actual
+ES51,ES,Cataluña,1996,EU-27,17700.0,113.6,Actual
+ES52,ES,Comunidad Valenciana,1996,EU-27,13500.0,86.6,Actual
+ES53,ES,Illes Balears,1996,EU-27,17200.0,110.4,Actual
+ES61,ES,Andalucía,1996,EU-27,10800.0,69.3,Actual
+ES62,ES,Región de Murcia,1996,EU-27,11900.0,76.4,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,1996,EU-27,12900.0,82.8,Actual
+ES64,ES,Ciudad Autónoma de Melilla,1996,EU-27,13200.0,84.7,Actual
+ES70,ES,Canarias,1996,EU-27,13700.0,87.9,Actual
+IE04,IE,Northern and Western,1996,EU-27,11500.0,73.8,Actual
+IE05,IE,Southern,1996,EU-27,16000.0,102.7,Actual
+IE06,IE,Eastern and Midland,1996,EU-27,20700.0,132.9,Actual
+PT11,PT,Norte,1996,EU-27,10600.0,68.0,Actual
+PT15,PT,Algarve,1996,EU-27,12900.0,82.8,Actual
+PT20,PT,Azores,1996,EU-27,9800.0,62.9,Actual
+PT30,PT,Madeira,1996,EU-27,10400.0,66.7,Actual
+EL30,EL,Attiki,1997,EU-27,17900.0,112.0,Actual
+EL41,EL,Voreio Aigaio,1997,EU-27,10100.0,63.2,Actual
+EL42,EL,Notio Aigaio,1997,EU-27,16300.0,102.0,Actual
+EL43,EL,Kriti,1997,EU-27,12800.0,80.1,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",1997,EU-27,10500.0,65.7,Actual
+EL52,EL,Kentriki Makedonia,1997,EU-27,11500.0,71.9,Actual
+EL53,EL,Dytiki Makedonia,1997,EU-27,11200.0,70.1,Actual
+EL54,EL,Ipeiros,1997,EU-27,10500.0,65.7,Actual
+EL61,EL,Thessalia,1997,EU-27,10800.0,67.6,Actual
+EL62,EL,Ionia Nisia,1997,EU-27,14400.0,90.1,Actual
+EL63,EL,Dytiki Ellada,1997,EU-27,10600.0,66.3,Actual
+EL64,EL,Sterea Ellada,1997,EU-27,14200.0,88.8,Actual
+EL65,EL,Peloponnisos,1997,EU-27,10900.0,68.2,Actual
+ES11,ES,Galicia,1997,EU-27,12000.0,75.1,Actual
+ES12,ES,Principado de Asturias,1997,EU-27,12800.0,80.1,Actual
+ES13,ES,Cantabria,1997,EU-27,13700.0,85.7,Actual
+ES21,ES,País Vasco,1997,EU-27,17900.0,112.0,Actual
+ES22,ES,Comunidad Foral de Navarra,1997,EU-27,19200.0,120.1,Actual
+ES23,ES,La Rioja,1997,EU-27,16800.0,105.1,Actual
+ES24,ES,Aragón,1997,EU-27,16400.0,102.6,Actual
+ES30,ES,Comunidad de Madrid,1997,EU-27,19500.0,122.0,Actual
+ES41,ES,Castilla y León,1997,EU-27,14000.0,87.6,Actual
+ES42,ES,Castilla-la Mancha,1997,EU-27,12100.0,75.7,Actual
+ES43,ES,Extremadura,1997,EU-27,9500.0,59.4,Actual
+ES51,ES,Cataluña,1997,EU-27,18300.0,114.5,Actual
+ES52,ES,Comunidad Valenciana,1997,EU-27,14200.0,88.8,Actual
+ES53,ES,Illes Balears,1997,EU-27,18300.0,114.5,Actual
+ES61,ES,Andalucía,1997,EU-27,11200.0,70.1,Actual
+ES62,ES,Región de Murcia,1997,EU-27,12500.0,78.2,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,1997,EU-27,13400.0,83.8,Actual
+ES64,ES,Ciudad Autónoma de Melilla,1997,EU-27,13600.0,85.1,Actual
+ES70,ES,Canarias,1997,EU-27,14300.0,89.5,Actual
+IE04,IE,Northern and Western,1997,EU-27,11900.0,74.4,Actual
+IE05,IE,Southern,1997,EU-27,17700.0,110.7,Actual
+IE06,IE,Eastern and Midland,1997,EU-27,22600.0,141.4,Actual
+PT11,PT,Norte,1997,EU-27,10900.0,68.2,Actual
+PT15,PT,Algarve,1997,EU-27,13400.0,83.8,Actual
+PT20,PT,Azores,1997,EU-27,10200.0,63.8,Actual
+PT30,PT,Madeira,1997,EU-27,11000.0,68.8,Actual
+EL30,EL,Attiki,1998,EU-27,18700.0,112.2,Actual
+EL41,EL,Voreio Aigaio,1998,EU-27,10700.0,64.2,Actual
+EL42,EL,Notio Aigaio,1998,EU-27,16800.0,100.8,Actual
+EL43,EL,Kriti,1998,EU-27,13300.0,79.8,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",1998,EU-27,10900.0,65.4,Actual
+EL52,EL,Kentriki Makedonia,1998,EU-27,11900.0,71.4,Actual
+EL53,EL,Dytiki Makedonia,1998,EU-27,12000.0,72.0,Actual
+EL54,EL,Ipeiros,1998,EU-27,10900.0,65.4,Actual
+EL61,EL,Thessalia,1998,EU-27,11200.0,67.2,Actual
+EL62,EL,Ionia Nisia,1998,EU-27,14800.0,88.8,Actual
+EL63,EL,Dytiki Ellada,1998,EU-27,11000.0,66.0,Actual
+EL64,EL,Sterea Ellada,1998,EU-27,14600.0,87.6,Actual
+EL65,EL,Peloponnisos,1998,EU-27,11400.0,68.4,Actual
+ES11,ES,Galicia,1998,EU-27,12600.0,75.6,Actual
+ES12,ES,Principado de Asturias,1998,EU-27,13600.0,81.6,Actual
+ES13,ES,Cantabria,1998,EU-27,14600.0,87.6,Actual
+ES21,ES,País Vasco,1998,EU-27,19300.0,115.8,Actual
+ES22,ES,Comunidad Foral de Navarra,1998,EU-27,20200.0,121.2,Actual
+ES23,ES,La Rioja,1998,EU-27,17800.0,106.8,Actual
+ES24,ES,Aragón,1998,EU-27,17000.0,102.0,Actual
+ES30,ES,Comunidad de Madrid,1998,EU-27,21100.0,126.6,Actual
+ES41,ES,Castilla y León,1998,EU-27,14600.0,87.6,Actual
+ES42,ES,Castilla-la Mancha,1998,EU-27,12800.0,76.8,Actual
+ES43,ES,Extremadura,1998,EU-27,10000.0,60.0,Actual
+ES51,ES,Cataluña,1998,EU-27,19300.0,115.8,Actual
+ES52,ES,Comunidad Valenciana,1998,EU-27,15100.0,90.6,Actual
+ES53,ES,Illes Balears,1998,EU-27,19500.0,117.0,Actual
+ES61,ES,Andalucía,1998,EU-27,11800.0,70.8,Actual
+ES62,ES,Región de Murcia,1998,EU-27,13300.0,79.8,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,1998,EU-27,14200.0,85.2,Actual
+ES64,ES,Ciudad Autónoma de Melilla,1998,EU-27,14300.0,85.8,Actual
+ES70,ES,Canarias,1998,EU-27,15300.0,91.8,Actual
+IE04,IE,Northern and Western,1998,EU-27,13300.0,79.8,Actual
+IE05,IE,Southern,1998,EU-27,20100.0,120.6,Actual
+IE06,IE,Eastern and Midland,1998,EU-27,24400.0,146.4,Actual
+PT11,PT,Norte,1998,EU-27,11400.0,68.4,Actual
+PT15,PT,Algarve,1998,EU-27,14000.0,84.0,Actual
+PT20,PT,Azores,1998,EU-27,10800.0,64.8,Actual
+PT30,PT,Madeira,1998,EU-27,11900.0,71.4,Actual
+EL30,EL,Attiki,1999,EU-27,19100.0,109.7,Actual
+EL41,EL,Voreio Aigaio,1999,EU-27,11000.0,63.2,Actual
+EL42,EL,Notio Aigaio,1999,EU-27,17000.0,97.6,Actual
+EL43,EL,Kriti,1999,EU-27,13600.0,78.1,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",1999,EU-27,11100.0,63.8,Actual
+EL52,EL,Kentriki Makedonia,1999,EU-27,12100.0,69.5,Actual
+EL53,EL,Dytiki Makedonia,1999,EU-27,12600.0,72.4,Actual
+EL54,EL,Ipeiros,1999,EU-27,11100.0,63.8,Actual
+EL61,EL,Thessalia,1999,EU-27,11400.0,65.5,Actual
+EL62,EL,Ionia Nisia,1999,EU-27,15000.0,86.2,Actual
+EL63,EL,Dytiki Ellada,1999,EU-27,11300.0,64.9,Actual
+EL64,EL,Sterea Ellada,1999,EU-27,14800.0,85.0,Actual
+EL65,EL,Peloponnisos,1999,EU-27,11700.0,67.2,Actual
+ES11,ES,Galicia,1999,EU-27,13100.0,75.2,Actual
+ES12,ES,Principado de Asturias,1999,EU-27,13800.0,79.3,Actual
+ES13,ES,Cantabria,1999,EU-27,15400.0,88.5,Actual
+ES21,ES,País Vasco,1999,EU-27,20400.0,117.2,Actual
+ES22,ES,Comunidad Foral de Navarra,1999,EU-27,21100.0,121.2,Actual
+ES23,ES,La Rioja,1999,EU-27,18500.0,106.3,Actual
+ES24,ES,Aragón,1999,EU-27,17500.0,100.5,Actual
+ES30,ES,Comunidad de Madrid,1999,EU-27,22200.0,127.5,Actual
+ES41,ES,Castilla y León,1999,EU-27,15300.0,87.9,Actual
+ES42,ES,Castilla-la Mancha,1999,EU-27,13200.0,75.8,Actual
+ES43,ES,Extremadura,1999,EU-27,10600.0,60.9,Actual
+ES51,ES,Cataluña,1999,EU-27,20300.0,116.6,Actual
+ES52,ES,Comunidad Valenciana,1999,EU-27,15900.0,91.3,Actual
+ES53,ES,Illes Balears,1999,EU-27,20800.0,119.5,Actual
+ES61,ES,Andalucía,1999,EU-27,12300.0,70.6,Actual
+ES62,ES,Región de Murcia,1999,EU-27,13800.0,79.3,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,1999,EU-27,14900.0,85.6,Actual
+ES64,ES,Ciudad Autónoma de Melilla,1999,EU-27,14800.0,85.0,Actual
+ES70,ES,Canarias,1999,EU-27,16500.0,94.8,Actual
+IE04,IE,Northern and Western,1999,EU-27,14400.0,82.7,Actual
+IE05,IE,Southern,1999,EU-27,21200.0,121.8,Actual
+IE06,IE,Eastern and Midland,1999,EU-27,26800.0,153.9,Actual
+PT11,PT,Norte,1999,EU-27,12000.0,68.9,Actual
+PT15,PT,Algarve,1999,EU-27,15100.0,86.7,Actual
+PT20,PT,Azores,1999,EU-27,11900.0,68.4,Actual
+PT30,PT,Madeira,1999,EU-27,13000.0,74.7,Actual
+EL30,EL,Attiki,2000,EU-27,19800.0,107.5,Actual
+EL41,EL,Voreio Aigaio,2000,EU-27,11300.0,61.4,Actual
+EL42,EL,Notio Aigaio,2000,EU-27,18200.0,98.8,Actual
+EL43,EL,Kriti,2000,EU-27,14100.0,76.6,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2000,EU-27,12100.0,65.7,Actual
+EL52,EL,Kentriki Makedonia,2000,EU-27,12800.0,69.5,Actual
+EL53,EL,Dytiki Makedonia,2000,EU-27,14400.0,78.2,Actual
+EL54,EL,Ipeiros,2000,EU-27,11900.0,64.6,Actual
+EL61,EL,Thessalia,2000,EU-27,11400.0,61.9,Actual
+EL62,EL,Ionia Nisia,2000,EU-27,15700.0,85.3,Actual
+EL63,EL,Dytiki Ellada,2000,EU-27,12000.0,65.2,Actual
+EL64,EL,Sterea Ellada,2000,EU-27,16900.0,91.8,Actual
+EL65,EL,Peloponnisos,2000,EU-27,13200.0,71.7,Actual
+ES11,ES,Galicia,2000,EU-27,13900.0,75.5,Actual
+ES12,ES,Principado de Asturias,2000,EU-27,14900.0,80.9,Actual
+ES13,ES,Cantabria,2000,EU-27,16800.0,91.2,Actual
+ES21,ES,País Vasco,2000,EU-27,22000.0,119.5,Actual
+ES22,ES,Comunidad Foral de Navarra,2000,EU-27,23100.0,125.4,Actual
+ES23,ES,La Rioja,2000,EU-27,20200.0,109.7,Actual
+ES24,ES,Aragón,2000,EU-27,19100.0,103.7,Actual
+ES30,ES,Comunidad de Madrid,2000,EU-27,23800.0,129.2,Actual
+ES41,ES,Castilla y León,2000,EU-27,16200.0,88.0,Actual
+ES42,ES,Castilla-la Mancha,2000,EU-27,14400.0,78.2,Actual
+ES43,ES,Extremadura,2000,EU-27,11800.0,64.1,Actual
+ES51,ES,Cataluña,2000,EU-27,21900.0,118.9,Actual
+ES52,ES,Comunidad Valenciana,2000,EU-27,17100.0,92.9,Actual
+ES53,ES,Illes Balears,2000,EU-27,22500.0,122.2,Actual
+ES61,ES,Andalucía,2000,EU-27,13400.0,72.8,Actual
+ES62,ES,Región de Murcia,2000,EU-27,15400.0,83.6,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2000,EU-27,15000.0,81.5,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2000,EU-27,15000.0,81.5,Actual
+ES70,ES,Canarias,2000,EU-27,16800.0,91.2,Actual
+IE04,IE,Northern and Western,2000,EU-27,16400.0,89.1,Actual
+IE05,IE,Southern,2000,EU-27,22400.0,121.6,Actual
+IE06,IE,Eastern and Midland,2000,EU-27,30400.0,165.1,Actual
+PT11,PT,Norte,2000,EU-27,12600.0,68.4,Actual
+PT15,PT,Algarve,2000,EU-27,16200.0,88.0,Actual
+PT20,PT,Azores,2000,EU-27,12500.0,67.9,Actual
+PT30,PT,Madeira,2000,EU-27,14000.0,76.0,Actual
+EL30,EL,Attiki,2001,EU-27,21300.0,110.6,Actual
+EL41,EL,Voreio Aigaio,2001,EU-27,12200.0,63.4,Actual
+EL42,EL,Notio Aigaio,2001,EU-27,19000.0,98.7,Actual
+EL43,EL,Kriti,2001,EU-27,15500.0,80.5,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2001,EU-27,12800.0,66.5,Actual
+EL52,EL,Kentriki Makedonia,2001,EU-27,13800.0,71.7,Actual
+EL53,EL,Dytiki Makedonia,2001,EU-27,15300.0,79.5,Actual
+EL54,EL,Ipeiros,2001,EU-27,12800.0,66.5,Actual
+EL61,EL,Thessalia,2001,EU-27,12400.0,64.4,Actual
+EL62,EL,Ionia Nisia,2001,EU-27,17000.0,88.3,Actual
+EL63,EL,Dytiki Ellada,2001,EU-27,12900.0,67.0,Actual
+EL64,EL,Sterea Ellada,2001,EU-27,17900.0,93.0,Actual
+EL65,EL,Peloponnisos,2001,EU-27,14300.0,74.3,Actual
+ES11,ES,Galicia,2001,EU-27,14800.0,76.9,Actual
+ES12,ES,Principado de Asturias,2001,EU-27,15900.0,82.6,Actual
+ES13,ES,Cantabria,2001,EU-27,17900.0,93.0,Actual
+ES21,ES,País Vasco,2001,EU-27,23100.0,120.0,Actual
+ES22,ES,Comunidad Foral de Navarra,2001,EU-27,24100.0,125.2,Actual
+ES23,ES,La Rioja,2001,EU-27,21100.0,109.6,Actual
+ES24,ES,Aragón,2001,EU-27,20100.0,104.4,Actual
+ES30,ES,Comunidad de Madrid,2001,EU-27,25200.0,130.9,Actual
+ES41,ES,Castilla y León,2001,EU-27,17100.0,88.8,Actual
+ES42,ES,Castilla-la Mancha,2001,EU-27,15300.0,79.5,Actual
+ES43,ES,Extremadura,2001,EU-27,12500.0,64.9,Actual
+ES51,ES,Cataluña,2001,EU-27,23200.0,120.5,Actual
+ES52,ES,Comunidad Valenciana,2001,EU-27,18200.0,94.5,Actual
+ES53,ES,Illes Balears,2001,EU-27,23600.0,122.6,Actual
+ES61,ES,Andalucía,2001,EU-27,14100.0,73.2,Actual
+ES62,ES,Región de Murcia,2001,EU-27,16200.0,84.1,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2001,EU-27,15300.0,79.5,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2001,EU-27,15200.0,78.9,Actual
+ES70,ES,Canarias,2001,EU-27,17800.0,92.4,Actual
+IE04,IE,Northern and Western,2001,EU-27,17800.0,92.4,Actual
+IE05,IE,Southern,2001,EU-27,24400.0,126.7,Actual
+IE06,IE,Eastern and Midland,2001,EU-27,32400.0,168.3,Actual
+PT11,PT,Norte,2001,EU-27,13100.0,68.0,Actual
+PT15,PT,Algarve,2001,EU-27,17000.0,88.3,Actual
+PT20,PT,Azores,2001,EU-27,13500.0,70.1,Actual
+PT30,PT,Madeira,2001,EU-27,14200.0,73.8,Actual
+EL30,EL,Attiki,2002,EU-27,23300.0,117.2,Actual
+EL41,EL,Voreio Aigaio,2002,EU-27,12500.0,62.9,Actual
+EL42,EL,Notio Aigaio,2002,EU-27,19100.0,96.1,Actual
+EL43,EL,Kriti,2002,EU-27,16500.0,83.0,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2002,EU-27,13400.0,67.4,Actual
+EL52,EL,Kentriki Makedonia,2002,EU-27,14700.0,73.9,Actual
+EL53,EL,Dytiki Makedonia,2002,EU-27,15700.0,79.0,Actual
+EL54,EL,Ipeiros,2002,EU-27,13600.0,68.4,Actual
+EL61,EL,Thessalia,2002,EU-27,14100.0,70.9,Actual
+EL62,EL,Ionia Nisia,2002,EU-27,17100.0,86.0,Actual
+EL63,EL,Dytiki Ellada,2002,EU-27,13800.0,69.4,Actual
+EL64,EL,Sterea Ellada,2002,EU-27,18400.0,92.6,Actual
+EL65,EL,Peloponnisos,2002,EU-27,14900.0,74.9,Actual
+ES11,ES,Galicia,2002,EU-27,15700.0,79.0,Actual
+ES12,ES,Principado de Asturias,2002,EU-27,16800.0,84.5,Actual
+ES13,ES,Cantabria,2002,EU-27,18900.0,95.1,Actual
+ES21,ES,País Vasco,2002,EU-27,24300.0,122.2,Actual
+ES22,ES,Comunidad Foral de Navarra,2002,EU-27,25200.0,126.8,Actual
+ES23,ES,La Rioja,2002,EU-27,21900.0,110.2,Actual
+ES24,ES,Aragón,2002,EU-27,21500.0,108.1,Actual
+ES30,ES,Comunidad de Madrid,2002,EU-27,26400.0,132.8,Actual
+ES41,ES,Castilla y León,2002,EU-27,18100.0,91.0,Actual
+ES42,ES,Castilla-la Mancha,2002,EU-27,16200.0,81.5,Actual
+ES43,ES,Extremadura,2002,EU-27,13300.0,66.9,Actual
+ES51,ES,Cataluña,2002,EU-27,24200.0,121.7,Actual
+ES52,ES,Comunidad Valenciana,2002,EU-27,19000.0,95.6,Actual
+ES53,ES,Illes Balears,2002,EU-27,24200.0,121.7,Actual
+ES61,ES,Andalucía,2002,EU-27,15000.0,75.4,Actual
+ES62,ES,Región de Murcia,2002,EU-27,17200.0,86.5,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2002,EU-27,16200.0,81.5,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2002,EU-27,16000.0,80.5,Actual
+ES70,ES,Canarias,2002,EU-27,18600.0,93.6,Actual
+IE04,IE,Northern and Western,2002,EU-27,19000.0,95.6,Actual
+IE05,IE,Southern,2002,EU-27,26400.0,132.8,Actual
+IE06,IE,Eastern and Midland,2002,EU-27,34400.0,173.0,Actual
+PT11,PT,Norte,2002,EU-27,13400.0,67.4,Actual
+PT15,PT,Algarve,2002,EU-27,17700.0,89.0,Actual
+PT20,PT,Azores,2002,EU-27,14300.0,71.9,Actual
+PT30,PT,Madeira,2002,EU-27,15700.0,79.0,Actual
+EL30,EL,Attiki,2003,EU-27,24700.0,121.3,Actual
+EL41,EL,Voreio Aigaio,2003,EU-27,14500.0,71.2,Actual
+EL42,EL,Notio Aigaio,2003,EU-27,20700.0,101.6,Actual
+EL43,EL,Kriti,2003,EU-27,17200.0,84.4,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2003,EU-27,13900.0,68.2,Actual
+EL52,EL,Kentriki Makedonia,2003,EU-27,15300.0,75.1,Actual
+EL53,EL,Dytiki Makedonia,2003,EU-27,17000.0,83.5,Actual
+EL54,EL,Ipeiros,2003,EU-27,14200.0,69.7,Actual
+EL61,EL,Thessalia,2003,EU-27,15400.0,75.6,Actual
+EL62,EL,Ionia Nisia,2003,EU-27,18900.0,92.8,Actual
+EL63,EL,Dytiki Ellada,2003,EU-27,14600.0,71.7,Actual
+EL64,EL,Sterea Ellada,2003,EU-27,19400.0,95.2,Actual
+EL65,EL,Peloponnisos,2003,EU-27,15700.0,77.1,Actual
+ES11,ES,Galicia,2003,EU-27,16400.0,80.5,Actual
+ES12,ES,Principado de Asturias,2003,EU-27,17300.0,84.9,Actual
+ES13,ES,Cantabria,2003,EU-27,19200.0,94.3,Actual
+ES21,ES,País Vasco,2003,EU-27,25000.0,122.7,Actual
+ES22,ES,Comunidad Foral de Navarra,2003,EU-27,25800.0,126.7,Actual
+ES23,ES,La Rioja,2003,EU-27,22600.0,110.9,Actual
+ES24,ES,Aragón,2003,EU-27,22200.0,109.0,Actual
+ES30,ES,Comunidad de Madrid,2003,EU-27,27000.0,132.5,Actual
+ES41,ES,Castilla y León,2003,EU-27,18700.0,91.8,Actual
+ES42,ES,Castilla-la Mancha,2003,EU-27,16800.0,82.5,Actual
+ES43,ES,Extremadura,2003,EU-27,13800.0,67.7,Actual
+ES51,ES,Cataluña,2003,EU-27,24700.0,121.3,Actual
+ES52,ES,Comunidad Valenciana,2003,EU-27,19300.0,94.7,Actual
+ES53,ES,Illes Balears,2003,EU-27,23900.0,117.3,Actual
+ES61,ES,Andalucía,2003,EU-27,15800.0,77.6,Actual
+ES62,ES,Región de Murcia,2003,EU-27,17700.0,86.9,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2003,EU-27,16800.0,82.5,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2003,EU-27,16800.0,82.5,Actual
+ES70,ES,Canarias,2003,EU-27,18900.0,92.8,Actual
+IE04,IE,Northern and Western,2003,EU-27,19400.0,95.2,Actual
+IE05,IE,Southern,2003,EU-27,26600.0,130.6,Actual
+IE06,IE,Eastern and Midland,2003,EU-27,36100.0,177.2,Actual
+PT11,PT,Norte,2003,EU-27,13500.0,66.3,Actual
+PT15,PT,Algarve,2003,EU-27,18400.0,90.3,Actual
+PT20,PT,Azores,2003,EU-27,14900.0,73.1,Actual
+PT30,PT,Madeira,2003,EU-27,16400.0,80.5,Actual
+EL30,EL,Attiki,2004,EU-27,26300.0,123.8,Actual
+EL41,EL,Voreio Aigaio,2004,EU-27,15000.0,70.6,Actual
+EL42,EL,Notio Aigaio,2004,EU-27,22200.0,104.5,Actual
+EL43,EL,Kriti,2004,EU-27,18700.0,88.1,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2004,EU-27,14600.0,68.7,Actual
+EL52,EL,Kentriki Makedonia,2004,EU-27,16500.0,77.7,Actual
+EL53,EL,Dytiki Makedonia,2004,EU-27,17900.0,84.3,Actual
+EL54,EL,Ipeiros,2004,EU-27,14400.0,67.8,Actual
+EL61,EL,Thessalia,2004,EU-27,16200.0,76.3,Actual
+EL62,EL,Ionia Nisia,2004,EU-27,20000.0,94.2,Actual
+EL63,EL,Dytiki Ellada,2004,EU-27,15600.0,73.5,Actual
+EL64,EL,Sterea Ellada,2004,EU-27,19800.0,93.2,Actual
+EL65,EL,Peloponnisos,2004,EU-27,16100.0,75.8,Actual
+ES11,ES,Galicia,2004,EU-27,17400.0,81.9,Actual
+ES12,ES,Principado de Asturias,2004,EU-27,18200.0,85.7,Actual
+ES13,ES,Cantabria,2004,EU-27,20000.0,94.2,Actual
+ES21,ES,País Vasco,2004,EU-27,26100.0,122.9,Actual
+ES22,ES,Comunidad Foral de Navarra,2004,EU-27,26800.0,126.2,Actual
+ES23,ES,La Rioja,2004,EU-27,23100.0,108.8,Actual
+ES24,ES,Aragón,2004,EU-27,23100.0,108.8,Actual
+ES30,ES,Comunidad de Madrid,2004,EU-27,28100.0,132.3,Actual
+ES41,ES,Castilla y León,2004,EU-27,19600.0,92.3,Actual
+ES42,ES,Castilla-la Mancha,2004,EU-27,17400.0,81.9,Actual
+ES43,ES,Extremadura,2004,EU-27,14500.0,68.3,Actual
+ES51,ES,Cataluña,2004,EU-27,25500.0,120.1,Actual
+ES52,ES,Comunidad Valenciana,2004,EU-27,19900.0,93.7,Actual
+ES53,ES,Illes Balears,2004,EU-27,24500.0,115.4,Actual
+ES61,ES,Andalucía,2004,EU-27,16600.0,78.2,Actual
+ES62,ES,Región de Murcia,2004,EU-27,18300.0,86.2,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2004,EU-27,17500.0,82.4,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2004,EU-27,17800.0,83.8,Actual
+ES70,ES,Canarias,2004,EU-27,19200.0,90.4,Actual
+IE04,IE,Northern and Western,2004,EU-27,20800.0,97.9,Actual
+IE05,IE,Southern,2004,EU-27,27900.0,131.4,Actual
+IE06,IE,Eastern and Midland,2004,EU-27,38400.0,180.8,Actual
+PT11,PT,Norte,2004,EU-27,13700.0,64.5,Actual
+PT15,PT,Algarve,2004,EU-27,18600.0,87.6,Actual
+PT20,PT,Azores,2004,EU-27,15200.0,71.6,Actual
+PT30,PT,Madeira,2004,EU-27,17400.0,81.9,Actual
+EL30,EL,Attiki,2005,EU-27,26700.0,120.9,Actual
+EL41,EL,Voreio Aigaio,2005,EU-27,15600.0,70.6,Actual
+EL42,EL,Notio Aigaio,2005,EU-27,22900.0,103.7,Actual
+EL43,EL,Kriti,2005,EU-27,18500.0,83.8,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2005,EU-27,14800.0,67.0,Actual
+EL52,EL,Kentriki Makedonia,2005,EU-27,16200.0,73.3,Actual
+EL53,EL,Dytiki Makedonia,2005,EU-27,18300.0,82.8,Actual
+EL54,EL,Ipeiros,2005,EU-27,14400.0,65.2,Actual
+EL61,EL,Thessalia,2005,EU-27,15700.0,71.1,Actual
+EL62,EL,Ionia Nisia,2005,EU-27,20700.0,93.7,Actual
+EL63,EL,Dytiki Ellada,2005,EU-27,15800.0,71.5,Actual
+EL64,EL,Sterea Ellada,2005,EU-27,20200.0,91.5,Actual
+EL65,EL,Peloponnisos,2005,EU-27,16400.0,74.2,Actual
+ES11,ES,Galicia,2005,EU-27,18700.0,84.7,Actual
+ES12,ES,Principado de Asturias,2005,EU-27,19700.0,89.2,Actual
+ES13,ES,Cantabria,2005,EU-27,21300.0,96.4,Actual
+ES21,ES,País Vasco,2005,EU-27,27800.0,125.9,Actual
+ES22,ES,Comunidad Foral de Navarra,2005,EU-27,28300.0,128.1,Actual
+ES23,ES,La Rioja,2005,EU-27,24300.0,110.0,Actual
+ES24,ES,Aragón,2005,EU-27,24400.0,110.5,Actual
+ES30,ES,Comunidad de Madrid,2005,EU-27,29900.0,135.4,Actual
+ES41,ES,Castilla y León,2005,EU-27,20700.0,93.7,Actual
+ES42,ES,Castilla-la Mancha,2005,EU-27,18600.0,84.2,Actual
+ES43,ES,Extremadura,2005,EU-27,15700.0,71.1,Actual
+ES51,ES,Cataluña,2005,EU-27,26800.0,121.3,Actual
+ES52,ES,Comunidad Valenciana,2005,EU-27,20800.0,94.2,Actual
+ES53,ES,Illes Balears,2005,EU-27,25600.0,115.9,Actual
+ES61,ES,Andalucía,2005,EU-27,17700.0,80.1,Actual
+ES62,ES,Región de Murcia,2005,EU-27,19400.0,87.8,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2005,EU-27,18200.0,82.4,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2005,EU-27,18400.0,83.3,Actual
+ES70,ES,Canarias,2005,EU-27,19900.0,90.1,Actual
+IE04,IE,Northern and Western,2005,EU-27,22000.0,99.6,Actual
+IE05,IE,Southern,2005,EU-27,28600.0,129.5,Actual
+IE06,IE,Eastern and Midland,2005,EU-27,40600.0,183.8,Actual
+PT11,PT,Norte,2005,EU-27,14600.0,66.1,Actual
+PT15,PT,Algarve,2005,EU-27,19900.0,90.1,Actual
+PT20,PT,Azores,2005,EU-27,16300.0,73.8,Actual
+PT30,PT,Madeira,2005,EU-27,18700.0,84.7,Actual
+EL30,EL,Attiki,2006,EU-27,29600.0,127.0,Actual
+EL41,EL,Voreio Aigaio,2006,EU-27,17300.0,74.2,Actual
+EL42,EL,Notio Aigaio,2006,EU-27,24600.0,105.5,Actual
+EL43,EL,Kriti,2006,EU-27,19900.0,85.4,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2006,EU-27,15100.0,64.8,Actual
+EL52,EL,Kentriki Makedonia,2006,EU-27,17600.0,75.5,Actual
+EL53,EL,Dytiki Makedonia,2006,EU-27,19700.0,84.5,Actual
+EL54,EL,Ipeiros,2006,EU-27,15400.0,66.0,Actual
+EL61,EL,Thessalia,2006,EU-27,17000.0,72.9,Actual
+EL62,EL,Ionia Nisia,2006,EU-27,21900.0,93.9,Actual
+EL63,EL,Dytiki Ellada,2006,EU-27,17500.0,75.1,Actual
+EL64,EL,Sterea Ellada,2006,EU-27,20900.0,89.6,Actual
+EL65,EL,Peloponnisos,2006,EU-27,18100.0,77.6,Actual
+ES11,ES,Galicia,2006,EU-27,20500.0,87.9,Actual
+ES12,ES,Principado de Asturias,2006,EU-27,21700.0,93.1,Actual
+ES13,ES,Cantabria,2006,EU-27,22900.0,98.2,Actual
+ES21,ES,País Vasco,2006,EU-27,30300.0,130.0,Actual
+ES22,ES,Comunidad Foral de Navarra,2006,EU-27,30400.0,130.4,Actual
+ES23,ES,La Rioja,2006,EU-27,26300.0,112.8,Actual
+ES24,ES,Aragón,2006,EU-27,26400.0,113.2,Actual
+ES30,ES,Comunidad de Madrid,2006,EU-27,32500.0,139.4,Actual
+ES41,ES,Castilla y León,2006,EU-27,22300.0,95.6,Actual
+ES42,ES,Castilla-la Mancha,2006,EU-27,20000.0,85.8,Actual
+ES43,ES,Extremadura,2006,EU-27,16900.0,72.5,Actual
+ES51,ES,Cataluña,2006,EU-27,28900.0,124.0,Actual
+ES52,ES,Comunidad Valenciana,2006,EU-27,22300.0,95.6,Actual
+ES53,ES,Illes Balears,2006,EU-27,27300.0,117.1,Actual
+ES61,ES,Andalucía,2006,EU-27,19000.0,81.5,Actual
+ES62,ES,Región de Murcia,2006,EU-27,20800.0,89.2,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2006,EU-27,19600.0,84.1,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2006,EU-27,19500.0,83.6,Actual
+ES70,ES,Canarias,2006,EU-27,21000.0,90.1,Actual
+IE04,IE,Northern and Western,2006,EU-27,22300.0,95.6,Actual
+IE05,IE,Southern,2006,EU-27,30600.0,131.2,Actual
+IE06,IE,Eastern and Midland,2006,EU-27,43300.0,185.7,Actual
+PT11,PT,Norte,2006,EU-27,15500.0,66.5,Actual
+PT15,PT,Algarve,2006,EU-27,21100.0,90.5,Actual
+PT20,PT,Azores,2006,EU-27,17200.0,73.8,Actual
+PT30,PT,Madeira,2006,EU-27,19600.0,84.1,Actual
+EL30,EL,Attiki,2007,EU-27,30300.0,122.8,Actual
+EL41,EL,Voreio Aigaio,2007,EU-27,17800.0,72.1,Actual
+EL42,EL,Notio Aigaio,2007,EU-27,25000.0,101.3,Actual
+EL43,EL,Kriti,2007,EU-27,19900.0,80.7,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2007,EU-27,15900.0,64.4,Actual
+EL52,EL,Kentriki Makedonia,2007,EU-27,18300.0,74.2,Actual
+EL53,EL,Dytiki Makedonia,2007,EU-27,19200.0,77.8,Actual
+EL54,EL,Ipeiros,2007,EU-27,15500.0,62.8,Actual
+EL61,EL,Thessalia,2007,EU-27,17100.0,69.3,Actual
+EL62,EL,Ionia Nisia,2007,EU-27,22300.0,90.4,Actual
+EL63,EL,Dytiki Ellada,2007,EU-27,17700.0,71.7,Actual
+EL64,EL,Sterea Ellada,2007,EU-27,20900.0,84.7,Actual
+EL65,EL,Peloponnisos,2007,EU-27,18500.0,75.0,Actual
+ES11,ES,Galicia,2007,EU-27,22000.0,89.2,Actual
+ES12,ES,Principado de Asturias,2007,EU-27,23100.0,93.6,Actual
+ES13,ES,Cantabria,2007,EU-27,24200.0,98.1,Actual
+ES21,ES,País Vasco,2007,EU-27,32000.0,129.7,Actual
+ES22,ES,Comunidad Foral de Navarra,2007,EU-27,31600.0,128.1,Actual
+ES23,ES,La Rioja,2007,EU-27,27500.0,111.5,Actual
+ES24,ES,Aragón,2007,EU-27,28100.0,113.9,Actual
+ES30,ES,Comunidad de Madrid,2007,EU-27,34100.0,138.2,Actual
+ES41,ES,Castilla y León,2007,EU-27,23500.0,95.3,Actual
+ES42,ES,Castilla-la Mancha,2007,EU-27,21100.0,85.5,Actual
+ES43,ES,Extremadura,2007,EU-27,18000.0,73.0,Actual
+ES51,ES,Cataluña,2007,EU-27,30200.0,122.4,Actual
+ES52,ES,Comunidad Valenciana,2007,EU-27,23200.0,94.0,Actual
+ES53,ES,Illes Balears,2007,EU-27,28100.0,113.9,Actual
+ES61,ES,Andalucía,2007,EU-27,20000.0,81.1,Actual
+ES62,ES,Región de Murcia,2007,EU-27,21900.0,88.8,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2007,EU-27,20500.0,83.1,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2007,EU-27,19900.0,80.7,Actual
+ES70,ES,Canarias,2007,EU-27,21900.0,88.8,Actual
+IE04,IE,Northern and Western,2007,EU-27,24100.0,97.7,Actual
+IE05,IE,Southern,2007,EU-27,32100.0,130.1,Actual
+IE06,IE,Eastern and Midland,2007,EU-27,45200.0,183.2,Actual
+PT11,PT,Norte,2007,EU-27,16200.0,65.7,Actual
+PT15,PT,Algarve,2007,EU-27,21800.0,88.4,Actual
+PT20,PT,Azores,2007,EU-27,17800.0,72.1,Actual
+PT30,PT,Madeira,2007,EU-27,20100.0,81.5,Actual
+EL30,EL,Attiki,2008,EU-27,31400.0,123.7,Actual
+EL41,EL,Voreio Aigaio,2008,EU-27,18800.0,74.0,Actual
+EL42,EL,Notio Aigaio,2008,EU-27,26600.0,104.7,Actual
+EL43,EL,Kriti,2008,EU-27,20800.0,81.9,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2008,EU-27,16700.0,65.8,Actual
+EL52,EL,Kentriki Makedonia,2008,EU-27,18900.0,74.4,Actual
+EL53,EL,Dytiki Makedonia,2008,EU-27,19200.0,75.6,Actual
+EL54,EL,Ipeiros,2008,EU-27,15700.0,61.8,Actual
+EL61,EL,Thessalia,2008,EU-27,17700.0,69.7,Actual
+EL62,EL,Ionia Nisia,2008,EU-27,23400.0,92.1,Actual
+EL63,EL,Dytiki Ellada,2008,EU-27,17900.0,70.5,Actual
+EL64,EL,Sterea Ellada,2008,EU-27,21400.0,84.3,Actual
+EL65,EL,Peloponnisos,2008,EU-27,19100.0,75.2,Actual
+ES11,ES,Galicia,2008,EU-27,22600.0,89.0,Actual
+ES12,ES,Principado de Asturias,2008,EU-27,23500.0,92.5,Actual
+ES13,ES,Cantabria,2008,EU-27,24400.0,96.1,Actual
+ES21,ES,País Vasco,2008,EU-27,32800.0,129.2,Actual
+ES22,ES,Comunidad Foral de Navarra,2008,EU-27,32000.0,126.0,Actual
+ES23,ES,La Rioja,2008,EU-27,27800.0,109.5,Actual
+ES24,ES,Aragón,2008,EU-27,28400.0,111.8,Actual
+ES30,ES,Comunidad de Madrid,2008,EU-27,34400.0,135.5,Actual
+ES41,ES,Castilla y León,2008,EU-27,23600.0,92.9,Actual
+ES42,ES,Castilla-la Mancha,2008,EU-27,21300.0,83.9,Actual
+ES43,ES,Extremadura,2008,EU-27,18500.0,72.9,Actual
+ES51,ES,Cataluña,2008,EU-27,30200.0,118.9,Actual
+ES52,ES,Comunidad Valenciana,2008,EU-27,23300.0,91.8,Actual
+ES53,ES,Illes Balears,2008,EU-27,28200.0,111.0,Actual
+ES61,ES,Andalucía,2008,EU-27,19900.0,78.4,Actual
+ES62,ES,Región de Murcia,2008,EU-27,22100.0,87.0,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2008,EU-27,20900.0,82.3,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2008,EU-27,20100.0,79.2,Actual
+ES70,ES,Canarias,2008,EU-27,21900.0,86.2,Actual
+IE04,IE,Northern and Western,2008,EU-27,22700.0,89.4,Actual
+IE05,IE,Southern,2008,EU-27,28700.0,113.0,Actual
+IE06,IE,Eastern and Midland,2008,EU-27,42600.0,167.8,Actual
+PT11,PT,Norte,2008,EU-27,16600.0,65.4,Actual
+PT15,PT,Algarve,2008,EU-27,22100.0,87.0,Actual
+PT20,PT,Azores,2008,EU-27,18500.0,72.9,Actual
+PT30,PT,Madeira,2008,EU-27,20600.0,81.1,Actual
+EL30,EL,Attiki,2009,EU-27,30400.0,125.5,Actual
+EL41,EL,Voreio Aigaio,2009,EU-27,17900.0,73.9,Actual
+EL42,EL,Notio Aigaio,2009,EU-27,24400.0,100.7,Actual
+EL43,EL,Kriti,2009,EU-27,19800.0,81.7,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2009,EU-27,16000.0,66.0,Actual
+EL52,EL,Kentriki Makedonia,2009,EU-27,18000.0,74.3,Actual
+EL53,EL,Dytiki Makedonia,2009,EU-27,19100.0,78.8,Actual
+EL54,EL,Ipeiros,2009,EU-27,15000.0,61.9,Actual
+EL61,EL,Thessalia,2009,EU-27,16800.0,69.4,Actual
+EL62,EL,Ionia Nisia,2009,EU-27,21500.0,88.8,Actual
+EL63,EL,Dytiki Ellada,2009,EU-27,16700.0,68.9,Actual
+EL64,EL,Sterea Ellada,2009,EU-27,20000.0,82.6,Actual
+EL65,EL,Peloponnisos,2009,EU-27,18300.0,75.5,Actual
+ES11,ES,Galicia,2009,EU-27,21300.0,87.9,Actual
+ES12,ES,Principado de Asturias,2009,EU-27,21800.0,90.0,Actual
+ES13,ES,Cantabria,2009,EU-27,22900.0,94.5,Actual
+ES21,ES,País Vasco,2009,EU-27,30700.0,126.7,Actual
+ES22,ES,Comunidad Foral de Navarra,2009,EU-27,30000.0,123.8,Actual
+ES23,ES,La Rioja,2009,EU-27,26000.0,107.3,Actual
+ES24,ES,Aragón,2009,EU-27,26400.0,109.0,Actual
+ES30,ES,Comunidad de Madrid,2009,EU-27,33000.0,136.2,Actual
+ES41,ES,Castilla y León,2009,EU-27,22500.0,92.9,Actual
+ES42,ES,Castilla-la Mancha,2009,EU-27,19900.0,82.1,Actual
+ES43,ES,Extremadura,2009,EU-27,17600.0,72.7,Actual
+ES51,ES,Cataluña,2009,EU-27,28300.0,116.8,Actual
+ES52,ES,Comunidad Valenciana,2009,EU-27,21500.0,88.8,Actual
+ES53,ES,Illes Balears,2009,EU-27,26100.0,107.7,Actual
+ES61,ES,Andalucía,2009,EU-27,18600.0,76.8,Actual
+ES62,ES,Región de Murcia,2009,EU-27,20400.0,84.2,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2009,EU-27,20000.0,82.6,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2009,EU-27,19200.0,79.3,Actual
+ES70,ES,Canarias,2009,EU-27,20400.0,84.2,Actual
+IE04,IE,Northern and Western,2009,EU-27,18700.0,77.2,Actual
+IE05,IE,Southern,2009,EU-27,28200.0,116.4,Actual
+IE06,IE,Eastern and Midland,2009,EU-27,38300.0,158.1,Actual
+PT11,PT,Norte,2009,EU-27,16000.0,66.0,Actual
+PT15,PT,Algarve,2009,EU-27,20400.0,84.2,Actual
+PT20,PT,Azores,2009,EU-27,18100.0,74.7,Actual
+PT30,PT,Madeira,2009,EU-27,19700.0,81.3,Actual
+EL30,EL,Attiki,2010,EU-27,28400.0,113.2,Actual
+EL41,EL,Voreio Aigaio,2010,EU-27,16400.0,65.4,Actual
+EL42,EL,Notio Aigaio,2010,EU-27,22600.0,90.1,Actual
+EL43,EL,Kriti,2010,EU-27,18200.0,72.5,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2010,EU-27,15600.0,62.2,Actual
+EL52,EL,Kentriki Makedonia,2010,EU-27,16500.0,65.8,Actual
+EL53,EL,Dytiki Makedonia,2010,EU-27,18900.0,75.3,Actual
+EL54,EL,Ipeiros,2010,EU-27,14400.0,57.4,Actual
+EL61,EL,Thessalia,2010,EU-27,15100.0,60.2,Actual
+EL62,EL,Ionia Nisia,2010,EU-27,19900.0,79.3,Actual
+EL63,EL,Dytiki Ellada,2010,EU-27,15900.0,63.4,Actual
+EL64,EL,Sterea Ellada,2010,EU-27,18500.0,73.7,Actual
+EL65,EL,Peloponnisos,2010,EU-27,17100.0,68.1,Actual
+ES11,ES,Galicia,2010,EU-27,21300.0,84.9,Actual
+ES12,ES,Principado de Asturias,2010,EU-27,21900.0,87.3,Actual
+ES13,ES,Cantabria,2010,EU-27,22800.0,90.9,Actual
+ES21,ES,País Vasco,2010,EU-27,30800.0,122.7,Actual
+ES22,ES,Comunidad Foral de Navarra,2010,EU-27,29700.0,118.4,Actual
+ES23,ES,La Rioja,2010,EU-27,26100.0,104.0,Actual
+ES24,ES,Aragón,2010,EU-27,26400.0,105.2,Actual
+ES30,ES,Comunidad de Madrid,2010,EU-27,32400.0,129.1,Actual
+ES41,ES,Castilla y León,2010,EU-27,22400.0,89.3,Actual
+ES42,ES,Castilla-la Mancha,2010,EU-27,19600.0,78.1,Actual
+ES43,ES,Extremadura,2010,EU-27,17700.0,70.5,Actual
+ES51,ES,Cataluña,2010,EU-27,28200.0,112.4,Actual
+ES52,ES,Comunidad Valenciana,2010,EU-27,21200.0,84.5,Actual
+ES53,ES,Illes Balears,2010,EU-27,25700.0,102.4,Actual
+ES61,ES,Andalucía,2010,EU-27,18300.0,72.9,Actual
+ES62,ES,Región de Murcia,2010,EU-27,20300.0,80.9,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2010,EU-27,19300.0,76.9,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2010,EU-27,18400.0,73.3,Actual
+ES70,ES,Canarias,2010,EU-27,20200.0,80.5,Actual
+IE04,IE,Northern and Western,2010,EU-27,21200.0,84.5,Actual
+IE05,IE,Southern,2010,EU-27,28200.0,112.4,Actual
+IE06,IE,Eastern and Midland,2010,EU-27,40200.0,160.2,Actual
+PT11,PT,Norte,2010,EU-27,16600.0,66.2,Actual
+PT15,PT,Algarve,2010,EU-27,20500.0,81.7,Actual
+PT20,PT,Azores,2010,EU-27,18600.0,74.1,Actual
+PT30,PT,Madeira,2010,EU-27,20100.0,80.1,Actual
+EL30,EL,Attiki,2011,EU-27,25900.0,100.2,Actual
+EL41,EL,Voreio Aigaio,2011,EU-27,15000.0,58.0,Actual
+EL42,EL,Notio Aigaio,2011,EU-27,20500.0,79.3,Actual
+EL43,EL,Kriti,2011,EU-27,16000.0,61.9,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2011,EU-27,13500.0,52.2,Actual
+EL52,EL,Kentriki Makedonia,2011,EU-27,15100.0,58.4,Actual
+EL53,EL,Dytiki Makedonia,2011,EU-27,18500.0,71.5,Actual
+EL54,EL,Ipeiros,2011,EU-27,13300.0,51.4,Actual
+EL61,EL,Thessalia,2011,EU-27,13600.0,52.6,Actual
+EL62,EL,Ionia Nisia,2011,EU-27,17100.0,66.1,Actual
+EL63,EL,Dytiki Ellada,2011,EU-27,14200.0,54.9,Actual
+EL64,EL,Sterea Ellada,2011,EU-27,17000.0,65.7,Actual
+EL65,EL,Peloponnisos,2011,EU-27,15800.0,61.1,Actual
+ES11,ES,Galicia,2011,EU-27,21000.0,81.2,Actual
+ES12,ES,Principado de Asturias,2011,EU-27,21600.0,83.5,Actual
+ES13,ES,Cantabria,2011,EU-27,22400.0,86.6,Actual
+ES21,ES,País Vasco,2011,EU-27,30500.0,117.9,Actual
+ES22,ES,Comunidad Foral de Navarra,2011,EU-27,29500.0,114.1,Actual
+ES23,ES,La Rioja,2011,EU-27,25800.0,99.8,Actual
+ES24,ES,Aragón,2011,EU-27,26100.0,100.9,Actual
+ES30,ES,Comunidad de Madrid,2011,EU-27,32500.0,125.7,Actual
+ES41,ES,Castilla y León,2011,EU-27,22300.0,86.2,Actual
+ES42,ES,Castilla-la Mancha,2011,EU-27,19400.0,75.0,Actual
+ES43,ES,Extremadura,2011,EU-27,17300.0,66.9,Actual
+ES51,ES,Cataluña,2011,EU-27,27800.0,107.5,Actual
+ES52,ES,Comunidad Valenciana,2011,EU-27,20900.0,80.8,Actual
+ES53,ES,Illes Balears,2011,EU-27,25400.0,98.2,Actual
+ES61,ES,Andalucía,2011,EU-27,18100.0,70.0,Actual
+ES62,ES,Región de Murcia,2011,EU-27,19800.0,76.6,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2011,EU-27,18800.0,72.7,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2011,EU-27,17900.0,69.2,Actual
+ES70,ES,Canarias,2011,EU-27,19900.0,77.0,Actual
+IE04,IE,Northern and Western,2011,EU-27,20500.0,79.3,Actual
+IE05,IE,Southern,2011,EU-27,29700.0,114.8,Actual
+IE06,IE,Eastern and Midland,2011,EU-27,41700.0,161.3,Actual
+PT11,PT,Norte,2011,EU-27,16200.0,62.6,Actual
+PT15,PT,Algarve,2011,EU-27,19500.0,75.4,Actual
+PT20,PT,Azores,2011,EU-27,17900.0,69.2,Actual
+PT30,PT,Madeira,2011,EU-27,19800.0,76.6,Actual
+EL30,EL,Attiki,2012,EU-27,24200.0,93.2,Actual
+EL41,EL,Voreio Aigaio,2012,EU-27,14400.0,55.5,Actual
+EL42,EL,Notio Aigaio,2012,EU-27,19400.0,74.7,Actual
+EL43,EL,Kriti,2012,EU-27,14900.0,57.4,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2012,EU-27,13000.0,50.1,Actual
+EL52,EL,Kentriki Makedonia,2012,EU-27,14400.0,55.5,Actual
+EL53,EL,Dytiki Makedonia,2012,EU-27,20500.0,79.0,Actual
+EL54,EL,Ipeiros,2012,EU-27,12300.0,47.4,Actual
+EL61,EL,Thessalia,2012,EU-27,13400.0,51.6,Actual
+EL62,EL,Ionia Nisia,2012,EU-27,16300.0,62.8,Actual
+EL63,EL,Dytiki Ellada,2012,EU-27,13600.0,52.4,Actual
+EL64,EL,Sterea Ellada,2012,EU-27,16500.0,63.6,Actual
+EL65,EL,Peloponnisos,2012,EU-27,15400.0,59.3,Actual
+ES11,ES,Galicia,2012,EU-27,20800.0,80.1,Actual
+ES12,ES,Principado de Asturias,2012,EU-27,21100.0,81.3,Actual
+ES13,ES,Cantabria,2012,EU-27,22000.0,84.7,Actual
+ES21,ES,País Vasco,2012,EU-27,30400.0,117.1,Actual
+ES22,ES,Comunidad Foral de Navarra,2012,EU-27,28900.0,111.3,Actual
+ES23,ES,La Rioja,2012,EU-27,25500.0,98.2,Actual
+ES24,ES,Aragón,2012,EU-27,25500.0,98.2,Actual
+ES30,ES,Comunidad de Madrid,2012,EU-27,32500.0,125.2,Actual
+ES41,ES,Castilla y León,2012,EU-27,22100.0,85.1,Actual
+ES42,ES,Castilla-la Mancha,2012,EU-27,19100.0,73.6,Actual
+ES43,ES,Extremadura,2012,EU-27,17000.0,65.5,Actual
+ES51,ES,Cataluña,2012,EU-27,27600.0,106.3,Actual
+ES52,ES,Comunidad Valenciana,2012,EU-27,20400.0,78.6,Actual
+ES53,ES,Illes Balears,2012,EU-27,25300.0,97.4,Actual
+ES61,ES,Andalucía,2012,EU-27,17600.0,67.8,Actual
+ES62,ES,Región de Murcia,2012,EU-27,19600.0,75.5,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2012,EU-27,18200.0,70.1,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2012,EU-27,17000.0,65.5,Actual
+ES70,ES,Canarias,2012,EU-27,19400.0,74.7,Actual
+IE04,IE,Northern and Western,2012,EU-27,19900.0,76.6,Actual
+IE05,IE,Southern,2012,EU-27,29600.0,114.0,Actual
+IE06,IE,Eastern and Midland,2012,EU-27,43300.0,166.8,Actual
+PT11,PT,Norte,2012,EU-27,16100.0,62.0,Actual
+PT15,PT,Algarve,2012,EU-27,19300.0,74.3,Actual
+PT20,PT,Azores,2012,EU-27,17500.0,67.4,Actual
+PT30,PT,Madeira,2012,EU-27,18600.0,71.6,Actual
+EL30,EL,Attiki,2013,EU-27,24800.0,94.5,Actual
+EL41,EL,Voreio Aigaio,2013,EU-27,14900.0,56.8,Actual
+EL42,EL,Notio Aigaio,2013,EU-27,21300.0,81.1,Actual
+EL43,EL,Kriti,2013,EU-27,15600.0,59.4,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2013,EU-27,13000.0,49.5,Actual
+EL52,EL,Kentriki Makedonia,2013,EU-27,14500.0,55.2,Actual
+EL53,EL,Dytiki Makedonia,2013,EU-27,20800.0,79.2,Actual
+EL54,EL,Ipeiros,2013,EU-27,12900.0,49.1,Actual
+EL61,EL,Thessalia,2013,EU-27,13800.0,52.6,Actual
+EL62,EL,Ionia Nisia,2013,EU-27,17000.0,64.8,Actual
+EL63,EL,Dytiki Ellada,2013,EU-27,13700.0,52.2,Actual
+EL64,EL,Sterea Ellada,2013,EU-27,16600.0,63.2,Actual
+EL65,EL,Peloponnisos,2013,EU-27,15800.0,60.2,Actual
+ES11,ES,Galicia,2013,EU-27,21000.0,80.0,Actual
+ES12,ES,Principado de Asturias,2013,EU-27,20800.0,79.2,Actual
+ES13,ES,Cantabria,2013,EU-27,21700.0,82.7,Actual
+ES21,ES,País Vasco,2013,EU-27,30200.0,115.0,Actual
+ES22,ES,Comunidad Foral de Navarra,2013,EU-27,29100.0,110.9,Actual
+ES23,ES,La Rioja,2013,EU-27,25600.0,97.5,Actual
+ES24,ES,Aragón,2013,EU-27,25900.0,98.7,Actual
+ES30,ES,Comunidad de Madrid,2013,EU-27,32400.0,123.4,Actual
+ES41,ES,Castilla y León,2013,EU-27,21900.0,83.4,Actual
+ES42,ES,Castilla-la Mancha,2013,EU-27,19000.0,72.4,Actual
+ES43,ES,Extremadura,2013,EU-27,17100.0,65.1,Actual
+ES51,ES,Cataluña,2013,EU-27,27700.0,105.5,Actual
+ES52,ES,Comunidad Valenciana,2013,EU-27,20500.0,78.1,Actual
+ES53,ES,Illes Balears,2013,EU-27,25400.0,96.8,Actual
+ES61,ES,Andalucía,2013,EU-27,17500.0,66.7,Actual
+ES62,ES,Región de Murcia,2013,EU-27,19800.0,75.4,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2013,EU-27,18400.0,70.1,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2013,EU-27,17100.0,65.1,Actual
+ES70,ES,Canarias,2013,EU-27,19400.0,73.9,Actual
+IE04,IE,Northern and Western,2013,EU-27,20500.0,78.1,Actual
+IE05,IE,Southern,2013,EU-27,28100.0,107.0,Actual
+IE06,IE,Eastern and Midland,2013,EU-27,45600.0,173.7,Actual
+PT11,PT,Norte,2013,EU-27,16800.0,64.0,Actual
+PT15,PT,Algarve,2013,EU-27,19800.0,75.4,Actual
+PT20,PT,Azores,2013,EU-27,18200.0,69.3,Actual
+PT30,PT,Madeira,2013,EU-27,19400.0,73.9,Actual
+EL30,EL,Attiki,2014,EU-27,25300.0,94.3,Actual
+EL41,EL,Voreio Aigaio,2014,EU-27,15500.0,57.8,Actual
+EL42,EL,Notio Aigaio,2014,EU-27,21900.0,81.6,Actual
+EL43,EL,Kriti,2014,EU-27,16400.0,61.1,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2014,EU-27,13100.0,48.8,Actual
+EL52,EL,Kentriki Makedonia,2014,EU-27,14600.0,54.4,Actual
+EL53,EL,Dytiki Makedonia,2014,EU-27,21600.0,80.5,Actual
+EL54,EL,Ipeiros,2014,EU-27,13100.0,48.8,Actual
+EL61,EL,Thessalia,2014,EU-27,14200.0,52.9,Actual
+EL62,EL,Ionia Nisia,2014,EU-27,17700.0,66.0,Actual
+EL63,EL,Dytiki Ellada,2014,EU-27,14000.0,52.2,Actual
+EL64,EL,Sterea Ellada,2014,EU-27,16600.0,61.9,Actual
+EL65,EL,Peloponnisos,2014,EU-27,16000.0,59.6,Actual
+ES11,ES,Galicia,2014,EU-27,21500.0,80.1,Actual
+ES12,ES,Principado de Asturias,2014,EU-27,21200.0,79.0,Actual
+ES13,ES,Cantabria,2014,EU-27,22500.0,83.8,Actual
+ES21,ES,País Vasco,2014,EU-27,31200.0,116.3,Actual
+ES22,ES,Comunidad Foral de Navarra,2014,EU-27,30000.0,111.8,Actual
+ES23,ES,La Rioja,2014,EU-27,26600.0,99.1,Actual
+ES24,ES,Aragón,2014,EU-27,26600.0,99.1,Actual
+ES30,ES,Comunidad de Madrid,2014,EU-27,33300.0,124.1,Actual
+ES41,ES,Castilla y León,2014,EU-27,22400.0,83.5,Actual
+ES42,ES,Castilla-la Mancha,2014,EU-27,18900.0,70.4,Actual
+ES43,ES,Extremadura,2014,EU-27,17400.0,64.8,Actual
+ES51,ES,Cataluña,2014,EU-27,28700.0,106.9,Actual
+ES52,ES,Comunidad Valenciana,2014,EU-27,21300.0,79.4,Actual
+ES53,ES,Illes Balears,2014,EU-27,26500.0,98.7,Actual
+ES61,ES,Andalucía,2014,EU-27,18000.0,67.1,Actual
+ES62,ES,Región de Murcia,2014,EU-27,20100.0,74.9,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2014,EU-27,18500.0,68.9,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2014,EU-27,17300.0,64.5,Actual
+ES70,ES,Canarias,2014,EU-27,19800.0,73.8,Actual
+IE04,IE,Northern and Western,2014,EU-27,22100.0,82.4,Actual
+IE05,IE,Southern,2014,EU-27,29900.0,111.4,Actual
+IE06,IE,Eastern and Midland,2014,EU-27,48700.0,181.5,Actual
+PT11,PT,Norte,2014,EU-27,17300.0,64.5,Actual
+PT15,PT,Algarve,2014,EU-27,20600.0,76.8,Actual
+PT20,PT,Azores,2014,EU-27,18400.0,68.6,Actual
+PT30,PT,Madeira,2014,EU-27,19900.0,74.2,Actual
+EL30,EL,Attiki,2015,EU-27,25500.0,91.8,Actual
+EL41,EL,Voreio Aigaio,2015,EU-27,15500.0,55.8,Actual
+EL42,EL,Notio Aigaio,2015,EU-27,21800.0,78.4,Actual
+EL43,EL,Kriti,2015,EU-27,16600.0,59.7,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2015,EU-27,13200.0,47.5,Actual
+EL52,EL,Kentriki Makedonia,2015,EU-27,15100.0,54.3,Actual
+EL53,EL,Dytiki Makedonia,2015,EU-27,20400.0,73.4,Actual
+EL54,EL,Ipeiros,2015,EU-27,13200.0,47.5,Actual
+EL61,EL,Thessalia,2015,EU-27,14700.0,52.9,Actual
+EL62,EL,Ionia Nisia,2015,EU-27,17300.0,62.3,Actual
+EL63,EL,Dytiki Ellada,2015,EU-27,14100.0,50.7,Actual
+EL64,EL,Sterea Ellada,2015,EU-27,17000.0,61.2,Actual
+EL65,EL,Peloponnisos,2015,EU-27,16600.0,59.7,Actual
+ES11,ES,Galicia,2015,EU-27,22600.0,81.3,Actual
+ES12,ES,Principado de Asturias,2015,EU-27,22100.0,79.5,Actual
+ES13,ES,Cantabria,2015,EU-27,23100.0,83.1,Actual
+ES21,ES,País Vasco,2015,EU-27,32400.0,116.6,Actual
+ES22,ES,Comunidad Foral de Navarra,2015,EU-27,31100.0,111.9,Actual
+ES23,ES,La Rioja,2015,EU-27,27700.0,99.7,Actual
+ES24,ES,Aragón,2015,EU-27,27200.0,97.9,Actual
+ES30,ES,Comunidad de Madrid,2015,EU-27,34900.0,125.6,Actual
+ES41,ES,Castilla y León,2015,EU-27,23400.0,84.2,Actual
+ES42,ES,Castilla-la Mancha,2015,EU-27,20000.0,72.0,Actual
+ES43,ES,Extremadura,2015,EU-27,18400.0,66.2,Actual
+ES51,ES,Cataluña,2015,EU-27,30000.0,108.0,Actual
+ES52,ES,Comunidad Valenciana,2015,EU-27,22100.0,79.5,Actual
+ES53,ES,Illes Balears,2015,EU-27,27800.0,100.0,Actual
+ES61,ES,Andalucía,2015,EU-27,18900.0,68.0,Actual
+ES62,ES,Región de Murcia,2015,EU-27,21500.0,77.4,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2015,EU-27,19200.0,69.1,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2015,EU-27,17800.0,64.1,Actual
+ES70,ES,Canarias,2015,EU-27,20400.0,73.4,Actual
+IE04,IE,Northern and Western,2015,EU-27,23800.0,85.6,Actual
+IE05,IE,Southern,2015,EU-27,60400.0,217.3,Actual
+IE06,IE,Eastern and Midland,2015,EU-27,55300.0,199.0,Actual
+PT11,PT,Norte,2015,EU-27,17900.0,64.4,Actual
+PT15,PT,Algarve,2015,EU-27,21400.0,77.0,Actual
+PT20,PT,Azores,2015,EU-27,19100.0,68.7,Actual
+PT30,PT,Madeira,2015,EU-27,20600.0,74.1,Actual
+EL30,EL,Attiki,2016,EU-27,25500.0,89.4,Actual
+EL41,EL,Voreio Aigaio,2016,EU-27,15300.0,53.7,Actual
+EL42,EL,Notio Aigaio,2016,EU-27,21000.0,73.7,Actual
+EL43,EL,Kriti,2016,EU-27,16200.0,56.8,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2016,EU-27,13500.0,47.4,Actual
+EL52,EL,Kentriki Makedonia,2016,EU-27,15300.0,53.7,Actual
+EL53,EL,Dytiki Makedonia,2016,EU-27,18900.0,66.3,Actual
+EL54,EL,Ipeiros,2016,EU-27,13300.0,46.6,Actual
+EL61,EL,Thessalia,2016,EU-27,14600.0,51.2,Actual
+EL62,EL,Ionia Nisia,2016,EU-27,17200.0,60.3,Actual
+EL63,EL,Dytiki Ellada,2016,EU-27,14000.0,49.1,Actual
+EL64,EL,Sterea Ellada,2016,EU-27,17400.0,61.0,Actual
+EL65,EL,Peloponnisos,2016,EU-27,16800.0,58.9,Actual
+ES11,ES,Galicia,2016,EU-27,23300.0,81.7,Actual
+ES12,ES,Principado de Asturias,2016,EU-27,22600.0,79.3,Actual
+ES13,ES,Cantabria,2016,EU-27,23900.0,83.8,Actual
+ES21,ES,País Vasco,2016,EU-27,33300.0,116.8,Actual
+ES22,ES,Comunidad Foral de Navarra,2016,EU-27,32000.0,112.2,Actual
+ES23,ES,La Rioja,2016,EU-27,27800.0,97.5,Actual
+ES24,ES,Aragón,2016,EU-27,28400.0,99.6,Actual
+ES30,ES,Comunidad de Madrid,2016,EU-27,36000.0,126.3,Actual
+ES41,ES,Castilla y León,2016,EU-27,24200.0,84.9,Actual
+ES42,ES,Castilla-la Mancha,2016,EU-27,20700.0,72.6,Actual
+ES43,ES,Extremadura,2016,EU-27,19000.0,66.6,Actual
+ES51,ES,Cataluña,2016,EU-27,31100.0,109.1,Actual
+ES52,ES,Comunidad Valenciana,2016,EU-27,22800.0,80.0,Actual
+ES53,ES,Illes Balears,2016,EU-27,29100.0,102.1,Actual
+ES61,ES,Andalucía,2016,EU-27,19300.0,67.7,Actual
+ES62,ES,Región de Murcia,2016,EU-27,22100.0,77.5,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2016,EU-27,19600.0,68.7,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2016,EU-27,18300.0,64.2,Actual
+ES70,ES,Canarias,2016,EU-27,21000.0,73.7,Actual
+IE04,IE,Northern and Western,2016,EU-27,23900.0,83.8,Actual
+IE05,IE,Southern,2016,EU-27,55500.0,194.7,Actual
+IE06,IE,Eastern and Midland,2016,EU-27,57100.0,200.3,Actual
+PT11,PT,Norte,2016,EU-27,18600.0,65.2,Actual
+PT15,PT,Algarve,2016,EU-27,22800.0,80.0,Actual
+PT20,PT,Azores,2016,EU-27,19800.0,69.4,Actual
+PT30,PT,Madeira,2016,EU-27,21400.0,75.1,Actual
+EL30,EL,Attiki,2017,EU-27,26400.0,88.9,Actual
+EL41,EL,Voreio Aigaio,2017,EU-27,15200.0,51.2,Actual
+EL42,EL,Notio Aigaio,2017,EU-27,21500.0,72.4,Actual
+EL43,EL,Kriti,2017,EU-27,17000.0,57.3,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2017,EU-27,13700.0,46.1,Actual
+EL52,EL,Kentriki Makedonia,2017,EU-27,15700.0,52.9,Actual
+EL53,EL,Dytiki Makedonia,2017,EU-27,19400.0,65.3,Actual
+EL54,EL,Ipeiros,2017,EU-27,13500.0,45.5,Actual
+EL61,EL,Thessalia,2017,EU-27,14900.0,50.2,Actual
+EL62,EL,Ionia Nisia,2017,EU-27,17700.0,59.6,Actual
+EL63,EL,Dytiki Ellada,2017,EU-27,14300.0,48.2,Actual
+EL64,EL,Sterea Ellada,2017,EU-27,18300.0,61.6,Actual
+EL65,EL,Peloponnisos,2017,EU-27,17600.0,59.3,Actual
+ES11,ES,Galicia,2017,EU-27,24400.0,82.2,Actual
+ES12,ES,Principado de Asturias,2017,EU-27,23800.0,80.2,Actual
+ES13,ES,Cantabria,2017,EU-27,25000.0,84.2,Actual
+ES21,ES,País Vasco,2017,EU-27,34700.0,116.9,Actual
+ES22,ES,Comunidad Foral de Navarra,2017,EU-27,33300.0,112.2,Actual
+ES23,ES,La Rioja,2017,EU-27,29000.0,97.7,Actual
+ES24,ES,Aragón,2017,EU-27,29800.0,100.4,Actual
+ES30,ES,Comunidad de Madrid,2017,EU-27,37600.0,126.6,Actual
+ES41,ES,Castilla y León,2017,EU-27,25100.0,84.5,Actual
+ES42,ES,Castilla-la Mancha,2017,EU-27,21800.0,73.4,Actual
+ES43,ES,Extremadura,2017,EU-27,20400.0,68.7,Actual
+ES51,ES,Cataluña,2017,EU-27,32400.0,109.1,Actual
+ES52,ES,Comunidad Valenciana,2017,EU-27,23900.0,80.5,Actual
+ES53,ES,Illes Balears,2017,EU-27,30500.0,102.7,Actual
+ES61,ES,Andalucía,2017,EU-27,20400.0,68.7,Actual
+ES62,ES,Región de Murcia,2017,EU-27,23000.0,77.5,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2017,EU-27,19900.0,67.0,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2017,EU-27,18600.0,62.7,Actual
+ES70,ES,Canarias,2017,EU-27,22100.0,74.4,Actual
+IE04,IE,Northern and Western,2017,EU-27,24600.0,82.9,Actual
+IE05,IE,Southern,2017,EU-27,62200.0,209.5,Actual
+IE06,IE,Eastern and Midland,2017,EU-27,61600.0,207.5,Actual
+PT11,PT,Norte,2017,EU-27,19200.0,64.7,Actual
+PT15,PT,Algarve,2017,EU-27,24000.0,80.8,Actual
+PT20,PT,Azores,2017,EU-27,20100.0,67.7,Actual
+PT30,PT,Madeira,2017,EU-27,22600.0,76.1,Actual
+EL30,EL,Attiki,2018,EU-27,27000.0,88.0,Actual
+EL41,EL,Voreio Aigaio,2018,EU-27,15200.0,49.6,Actual
+EL42,EL,Notio Aigaio,2018,EU-27,22400.0,73.0,Actual
+EL43,EL,Kriti,2018,EU-27,17400.0,56.7,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2018,EU-27,14200.0,46.3,Actual
+EL52,EL,Kentriki Makedonia,2018,EU-27,16300.0,53.1,Actual
+EL53,EL,Dytiki Makedonia,2018,EU-27,19300.0,62.9,Actual
+EL54,EL,Ipeiros,2018,EU-27,13900.0,45.3,Actual
+EL61,EL,Thessalia,2018,EU-27,15500.0,50.5,Actual
+EL62,EL,Ionia Nisia,2018,EU-27,18300.0,59.7,Actual
+EL63,EL,Dytiki Ellada,2018,EU-27,14400.0,46.9,Actual
+EL64,EL,Sterea Ellada,2018,EU-27,19000.0,61.9,Actual
+EL65,EL,Peloponnisos,2018,EU-27,17800.0,58.0,Actual
+ES11,ES,Galicia,2018,EU-27,24900.0,81.2,Actual
+ES12,ES,Principado de Asturias,2018,EU-27,24300.0,79.2,Actual
+ES13,ES,Cantabria,2018,EU-27,25600.0,83.5,Actual
+ES21,ES,País Vasco,2018,EU-27,35200.0,114.7,Actual
+ES22,ES,Comunidad Foral de Navarra,2018,EU-27,33500.0,109.2,Actual
+ES23,ES,La Rioja,2018,EU-27,29500.0,96.2,Actual
+ES24,ES,Aragón,2018,EU-27,30300.0,98.8,Actual
+ES30,ES,Comunidad de Madrid,2018,EU-27,38100.0,124.2,Actual
+ES41,ES,Castilla y León,2018,EU-27,26000.0,84.8,Actual
+ES42,ES,Castilla-la Mancha,2018,EU-27,22300.0,72.7,Actual
+ES43,ES,Extremadura,2018,EU-27,20800.0,67.8,Actual
+ES51,ES,Cataluña,2018,EU-27,32700.0,106.6,Actual
+ES52,ES,Comunidad Valenciana,2018,EU-27,24300.0,79.2,Actual
+ES53,ES,Illes Balears,2018,EU-27,31000.0,101.1,Actual
+ES61,ES,Andalucía,2018,EU-27,20700.0,67.5,Actual
+ES62,ES,Región de Murcia,2018,EU-27,22900.0,74.7,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2018,EU-27,20300.0,66.2,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2018,EU-27,18800.0,61.3,Actual
+ES70,ES,Canarias,2018,EU-27,22300.0,72.7,Actual
+IE04,IE,Northern and Western,2018,EU-27,25300.0,82.5,Actual
+IE05,IE,Southern,2018,EU-27,63300.0,206.4,Actual
+IE06,IE,Eastern and Midland,2018,EU-27,67400.0,219.7,Actual
+PT11,PT,Norte,2018,EU-27,20200.0,65.9,Actual
+PT15,PT,Algarve,2018,EU-27,25000.0,81.5,Actual
+PT20,PT,Azores,2018,EU-27,20800.0,67.8,Actual
+PT30,PT,Madeira,2018,EU-27,23300.0,76.0,Actual
+EL30,EL,Attiki,2019,EU-27,27900.0,87.9,Actual
+EL41,EL,Voreio Aigaio,2019,EU-27,15400.0,48.5,Actual
+EL42,EL,Notio Aigaio,2019,EU-27,23200.0,73.1,Actual
+EL43,EL,Kriti,2019,EU-27,17900.0,56.4,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2019,EU-27,14400.0,45.4,Actual
+EL52,EL,Kentriki Makedonia,2019,EU-27,16700.0,52.6,Actual
+EL53,EL,Dytiki Makedonia,2019,EU-27,18600.0,58.6,Actual
+EL54,EL,Ipeiros,2019,EU-27,14200.0,44.8,Actual
+EL61,EL,Thessalia,2019,EU-27,16200.0,51.1,Actual
+EL62,EL,Ionia Nisia,2019,EU-27,18900.0,59.6,Actual
+EL63,EL,Dytiki Ellada,2019,EU-27,14800.0,46.6,Actual
+EL64,EL,Sterea Ellada,2019,EU-27,19400.0,61.1,Actual
+EL65,EL,Peloponnisos,2019,EU-27,18400.0,58.0,Actual
+ES11,ES,Galicia,2019,EU-27,25700.0,81.0,Actual
+ES12,ES,Principado de Asturias,2019,EU-27,25000.0,78.8,Actual
+ES13,ES,Cantabria,2019,EU-27,26400.0,83.2,Actual
+ES21,ES,País Vasco,2019,EU-27,36100.0,113.8,Actual
+ES22,ES,Comunidad Foral de Navarra,2019,EU-27,34600.0,109.1,Actual
+ES23,ES,La Rioja,2019,EU-27,30200.0,95.2,Actual
+ES24,ES,Aragón,2019,EU-27,31300.0,98.7,Actual
+ES30,ES,Comunidad de Madrid,2019,EU-27,39400.0,124.2,Actual
+ES41,ES,Castilla y León,2019,EU-27,26700.0,84.2,Actual
+ES42,ES,Castilla-la Mancha,2019,EU-27,22900.0,72.2,Actual
+ES43,ES,Extremadura,2019,EU-27,21400.0,67.5,Actual
+ES51,ES,Cataluña,2019,EU-27,33700.0,106.2,Actual
+ES52,ES,Comunidad Valenciana,2019,EU-27,25000.0,78.8,Actual
+ES53,ES,Illes Balears,2019,EU-27,31700.0,99.9,Actual
+ES61,ES,Andalucía,2019,EU-27,21200.0,66.8,Actual
+ES62,ES,Región de Murcia,2019,EU-27,23700.0,74.7,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2019,EU-27,21100.0,66.5,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2019,EU-27,19500.0,61.5,Actual
+ES70,ES,Canarias,2019,EU-27,22800.0,71.9,Actual
+IE04,IE,Northern and Western,2019,EU-27,26000.0,81.9,Actual
+IE05,IE,Southern,2019,EU-27,65300.0,205.8,Actual
+IE06,IE,Eastern and Midland,2019,EU-27,68300.0,215.3,Actual
+PT11,PT,Norte,2019,EU-27,20900.0,65.9,Actual
+PT15,PT,Algarve,2019,EU-27,25900.0,81.6,Actual
+PT20,PT,Azores,2019,EU-27,21600.0,68.1,Actual
+PT30,PT,Madeira,2019,EU-27,24100.0,76.0,Actual
+EL30,EL,Attiki,2020,EU-27,25500.0,83.6,Actual
+EL41,EL,Voreio Aigaio,2020,EU-27,13800.0,45.3,Actual
+EL42,EL,Notio Aigaio,2020,EU-27,18200.0,59.7,Actual
+EL43,EL,Kriti,2020,EU-27,15300.0,50.2,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2020,EU-27,13300.0,43.6,Actual
+EL52,EL,Kentriki Makedonia,2020,EU-27,15400.0,50.5,Actual
+EL53,EL,Dytiki Makedonia,2020,EU-27,16400.0,53.8,Actual
+EL54,EL,Ipeiros,2020,EU-27,13000.0,42.6,Actual
+EL61,EL,Thessalia,2020,EU-27,15100.0,49.5,Actual
+EL62,EL,Ionia Nisia,2020,EU-27,15100.0,49.5,Actual
+EL63,EL,Dytiki Ellada,2020,EU-27,13600.0,44.6,Actual
+EL64,EL,Sterea Ellada,2020,EU-27,18900.0,62.0,Actual
+EL65,EL,Peloponnisos,2020,EU-27,17000.0,55.7,Actual
+ES11,ES,Galicia,2020,EU-27,23000.0,75.4,Actual
+ES12,ES,Principado de Asturias,2020,EU-27,22200.0,72.8,Actual
+ES13,ES,Cantabria,2020,EU-27,23500.0,77.1,Actual
+ES21,ES,País Vasco,2020,EU-27,31700.0,103.9,Actual
+ES22,ES,Comunidad Foral de Navarra,2020,EU-27,30500.0,100.0,Actual
+ES23,ES,La Rioja,2020,EU-27,27000.0,88.5,Actual
+ES24,ES,Aragón,2020,EU-27,28500.0,93.5,Actual
+ES30,ES,Comunidad de Madrid,2020,EU-27,34600.0,113.5,Actual
+ES41,ES,Castilla y León,2020,EU-27,24200.0,79.4,Actual
+ES42,ES,Castilla-la Mancha,2020,EU-27,20700.0,67.9,Actual
+ES43,ES,Extremadura,2020,EU-27,19300.0,63.3,Actual
+ES51,ES,Cataluña,2020,EU-27,29300.0,96.1,Actual
+ES52,ES,Comunidad Valenciana,2020,EU-27,22100.0,72.5,Actual
+ES53,ES,Illes Balears,2020,EU-27,23800.0,78.0,Actual
+ES61,ES,Andalucía,2020,EU-27,18700.0,61.3,Actual
+ES62,ES,Región de Murcia,2020,EU-27,21200.0,69.5,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2020,EU-27,19200.0,63.0,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2020,EU-27,17700.0,58.0,Actual
+ES70,ES,Canarias,2020,EU-27,18200.0,59.7,Actual
+IE04,IE,Northern and Western,2020,EU-27,28700.0,94.1,Actual
+IE05,IE,Southern,2020,EU-27,68400.0,224.3,Actual
+IE06,IE,Eastern and Midland,2020,EU-27,70100.0,229.9,Actual
+PT11,PT,Norte,2020,EU-27,19900.0,65.3,Actual
+PT15,PT,Algarve,2020,EU-27,21200.0,69.5,Actual
+PT20,PT,Azores,2020,EU-27,19800.0,64.9,Actual
+PT30,PT,Madeira,2020,EU-27,20700.0,67.9,Actual
+EL30,EL,Attiki,2021,EU-27,28700.0,86.4,Actual
+EL41,EL,Voreio Aigaio,2021,EU-27,15300.0,46.1,Actual
+EL42,EL,Notio Aigaio,2021,EU-27,21200.0,63.8,Actual
+EL43,EL,Kriti,2021,EU-27,17500.0,52.7,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2021,EU-27,15000.0,45.2,Actual
+EL52,EL,Kentriki Makedonia,2021,EU-27,17200.0,51.8,Actual
+EL53,EL,Dytiki Makedonia,2021,EU-27,18200.0,54.8,Actual
+EL54,EL,Ipeiros,2021,EU-27,14400.0,43.4,Actual
+EL61,EL,Thessalia,2021,EU-27,17400.0,52.4,Actual
+EL62,EL,Ionia Nisia,2021,EU-27,17500.0,52.7,Actual
+EL63,EL,Dytiki Ellada,2021,EU-27,15100.0,45.5,Actual
+EL64,EL,Sterea Ellada,2021,EU-27,21100.0,63.5,Actual
+EL65,EL,Peloponnisos,2021,EU-27,18800.0,56.6,Actual
+ES11,ES,Galicia,2021,EU-27,25900.0,78.0,Actual
+ES12,ES,Principado de Asturias,2021,EU-27,25400.0,76.5,Actual
+ES13,ES,Cantabria,2021,EU-27,26300.0,79.2,Actual
+ES21,ES,País Vasco,2021,EU-27,35600.0,107.2,Actual
+ES22,ES,Comunidad Foral de Navarra,2021,EU-27,34000.0,102.4,Actual
+ES23,ES,La Rioja,2021,EU-27,29700.0,89.4,Actual
+ES24,ES,Aragón,2021,EU-27,31600.0,95.2,Actual
+ES30,ES,Comunidad de Madrid,2021,EU-27,38600.0,116.2,Actual
+ES41,ES,Castilla y León,2021,EU-27,27100.0,81.6,Actual
+ES42,ES,Castilla-la Mancha,2021,EU-27,23300.0,70.2,Actual
+ES43,ES,Extremadura,2021,EU-27,22100.0,66.6,Actual
+ES51,ES,Cataluña,2021,EU-27,32800.0,98.8,Actual
+ES52,ES,Comunidad Valenciana,2021,EU-27,24800.0,74.7,Actual
+ES53,ES,Illes Balears,2021,EU-27,27900.0,84.0,Actual
+ES61,ES,Andalucía,2021,EU-27,21200.0,63.8,Actual
+ES62,ES,Región de Murcia,2021,EU-27,23900.0,72.0,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2021,EU-27,21300.0,64.1,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2021,EU-27,19400.0,58.4,Actual
+ES70,ES,Canarias,2021,EU-27,20600.0,62.0,Actual
+IE04,IE,Northern and Western,2021,EU-27,33800.0,101.8,Actual
+IE05,IE,Southern,2021,EU-27,83000.0,250.0,Actual
+IE06,IE,Eastern and Midland,2021,EU-27,83200.0,250.6,Actual
+PT11,PT,Norte,2021,EU-27,21500.0,64.7,Actual
+PT15,PT,Algarve,2021,EU-27,22700.0,68.4,Actual
+PT20,PT,Azores,2021,EU-27,21600.0,65.1,Actual
+PT30,PT,Madeira,2021,EU-27,23700.0,71.4,Actual
+EL30,EL,Attiki,2022,EU-27,32200.0,89.0,Actual
+EL41,EL,Voreio Aigaio,2022,EU-27,17100.0,47.2,Actual
+EL42,EL,Notio Aigaio,2022,EU-27,24600.0,68.0,Actual
+EL43,EL,Kriti,2022,EU-27,20500.0,56.6,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2022,EU-27,16900.0,46.7,Actual
+EL52,EL,Kentriki Makedonia,2022,EU-27,20000.0,55.3,Actual
+EL53,EL,Dytiki Makedonia,2022,EU-27,19900.0,55.0,Actual
+EL54,EL,Ipeiros,2022,EU-27,16000.0,44.2,Actual
+EL61,EL,Thessalia,2022,EU-27,19100.0,52.8,Actual
+EL62,EL,Ionia Nisia,2022,EU-27,20600.0,56.9,Actual
+EL63,EL,Dytiki Ellada,2022,EU-27,17300.0,47.8,Actual
+EL64,EL,Sterea Ellada,2022,EU-27,24100.0,66.6,Actual
+EL65,EL,Peloponnisos,2022,EU-27,21800.0,60.2,Actual
+ES11,ES,Galicia,2022,EU-27,29200.0,80.7,Actual
+ES12,ES,Principado de Asturias,2022,EU-27,29200.0,80.7,Actual
+ES13,ES,Cantabria,2022,EU-27,29200.0,80.7,Actual
+ES21,ES,País Vasco,2022,EU-27,39900.0,110.2,Actual
+ES22,ES,Comunidad Foral de Navarra,2022,EU-27,38200.0,105.5,Actual
+ES23,ES,La Rioja,2022,EU-27,33500.0,92.6,Actual
+ES24,ES,Aragón,2022,EU-27,36000.0,99.5,Actual
+ES30,ES,Comunidad de Madrid,2022,EU-27,43200.0,119.4,Actual
+ES41,ES,Castilla y León,2022,EU-27,30300.0,83.7,Actual
+ES42,ES,Castilla-la Mancha,2022,EU-27,26600.0,73.5,Actual
+ES43,ES,Extremadura,2022,EU-27,24500.0,67.7,Actual
+ES51,ES,Cataluña,2022,EU-27,36400.0,100.6,Actual
+ES52,ES,Comunidad Valenciana,2022,EU-27,27200.0,75.1,Actual
+ES53,ES,Illes Balears,2022,EU-27,34100.0,94.2,Actual
+ES61,ES,Andalucía,2022,EU-27,23700.0,65.5,Actual
+ES62,ES,Región de Murcia,2022,EU-27,26700.0,73.8,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2022,EU-27,23400.0,64.6,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2022,EU-27,21400.0,59.1,Actual
+ES70,ES,Canarias,2022,EU-27,24500.0,67.7,Actual
+IE04,IE,Northern and Western,2022,EU-27,38100.0,105.3,Actual
+IE05,IE,Southern,2022,EU-27,97700.0,269.9,Actual
+IE06,IE,Eastern and Midland,2022,EU-27,94700.0,261.6,Actual
+PT11,PT,Norte,2022,EU-27,23800.0,65.8,Actual
+PT15,PT,Algarve,2022,EU-27,27300.0,75.4,Actual
+PT20,PT,Azores,2022,EU-27,24000.0,66.3,Actual
+PT30,PT,Madeira,2022,EU-27,29400.0,81.2,Actual
+EL30,EL,Attiki,2023,EU-27,35900.0,93.2,Actual
+EL41,EL,Voreio Aigaio,2023,EU-27,18700.0,48.6,Actual
+EL42,EL,Notio Aigaio,2023,EU-27,28100.0,73.0,Actual
+EL43,EL,Kriti,2023,EU-27,22900.0,59.5,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2023,EU-27,18000.0,46.7,Actual
+EL52,EL,Kentriki Makedonia,2023,EU-27,21700.0,56.3,Actual
+EL53,EL,Dytiki Makedonia,2023,EU-27,20000.0,51.9,Actual
+EL54,EL,Ipeiros,2023,EU-27,17400.0,45.2,Actual
+EL61,EL,Thessalia,2023,EU-27,20800.0,54.0,Actual
+EL62,EL,Ionia Nisia,2023,EU-27,24100.0,62.6,Actual
+EL63,EL,Dytiki Ellada,2023,EU-27,18800.0,48.8,Actual
+EL64,EL,Sterea Ellada,2023,EU-27,24700.0,64.1,Actual
+EL65,EL,Peloponnisos,2023,EU-27,23300.0,60.5,Actual
+ES11,ES,Galicia,2023,EU-27,31900.0,82.8,Actual
+ES12,ES,Principado de Asturias,2023,EU-27,31300.0,81.3,Actual
+ES13,ES,Cantabria,2023,EU-27,31600.0,82.0,Actual
+ES21,ES,País Vasco,2023,EU-27,43500.0,112.9,Actual
+ES22,ES,Comunidad Foral de Navarra,2023,EU-27,41200.0,107.0,Actual
+ES23,ES,La Rioja,2023,EU-27,36100.0,93.7,Actual
+ES24,ES,Aragón,2023,EU-27,38700.0,100.5,Actual
+ES30,ES,Comunidad de Madrid,2023,EU-27,47500.0,123.3,Actual
+ES41,ES,Castilla y León,2023,EU-27,32600.0,84.6,Actual
+ES42,ES,Castilla-la Mancha,2023,EU-27,27900.0,72.4,Actual
+ES43,ES,Extremadura,2023,EU-27,26600.0,69.1,Actual
+ES51,ES,Cataluña,2023,EU-27,39600.0,102.8,Actual
+ES52,ES,Comunidad Valenciana,2023,EU-27,29500.0,76.6,Actual
+ES53,ES,Illes Balears,2023,EU-27,37900.0,98.4,Actual
+ES61,ES,Andalucía,2023,EU-27,25800.0,67.0,Actual
+ES62,ES,Región de Murcia,2023,EU-27,28400.0,73.7,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2023,EU-27,25000.0,64.9,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2023,EU-27,22800.0,59.2,Actual
+ES70,ES,Canarias,2023,EU-27,27000.0,70.1,Actual
+IE04,IE,Northern and Western,2023,EU-27,39700.0,103.1,Actual
+IE05,IE,Southern,2023,EU-27,86900.0,225.6,Actual
+IE06,IE,Eastern and Midland,2023,EU-27,95200.0,247.2,Actual
+PT11,PT,Norte,2023,EU-27,26200.0,68.0,Actual
+PT15,PT,Algarve,2023,EU-27,29000.0,75.3,Actual
+PT20,PT,Azores,2023,EU-27,26900.0,69.8,Actual
+PT30,PT,Madeira,2023,EU-27,32700.0,84.9,Actual
+EL30,EL,Attiki,2024,EU-27,37900.0,94.2,Actual
+EL41,EL,Voreio Aigaio,2024,EU-27,18900.0,47.0,Actual
+EL42,EL,Notio Aigaio,2024,EU-27,29700.0,73.9,Actual
+EL43,EL,Kriti,2024,EU-27,24400.0,60.7,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2024,EU-27,18800.0,46.7,Actual
+EL52,EL,Kentriki Makedonia,2024,EU-27,22900.0,56.9,Actual
+EL53,EL,Dytiki Makedonia,2024,EU-27,20500.0,51.0,Actual
+EL54,EL,Ipeiros,2024,EU-27,18300.0,45.5,Actual
+EL61,EL,Thessalia,2024,EU-27,22000.0,54.7,Actual
+EL62,EL,Ionia Nisia,2024,EU-27,25700.0,63.9,Actual
+EL63,EL,Dytiki Ellada,2024,EU-27,19800.0,49.2,Actual
+EL64,EL,Sterea Ellada,2024,EU-27,26200.0,65.2,Actual
+EL65,EL,Peloponnisos,2024,EU-27,24400.0,60.7,Actual
+ES11,ES,Galicia,2024,EU-27,33700.0,83.8,Actual
+ES12,ES,Principado de Asturias,2024,EU-27,33200.0,82.6,Actual
+ES13,ES,Cantabria,2024,EU-27,33400.0,83.1,Actual
+ES21,ES,País Vasco,2024,EU-27,45800.0,113.9,Actual
+ES22,ES,Comunidad Foral de Navarra,2024,EU-27,43700.0,108.7,Actual
+ES23,ES,La Rioja,2024,EU-27,38100.0,94.7,Actual
+ES24,ES,Aragón,2024,EU-27,40900.0,101.7,Actual
+ES30,ES,Comunidad de Madrid,2024,EU-27,50100.0,124.6,Actual
+ES41,ES,Castilla y León,2024,EU-27,34500.0,85.8,Actual
+ES42,ES,Castilla-la Mancha,2024,EU-27,29400.0,73.1,Actual
+ES43,ES,Extremadura,2024,EU-27,28200.0,70.1,Actual
+ES51,ES,Cataluña,2024,EU-27,41900.0,104.2,Actual
+ES52,ES,Comunidad Valenciana,2024,EU-27,30900.0,76.8,Actual
+ES53,ES,Illes Balears,2024,EU-27,40300.0,100.2,Actual
+ES61,ES,Andalucía,2024,EU-27,27400.0,68.1,Actual
+ES62,ES,Región de Murcia,2024,EU-27,30100.0,74.8,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2024,EU-27,25800.0,64.2,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2024,EU-27,23600.0,58.7,Actual
+ES70,ES,Canarias,2024,EU-27,28900.0,71.9,Actual
+IE04,IE,Northern and Western,2024,EU-27,39800.0,99.0,Actual
+IE05,IE,Southern,2024,EU-27,85900.0,213.6,Actual
+IE06,IE,Eastern and Midland,2024,EU-27,106600.0,265.1,Actual
+PT11,PT,Norte,2024,EU-27,27800.0,69.1,Actual
+PT15,PT,Algarve,2024,EU-27,30600.0,76.1,Actual
+PT20,PT,Azores,2024,EU-27,28800.0,71.6,Actual
+PT30,PT,Madeira,2024,EU-27,34800.0,86.5,Actual
+EL30,EL,Attiki,2025,EU-27,39100.0,93.5,Actual
+EL41,EL,Voreio Aigaio,2025,EU-27,19100.0,45.7,Actual
+EL42,EL,Notio Aigaio,2025,EU-27,30600.0,73.2,Actual
+EL43,EL,Kriti,2025,EU-27,25200.0,60.3,Actual
+EL51,EL,"Anatoliki Makedonia, Thraki",2025,EU-27,19400.0,46.4,Actual
+EL52,EL,Kentriki Makedonia,2025,EU-27,23700.0,56.7,Actual
+EL53,EL,Dytiki Makedonia,2025,EU-27,21300.0,50.9,Actual
+EL54,EL,Ipeiros,2025,EU-27,18800.0,45.0,Actual
+EL61,EL,Thessalia,2025,EU-27,22800.0,54.5,Actual
+EL62,EL,Ionia Nisia,2025,EU-27,26700.0,63.9,Actual
+EL63,EL,Dytiki Ellada,2025,EU-27,20500.0,49.0,Actual
+EL64,EL,Sterea Ellada,2025,EU-27,26900.0,64.3,Actual
+EL65,EL,Peloponnisos,2025,EU-27,25200.0,60.3,Actual
+ES11,ES,Galicia,2025,EU-27,35500.0,84.9,Actual
+ES12,ES,Principado de Asturias,2025,EU-27,34800.0,83.2,Actual
+ES13,ES,Cantabria,2025,EU-27,35100.0,83.9,Actual
+ES21,ES,País Vasco,2025,EU-27,48100.0,115.0,Actual
+ES22,ES,Comunidad Foral de Navarra,2025,EU-27,45800.0,109.5,Actual
+ES23,ES,La Rioja,2025,EU-27,40000.0,95.7,Actual
+ES24,ES,Aragón,2025,EU-27,42800.0,102.4,Actual
+ES30,ES,Comunidad de Madrid,2025,EU-27,52300.0,125.1,Actual
+ES41,ES,Castilla y León,2025,EU-27,36200.0,86.6,Actual
+ES42,ES,Castilla-la Mancha,2025,EU-27,30700.0,73.4,Actual
+ES43,ES,Extremadura,2025,EU-27,29700.0,71.0,Actual
+ES51,ES,Cataluña,2025,EU-27,43800.0,104.7,Actual
+ES52,ES,Comunidad Valenciana,2025,EU-27,32100.0,76.8,Actual
+ES53,ES,Illes Balears,2025,EU-27,42100.0,100.7,Actual
+ES61,ES,Andalucía,2025,EU-27,28800.0,68.9,Actual
+ES62,ES,Región de Murcia,2025,EU-27,31500.0,75.3,Actual
+ES63,ES,Ciudad Autónoma de Ceuta,2025,EU-27,27100.0,64.8,Actual
+ES64,ES,Ciudad Autónoma de Melilla,2025,EU-27,24700.0,59.1,Actual
+ES70,ES,Canarias,2025,EU-27,30300.0,72.5,Actual
+IE04,IE,Northern and Western,2025,EU-27,42200.0,100.9,Actual
+IE05,IE,Southern,2025,EU-27,91000.0,217.6,Actual
+IE06,IE,Eastern and Midland,2025,EU-27,113000.0,270.2,Actual
+PT11,PT,Norte,2025,EU-27,28800.0,68.9,Actual
+PT15,PT,Algarve,2025,EU-27,31400.0,75.1,Actual
+PT20,PT,Azores,2025,EU-27,29800.0,71.3,Actual
+PT30,PT,Madeira,2025,EU-27,35800.0,85.6,Actual
+EL30,EL,Attiki,2026,EU-27,40800.0,93.9,Forecast
+EL41,EL,Voreio Aigaio,2026,EU-27,20000.0,46.0,Forecast
+EL42,EL,Notio Aigaio,2026,EU-27,32000.0,73.6,Forecast
+EL43,EL,Kriti,2026,EU-27,26300.0,60.5,Forecast
+EL51,EL,"Anatoliki Makedonia, Thraki",2026,EU-27,20200.0,46.5,Forecast
+EL52,EL,Kentriki Makedonia,2026,EU-27,24700.0,56.8,Forecast
+EL53,EL,Dytiki Makedonia,2026,EU-27,22200.0,51.1,Forecast
+EL54,EL,Ipeiros,2026,EU-27,19600.0,45.1,Forecast
+EL61,EL,Thessalia,2026,EU-27,23800.0,54.8,Forecast
+EL62,EL,Ionia Nisia,2026,EU-27,27800.0,64.0,Forecast
+EL63,EL,Dytiki Ellada,2026,EU-27,21400.0,49.2,Forecast
+EL64,EL,Sterea Ellada,2026,EU-27,28100.0,64.6,Forecast
+EL65,EL,Peloponnisos,2026,EU-27,26400.0,60.7,Forecast
+ES11,ES,Galicia,2026,EU-27,37000.0,85.1,Forecast
+ES12,ES,Principado de Asturias,2026,EU-27,36300.0,83.5,Forecast
+ES13,ES,Cantabria,2026,EU-27,36600.0,84.2,Forecast
+ES21,ES,País Vasco,2026,EU-27,50100.0,115.3,Forecast
+ES22,ES,Comunidad Foral de Navarra,2026,EU-27,47700.0,109.7,Forecast
+ES23,ES,La Rioja,2026,EU-27,41700.0,95.9,Forecast
+ES24,ES,Aragón,2026,EU-27,44600.0,102.6,Forecast
+ES30,ES,Comunidad de Madrid,2026,EU-27,54500.0,125.4,Forecast
+ES41,ES,Castilla y León,2026,EU-27,37800.0,87.0,Forecast
+ES42,ES,Castilla-la Mancha,2026,EU-27,32000.0,73.6,Forecast
+ES43,ES,Extremadura,2026,EU-27,30900.0,71.1,Forecast
+ES51,ES,Cataluña,2026,EU-27,45600.0,104.9,Forecast
+ES52,ES,Comunidad Valenciana,2026,EU-27,33500.0,77.1,Forecast
+ES53,ES,Illes Balears,2026,EU-27,43800.0,100.8,Forecast
+ES61,ES,Andalucía,2026,EU-27,30000.0,69.0,Forecast
+ES62,ES,Región de Murcia,2026,EU-27,32800.0,75.5,Forecast
+ES63,ES,Ciudad Autónoma de Ceuta,2026,EU-27,28200.0,64.9,Forecast
+ES64,ES,Ciudad Autónoma de Melilla,2026,EU-27,25700.0,59.1,Forecast
+ES70,ES,Canarias,2026,EU-27,31600.0,72.7,Forecast
+IE04,IE,Northern and Western,2026,EU-27,42500.0,97.8,Forecast
+IE05,IE,Southern,2026,EU-27,91600.0,210.7,Forecast
+IE06,IE,Eastern and Midland,2026,EU-27,113700.0,261.6,Forecast
+PT11,PT,Norte,2026,EU-27,30100.0,69.2,Forecast
+PT15,PT,Algarve,2026,EU-27,32900.0,75.7,Forecast
+PT20,PT,Azores,2026,EU-27,31200.0,71.8,Forecast
+PT30,PT,Madeira,2026,EU-27,37400.0,86.0,Forecast
+EL30,EL,Attiki,2027,EU-27,42500.0,94.1,Forecast
+EL41,EL,Voreio Aigaio,2027,EU-27,20800.0,46.0,Forecast
+EL42,EL,Notio Aigaio,2027,EU-27,33300.0,73.7,Forecast
+EL43,EL,Kriti,2027,EU-27,27400.0,60.6,Forecast
+EL51,EL,"Anatoliki Makedonia, Thraki",2027,EU-27,21000.0,46.5,Forecast
+EL52,EL,Kentriki Makedonia,2027,EU-27,25700.0,56.9,Forecast
+EL53,EL,Dytiki Makedonia,2027,EU-27,23100.0,51.1,Forecast
+EL54,EL,Ipeiros,2027,EU-27,20400.0,45.1,Forecast
+EL61,EL,Thessalia,2027,EU-27,24700.0,54.7,Forecast
+EL62,EL,Ionia Nisia,2027,EU-27,29000.0,64.2,Forecast
+EL63,EL,Dytiki Ellada,2027,EU-27,22300.0,49.3,Forecast
+EL64,EL,Sterea Ellada,2027,EU-27,29300.0,64.8,Forecast
+EL65,EL,Peloponnisos,2027,EU-27,27400.0,60.6,Forecast
+ES11,ES,Galicia,2027,EU-27,38400.0,85.0,Forecast
+ES12,ES,Principado de Asturias,2027,EU-27,37700.0,83.4,Forecast
+ES13,ES,Cantabria,2027,EU-27,38000.0,84.1,Forecast
+ES21,ES,País Vasco,2027,EU-27,52100.0,115.3,Forecast
+ES22,ES,Comunidad Foral de Navarra,2027,EU-27,49600.0,109.8,Forecast
+ES23,ES,La Rioja,2027,EU-27,43300.0,95.8,Forecast
+ES24,ES,Aragón,2027,EU-27,46400.0,102.7,Forecast
+ES30,ES,Comunidad de Madrid,2027,EU-27,56600.0,125.3,Forecast
+ES41,ES,Castilla y León,2027,EU-27,39300.0,87.0,Forecast
+ES42,ES,Castilla-la Mancha,2027,EU-27,33300.0,73.7,Forecast
+ES43,ES,Extremadura,2027,EU-27,32200.0,71.3,Forecast
+ES51,ES,Cataluña,2027,EU-27,47400.0,104.9,Forecast
+ES52,ES,Comunidad Valenciana,2027,EU-27,34800.0,77.0,Forecast
+ES53,ES,Illes Balears,2027,EU-27,45600.0,100.9,Forecast
+ES61,ES,Andalucía,2027,EU-27,31200.0,69.0,Forecast
+ES62,ES,Región de Murcia,2027,EU-27,34100.0,75.5,Forecast
+ES63,ES,Ciudad Autónoma de Ceuta,2027,EU-27,29300.0,64.8,Forecast
+ES64,ES,Ciudad Autónoma de Melilla,2027,EU-27,26700.0,59.1,Forecast
+ES70,ES,Canarias,2027,EU-27,32800.0,72.6,Forecast
+IE04,IE,Northern and Western,2027,EU-27,44600.0,98.7,Forecast
+IE05,IE,Southern,2027,EU-27,96200.0,212.9,Forecast
+IE06,IE,Eastern and Midland,2027,EU-27,119500.0,264.5,Forecast
+PT11,PT,Norte,2027,EU-27,31200.0,69.0,Forecast
+PT15,PT,Algarve,2027,EU-27,34200.0,75.7,Forecast
+PT20,PT,Azores,2027,EU-27,32400.0,71.7,Forecast
+PT30,PT,Madeira,2027,EU-27,38800.0,85.9,Forecast
+EL30,EL,Attiki,2028,EU-27,44200.0,94.0,Forecast
+EL41,EL,Voreio Aigaio,2028,EU-27,21600.0,45.9,Forecast
+EL42,EL,Notio Aigaio,2028,EU-27,34600.0,73.6,Forecast
+EL43,EL,Kriti,2028,EU-27,28500.0,60.6,Forecast
+EL51,EL,"Anatoliki Makedonia, Thraki",2028,EU-27,21900.0,46.6,Forecast
+EL52,EL,Kentriki Makedonia,2028,EU-27,26700.0,56.8,Forecast
+EL53,EL,Dytiki Makedonia,2028,EU-27,24100.0,51.2,Forecast
+EL54,EL,Ipeiros,2028,EU-27,21200.0,45.1,Forecast
+EL61,EL,Thessalia,2028,EU-27,25700.0,54.6,Forecast
+EL62,EL,Ionia Nisia,2028,EU-27,30100.0,64.0,Forecast
+EL63,EL,Dytiki Ellada,2028,EU-27,23200.0,49.3,Forecast
+EL64,EL,Sterea Ellada,2028,EU-27,30500.0,64.9,Forecast
+EL65,EL,Peloponnisos,2028,EU-27,28500.0,60.6,Forecast
+ES11,ES,Galicia,2028,EU-27,39800.0,84.6,Forecast
+ES12,ES,Principado de Asturias,2028,EU-27,39100.0,83.1,Forecast
+ES13,ES,Cantabria,2028,EU-27,39400.0,83.8,Forecast
+ES21,ES,País Vasco,2028,EU-27,54000.0,114.8,Forecast
+ES22,ES,Comunidad Foral de Navarra,2028,EU-27,51400.0,109.3,Forecast
+ES23,ES,La Rioja,2028,EU-27,44900.0,95.5,Forecast
+ES24,ES,Aragón,2028,EU-27,48100.0,102.3,Forecast
+ES30,ES,Comunidad de Madrid,2028,EU-27,58700.0,124.8,Forecast
+ES41,ES,Castilla y León,2028,EU-27,40700.0,86.5,Forecast
+ES42,ES,Castilla-la Mancha,2028,EU-27,34500.0,73.4,Forecast
+ES43,ES,Extremadura,2028,EU-27,33300.0,70.8,Forecast
+ES51,ES,Cataluña,2028,EU-27,49200.0,104.6,Forecast
+ES52,ES,Comunidad Valenciana,2028,EU-27,36100.0,76.8,Forecast
+ES53,ES,Illes Balears,2028,EU-27,47200.0,100.4,Forecast
+ES61,ES,Andalucía,2028,EU-27,32300.0,68.7,Forecast
+ES62,ES,Región de Murcia,2028,EU-27,35400.0,75.3,Forecast
+ES63,ES,Ciudad Autónoma de Ceuta,2028,EU-27,30400.0,64.6,Forecast
+ES64,ES,Ciudad Autónoma de Melilla,2028,EU-27,27700.0,58.9,Forecast
+ES70,ES,Canarias,2028,EU-27,34000.0,72.3,Forecast
+IE04,IE,Northern and Western,2028,EU-27,47200.0,100.4,Forecast
+IE05,IE,Southern,2028,EU-27,101700.0,216.3,Forecast
+IE06,IE,Eastern and Midland,2028,EU-27,126400.0,268.8,Forecast
+PT11,PT,Norte,2028,EU-27,32500.0,69.1,Forecast
+PT15,PT,Algarve,2028,EU-27,35600.0,75.7,Forecast
+PT20,PT,Azores,2028,EU-27,33700.0,71.7,Forecast
+PT30,PT,Madeira,2028,EU-27,40400.0,85.9,Forecast
+EL30,EL,Attiki,2025,EU-27,39100.0,93.5,Forecast
+EL41,EL,Voreio Aigaio,2025,EU-27,19100.0,45.7,Forecast
+EL42,EL,Notio Aigaio,2025,EU-27,30600.0,73.2,Forecast
+EL43,EL,Kriti,2025,EU-27,25200.0,60.3,Forecast
+EL51,EL,"Anatoliki Makedonia, Thraki",2025,EU-27,19400.0,46.4,Forecast
+EL52,EL,Kentriki Makedonia,2025,EU-27,23700.0,56.7,Forecast
+EL53,EL,Dytiki Makedonia,2025,EU-27,21300.0,50.9,Forecast
+EL54,EL,Ipeiros,2025,EU-27,18800.0,45.0,Forecast
+EL61,EL,Thessalia,2025,EU-27,22800.0,54.5,Forecast
+EL62,EL,Ionia Nisia,2025,EU-27,26700.0,63.9,Forecast
+EL63,EL,Dytiki Ellada,2025,EU-27,20500.0,49.0,Forecast
+EL64,EL,Sterea Ellada,2025,EU-27,26900.0,64.3,Forecast
+EL65,EL,Peloponnisos,2025,EU-27,25200.0,60.3,Forecast
+ES11,ES,Galicia,2025,EU-27,35500.0,84.9,Forecast
+ES12,ES,Principado de Asturias,2025,EU-27,34800.0,83.2,Forecast
+ES13,ES,Cantabria,2025,EU-27,35100.0,83.9,Forecast
+ES21,ES,País Vasco,2025,EU-27,48100.0,115.0,Forecast
+ES22,ES,Comunidad Foral de Navarra,2025,EU-27,45800.0,109.5,Forecast
+ES23,ES,La Rioja,2025,EU-27,40000.0,95.7,Forecast
+ES24,ES,Aragón,2025,EU-27,42800.0,102.4,Forecast
+ES30,ES,Comunidad de Madrid,2025,EU-27,52300.0,125.1,Forecast
+ES41,ES,Castilla y León,2025,EU-27,36200.0,86.6,Forecast
+ES42,ES,Castilla-la Mancha,2025,EU-27,30700.0,73.4,Forecast
+ES43,ES,Extremadura,2025,EU-27,29700.0,71.0,Forecast
+ES51,ES,Cataluña,2025,EU-27,43800.0,104.7,Forecast
+ES52,ES,Comunidad Valenciana,2025,EU-27,32100.0,76.8,Forecast
+ES53,ES,Illes Balears,2025,EU-27,42100.0,100.7,Forecast
+ES61,ES,Andalucía,2025,EU-27,28800.0,68.9,Forecast
+ES62,ES,Región de Murcia,2025,EU-27,31500.0,75.3,Forecast
+ES63,ES,Ciudad Autónoma de Ceuta,2025,EU-27,27100.0,64.8,Forecast
+ES64,ES,Ciudad Autónoma de Melilla,2025,EU-27,24700.0,59.1,Forecast
+ES70,ES,Canarias,2025,EU-27,30300.0,72.5,Forecast
+IE04,IE,Northern and Western,2025,EU-27,42200.0,100.9,Forecast
+IE05,IE,Southern,2025,EU-27,91000.0,217.6,Forecast
+IE06,IE,Eastern and Midland,2025,EU-27,113000.0,270.2,Forecast
+PT11,PT,Norte,2025,EU-27,28800.0,68.9,Forecast
+PT15,PT,Algarve,2025,EU-27,31400.0,75.1,Forecast
+PT20,PT,Azores,2025,EU-27,29800.0,71.3,Forecast
+PT30,PT,Madeira,2025,EU-27,35800.0,85.6,Forecast
