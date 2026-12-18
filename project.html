@@ -612,7 +612,7 @@
       }
       vegaEmbed(c.id, c.spec, { actions: false })
         .then(function (result) { views[c.id] = result.view; linkChart4(); })
-        .catch(function () { showMissing(c, 'Chart not added yet: ' + c.spec); });
+        .catch(function (err) { showMissing(c, 'Could not load ' + c.spec + ': ' + err.message); });
     });
   </script>
 </body>
