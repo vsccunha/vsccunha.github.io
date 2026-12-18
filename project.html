@@ -164,7 +164,7 @@
     </section>
 
 
-           <!-- ===== The money: chart 3 (how big) and chart 4 (where it went) ===== -->
+             <!-- ===== The money: chart 2 (how big) and chart 3 (where it went) ===== -->
     <section id="money" class="bg-stone-100 px-8 py-0 text-neutral-900">
       <div class="content-panel">
         <div class="mx-auto max-w-[1200px]">
@@ -174,28 +174,33 @@
           <h2 class="mb-6 max-w-[22ch] text-4xl font-normal leading-[1.1] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">[Your heading]</h2>
           <p class="max-w-[60ch] text-lg leading-relaxed text-neutral-700" data-animate data-delay="2">[Your intro: how big the money was]</p>
 
-          <!-- Chart 2: share of public investment financed by EU funds, full width -->
+          <!-- Chart 2: EU funds vs public investment or GDP, full width -->
           <figure class="mt-12">
+            <div id="chart2-controls" class="chart-controls"></div>
             <div id="chart2" class="chart"></div>
-            <figcaption class="source">[Sources and notes for chart 3]</figcaption>
+            <figcaption class="source">[Sources and notes for chart 2]</figcaption>
           </figure>
 
-          <!-- Chart 3: the map, with commentary and big figure on the left -->
+          <!-- Chart 3: the map, with heading, commentary and big figure on the left -->
           <div class="mt-24 grid gap-12 md:grid-cols-[1fr_2fr] md:gap-24 lg:gap-32">
-            <div>
-              <p class="max-w-[36ch] text-lg leading-relaxed text-neutral-700" data-animate data-delay="1">
 
-              <div class="mt-12" data-animate data-delay="1">
+            <!-- Left column -->
+            <div>
+              <h3 class="mb-6 max-w-[16ch] text-[32px] font-normal leading-[1.1] tracking-[-0.02em] md:text-[40px]" data-animate>Poorer and remoter regions ger the most per head</h3>
+              <p class="max-w-[36ch] text-lg leading-relaxed text-neutral-700" data-animate data-delay="1">In 2007-13, support per head ranged from €1,079 a year in the Azores to €71 to Lisbon (2020 prices). The Azores and Madeira are EU outermost regions, which entitles them to extra funds. Allocation rules also depend on how rich a region is relative to the EU average, so as Lisbon and the Algarve became richer, their funding fell. Check the change using the dropbox to select the funding period.</p>
+
+              <div class="mt-12" data-animate data-delay="2">
                 <p class="fact-number">€99.8 bn</p>
                 <p class="max-w-[36ch] text-[0.95rem] leading-relaxed text-neutral-600">EU funds Portugal received since 1986 (2020 prices).</p>
               </div>
             </div>
 
+            <!-- Right column: the map -->
             <figure>
               <div id="chart3" class="chart chart--tall"></div>
-              <h2 class="mb-6 max-w-[22ch] text-4xl font-normal leading-[1.1] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">Poorer and remoter regions ger the most per head</h2>
-              <figcaption class="source">In 2007-13, support per head ranged from €1,079 a year in the Azores to €71 to Lisbon (2020 prices). The Azores and Madeira are EU outermost regions, which entitles them to extra funds. Allocation rules also depend on how rich a region is relative to the EU average, so as Lisbon and the Algarve became richer, their funding fell. Check the change using the dropbox to select the funding period.</figcaption>
+              <figcaption class="source">[Your map caption]</figcaption>
             </figure>
+
           </div>
 
         </div>
