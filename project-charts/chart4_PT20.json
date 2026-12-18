@@ -1,0 +1,178 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Azores: EU funds per person per year by funding period (bars, 2020 prices) and GDP per head as % of the EU-15 average (line).",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 4,
+    "right": 4,
+    "top": 8,
+    "bottom": 4
+  },
+  "encoding": {
+    "x": {
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          1986,
+          2025
+        ],
+        "nice": false
+      },
+      "axis": {
+        "format": "d",
+        "title": null,
+        "tickCount": 4,
+        "grid": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/chart3_funds_by_region.csv",
+        "format": {
+          "type": "csv"
+        }
+      },
+      "transform": [
+        {
+          "filter": "datum.region_id === 'PT20' && datum.period !== 'All periods'"
+        },
+        {
+          "calculate": "toNumber(slice(datum.period, 0, 4))",
+          "as": "start"
+        },
+        {
+          "calculate": "toNumber(slice(datum.period, 5, 9)) + 1",
+          "as": "end"
+        },
+        {
+          "calculate": "toNumber(datum.eur_per_person_year)",
+          "as": "funds"
+        }
+      ],
+      "mark": {
+        "type": "rect",
+        "color": "#c9d6e3",
+        "stroke": "#ffffff",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "start"
+        },
+        "x2": {
+          "field": "end"
+        },
+        "y": {
+          "field": "funds",
+          "type": "quantitative",
+          "scale": {
+            "zero": true
+          },
+          "axis": {
+            "title": "€ per person per year",
+            "titleFontSize": 9,
+            "titleFontWeight": 400,
+            "labelFontSize": 9,
+            "tickCount": 4,
+            "grid": false,
+            "titleColor": "#7d93aa"
+          }
+        },
+        "y2": {
+          "datum": 0
+        },
+        "tooltip": [
+          {
+            "field": "period",
+            "title": "Period"
+          },
+          {
+            "field": "funds",
+            "title": "EU funds, € per person per year (2020 prices)",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/chart4_regional_gdp.csv",
+        "format": {
+          "type": "csv",
+          "parse": {
+            "year": "number",
+            "value": "number"
+          }
+        }
+      },
+      "transform": [
+        {
+          "filter": "datum.region_id === 'PT20' && datum.benchmark === 'EU-15' && datum.year >= 1986 && datum.status === 'Actual'"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#24527a",
+        "strokeWidth": 2.5
+      },
+      "encoding": {
+        "x": {
+          "field": "year"
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "scale": {
+            "zero": false
+          },
+          "axis": {
+            "title": "GDP per head, % of EU-15",
+            "titleFontSize": 9,
+            "titleFontWeight": 400,
+            "labelFontSize": 9,
+            "tickCount": 4,
+            "orient": "right",
+            "titleColor": "#24527a",
+            "gridColor": "#eeebe5"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "year",
+            "title": "Year",
+            "format": "d"
+          },
+          {
+            "field": "value",
+            "title": "GDP per head, % of EU-15",
+            "format": ".1f"
+          }
+        ]
+      }
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "y": "independent"
+    }
+  },
+  "config": {
+    "background": null,
+    "font": "Public Sans, system-ui, sans-serif",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#5d6671",
+      "domainColor": "#c9c5bb",
+      "tickColor": "#c9c5bb"
+    }
+  }
+}
