@@ -96,8 +96,8 @@
             "x": {"field": "start", "type": "quantitative"},
             "x2": {"field": "end"},
             "color": {
-              "condition": {"test": "datum.shade === 1", "value": "#efece6"},
-              "value": "#f7f5f1"
+              "condition": {"test": "datum.shade === 1", "value": "#e7e5e4"},
+              "value": "#f5f5f4"
             }
           }
         },
@@ -158,7 +158,7 @@
         {
           "mark": {
             "type": "rule",
-            "color": "#24527a",
+            "color": "#1e40af",
             "strokeDash": [1, 2],
             "opacity": {"expr": "benchmark === 'EU of the time' ? 0.7 : 0"}
           }
@@ -170,7 +170,7 @@
             "dx": 3,
             "align": "left",
             "fontSize": 9,
-            "color": "#24527a",
+            "color": "#1e40af",
             "opacity": {
               "expr": "benchmark === 'EU of the time' && width >= 350 ? 1 : 0"
             }
@@ -236,7 +236,7 @@
           "type": "nominal",
           "scale": {
             "domain": ["Portugal", "Spain", "Greece", "Ireland"],
-            "range": ["#24527a", "#e69f00", "#009e73", "#cc79a7"]
+            "range": ["#1e40af", "#f59e0b", "#f59e0b", "#ec4899"]
           },
           "legend": null
         }
