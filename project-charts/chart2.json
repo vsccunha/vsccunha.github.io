@@ -9,7 +9,7 @@
   },
   "padding": {
     "left": 5,
-    "top": 22,
+    "top": 36,
     "right": 10,
     "bottom": 45
   },
@@ -255,7 +255,7 @@
         {
           "mark": {
             "type": "text",
-            "y": -8,
+            "y": -22,
             "fontSize": 10,
             "color": "#8a8f96",
             "align": "left",
@@ -265,6 +265,104 @@
             }
           },
           "encoding": {
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "description": "References from chart 1: euro, 2004 enlargement and bailout",
+      "data": {
+        "values": [
+          {
+            "start": 2011,
+            "end": 2014,
+            "label": "Bailout",
+            "kind": "band"
+          },
+          {
+            "start": 1999,
+            "end": 1999,
+            "label": "Joins euro",
+            "kind": "line"
+          },
+          {
+            "start": 2004,
+            "end": 2004,
+            "label": "EU enlarges",
+            "kind": "line"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "transform": [
+            {
+              "filter": "datum.kind === 'band'"
+            }
+          ],
+          "mark": {
+            "type": "rect",
+            "color": "#ffffff",
+            "opacity": 0.35,
+            "y": 0,
+            "y2": {
+              "expr": "height"
+            }
+          },
+          "encoding": {
+            "x": {
+              "field": "start",
+              "type": "quantitative"
+            },
+            "x2": {
+              "field": "end"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.kind === 'line'"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "color": "#44403c",
+            "strokeDash": [
+              2,
+              3
+            ]
+          },
+          "encoding": {
+            "x": {
+              "field": "start",
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "calculate": "(datum.start + datum.end) / 2",
+              "as": "mid"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "y": -8,
+            "fontSize": 10,
+            "fontWeight": 600,
+            "color": "#5d6671",
+            "align": "center"
+          },
+          "encoding": {
+            "x": {
+              "field": "mid",
+              "type": "quantitative"
+            },
             "text": {
               "field": "label"
             }
