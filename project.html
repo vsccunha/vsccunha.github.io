@@ -76,6 +76,10 @@
 
     .chart4-row { display: grid; gap: 3rem; }
 @media (min-width: 768px) { .chart4-row { grid-template-columns: 2fr 1fr; } }
+  .indicator-below { margin: .75rem 0 0 calc(150px + 1rem); font-size: .9rem; color: #5d6671; }
+.indicator-below .vega-bind-name { font-weight: 600; color: #222; margin-right: .4rem; }
+@media (max-width: 767px) { .indicator-below { margin-left: 0; } }
+  
   </style>
 </head>
 <body class="font-sans antialiased">
@@ -399,14 +403,15 @@
           <div class="grid gap-12 md:grid-cols-[1fr_2fr] md:gap-24 lg:gap-32">
             <div>
               <p class="mb-6 font-sans text-xs font-medium uppercase tracking-[0.3px] text-white/55" data-animate>Beyond GDP</p>
-              <h2 class="mb-6 max-w-[14ch] text-4xl font-normal leading-[1.05] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">More jobs, more graduates, fewer drop-outs</h2>
-              <p class="max-w-[36ch] text-[15px] leading-relaxed text-white/65" data-animate data-delay="2">GDP didn't respond to EU money, but other indicators changed. Early school leaving fell from 45% in 2002 to about 6%, in 2025 is below the EU average, and the share of adults with a degree more than tripled, to 33%. Employment dropped to 65% in the bailout, below the EU, then rebounded to almost 80%, four points above it. These gains came alongside EU funding, which also reflect national policy and improvements in the wider economy.<br>Change the indicator and tick regions to compare.</p>
+              <h2 class="mb-6 text-4xl font-normal leading-[1.05] tracking-[-0.025em] md:text-5xl" style="white-space: nowrap;" data-animate data-delay="1">More jobs,<br>more graduates,<br>fewer drop&#8209;outs</h2>
+              <p class="max-w-[36ch] text-[15px] leading-relaxed text-white/65" data-animate data-delay="2">There's no clear sign that EU money boosted GDP, but other indicators changed.<br>Early school leaving fell from 45% in 2002 to about 6%, in 2025 is below the EU average, and the share of adults with a degree more than tripled, to 33%. Employment dropped to 65% in the bailout, below the EU, then rebounded to almost 80%, 3.5 points above it. These gains came alongside EU funding, which also reflect national policy and improvements in the wider economy.<br>Change the indicator and tick regions to compare.</p>
             </div>
             <figure class="chart-card">
               <div class="chart-with-controls">
                 <div id="chart6-controls" class="side-controls"></div>
                 <div id="chart6" class="chart"></div>
               </div>
+              <div id="chart6-indicator" class="indicator-below"></div>
             <figcaption class="source">Source: Eurostat (<a href="https://ec.europa.eu/eurostat/databrowser/view/EDAT_LFSE_04/default/table?lang=en" target="_blank" rel="noopener">edat_lfse_04</a>, <a href="https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emprtn/default/table?lang=en" target="_blank" rel="noopener">lfst_r_lfe2emprtn</a>, <a href="https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_16/default/table?lang=en" target="_blank" rel="noopener">edat_lfse_16</a>).</figcaption>
             </figure>
           </div>
