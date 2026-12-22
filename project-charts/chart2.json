@@ -82,7 +82,7 @@
       "description": "Everything that is not EU funds: the rest of public investment, or the rest of GDP",
       "mark": {
         "type": "area",
-        "color": "#dcd8cf",
+        "color": "#e7e5e4",
         "clip": true
       },
       "encoding": {
@@ -119,7 +119,7 @@
       "description": "EU cohesion funds for investment",
       "mark": {
         "type": "area",
-        "color": "#24527a"
+        "color": "#1e40af"
       },
       "encoding": {
         "y": {
@@ -171,7 +171,7 @@
           "as": "label"
         },
         {
-          "calculate": "datum.i === 0 ? '#24527a' : '#dcd8cf'",
+          "calculate": "datum.i === 0 ? '#1e40af' : '#e7e5e4'",
           "as": "swatch"
         }
       ],
