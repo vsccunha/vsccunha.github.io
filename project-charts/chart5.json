@@ -106,7 +106,7 @@
           },
           "legend": {
             "title": "Funding period",
-            "orient": "bottom",
+            "orient": "top",
             "direction": "horizontal",
             "labelExpr": "replace(datum.label, '-', '–')",
             "labelLimit": 120
