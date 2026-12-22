@@ -1,0 +1,176 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Regions of Portugal, Spain, and Greece, one point per region per funding period: EU cohesion funds per person per year (2020 prices) against catching up with the EU-15 average (percentage points per year). Data: DG REGIO, ARDECO, AMECO.",
+  "width": "container",
+  "height": 460,
+  "autosize": {"type": "fit-x", "contains": "padding"},
+  "params": [
+    {
+      "name": "only_portugal",
+      "value": false,
+      "bind": {"input": "checkbox", "name": "Show only Portugal's regions"}
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/chart5_points.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "funds_per_person": "number",
+        "catch_up": "number",
+        "start_level": "number"
+      }
+    }
+  },
+  "transform": [
+    {"filter": "!only_portugal || datum.country === 'PT'"},
+    {
+      "calculate": "datum.country === 'PT' ? 'Portugal' : 'Spain and Greece'",
+      "as": "group"
+    }
+  ],
+  "layer": [
+    {
+      "data": {"values": [{"y": 0}]},
+      "mark": {"type": "rule", "color": "#222222", "strokeWidth": 1},
+      "encoding": {"y": {"field": "y", "type": "quantitative"}}
+    },
+    {
+      "data": {
+        "values": [
+          {"label": "Catching up with the EU", "y": 1},
+          {"label": "Falling behind", "y": -1}
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "x": {"expr": "width - 4"},
+        "fontSize": 10,
+        "color": "#8a8f96",
+        "dy": {"expr": "datum.y > 0 ? -8 : 14"}
+      },
+      "encoding": {
+        "y": {"datum": 0, "type": "quantitative"},
+        "text": {"field": "label"}
+      }
+    },
+    {
+      "transform": [{"regression": "catch_up", "on": "funds_per_person"}],
+      "mark": {
+        "type": "line",
+        "color": "#222222",
+        "strokeDash": [5, 4],
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "x": {"field": "funds_per_person", "type": "quantitative"},
+        "y": {"field": "catch_up", "type": "quantitative"}
+      }
+    },
+    {
+      "mark": {"type": "point", "filled": true},
+      "encoding": {
+        "x": {
+          "field": "funds_per_person",
+          "type": "quantitative",
+          "axis": {
+            "title": "EU cohesion funds, € per person per year (2020 prices)",
+            "titleFontWeight": 400,
+            "titleColor": "#5d6671",
+            "grid": false
+          }
+        },
+        "y": {
+          "field": "catch_up",
+          "type": "quantitative",
+          "axis": {
+            "title": "Catching up: change in GDP per head, % of EU-15, points per year",
+            "titleFontWeight": 400,
+            "titleColor": "#5d6671",
+            "gridColor": "#e0ddd3"
+          }
+        },
+        "color": {
+          "field": "period",
+          "type": "ordinal",
+          "scale": {
+            "domain": [
+              "1989-1993",
+              "1994-1999",
+              "2000-2006",
+              "2007-2013",
+              "2014-2020"
+            ],
+            "range": ["#9ecae1", "#6baed6", "#3182bd", "#08519c", "#08306b"]
+          },
+          "legend": {
+            "title": "Funding period",
+            "orient": "bottom",
+            "direction": "horizontal",
+            "labelExpr": "replace(datum.label, '-', '–')",
+            "labelLimit": 120
+          }
+        },
+        "shape": {
+          "field": "group",
+          "type": "nominal",
+          "scale": {
+            "domain": ["Portugal", "Spain and Greece"],
+            "range": ["diamond", "circle"]
+          },
+          "legend": {
+            "title": null,
+            "orient": "top",
+            "direction": "horizontal",
+            "labelLimit": 250
+          }
+        },
+        "size": {
+          "condition": {"test": "datum.country === 'PT'", "value": 140},
+          "value": 50
+        },
+        "opacity": {
+          "condition": {"test": "datum.country === 'PT'", "value": 1},
+          "value": 0.55
+        },
+        "stroke": {
+          "condition": {"test": "datum.country === 'PT'", "value": "#222222"},
+          "value": null
+        },
+        "tooltip": [
+          {"field": "region_name", "title": "Region"},
+          {"field": "country_name", "title": "Country"},
+          {"field": "period", "title": "Period"},
+          {
+            "field": "funds_per_person",
+            "title": "EU funds, € per person per year",
+            "format": ",.0f"
+          },
+          {
+            "field": "catch_up",
+            "title": "Catching up, points per year",
+            "format": "+.2f"
+          },
+          {
+            "field": "start_level",
+            "title": "GDP per head at start, % of EU-15",
+            "format": ".0f"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "background": null,
+    "font": "Public Sans, system-ui, sans-serif",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#5d6671",
+      "labelFontSize": 11,
+      "domainColor": "#c9c5bb",
+      "tickColor": "#c9c5bb"
+    },
+    "legend": {"labelColor": "#222222", "labelFontSize": 11}
+  }
+}
