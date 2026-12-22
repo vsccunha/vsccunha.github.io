@@ -121,7 +121,7 @@
           },
           "legend": {
             "title": "Countries",
-            "orient": "top/right",
+            "orient": "top",
             "direction": "horizontal",
             "labelLimit": 250
           }
