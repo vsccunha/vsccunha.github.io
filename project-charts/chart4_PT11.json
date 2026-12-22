@@ -1,0 +1,136 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Norte: catching up with the EU-15 in each funding period (bars, points per year); the stronger the colour, the more EU cohesion funds per person per year (2020 prices).",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 4,
+    "right": 4,
+    "top": 8,
+    "bottom": 4
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/chart5_points.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "funds_per_person": "number",
+        "catch_up": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "filter": "datum.region_id === 'PT11'"
+    },
+    {
+      "calculate": "replace(datum.period, '-', '–')",
+      "as": "period_label"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 2,
+        "color": "#0ea5e9"
+      },
+      "encoding": {
+        "x": {
+          "field": "period_label",
+          "type": "ordinal",
+          "sort": [
+            "1989–1993",
+            "1994–1999",
+            "2000–2006",
+            "2007–2013",
+            "2014–2020"
+          ],
+          "axis": {
+            "title": null,
+            "labelAngle": 0,
+            "labelFontSize": 9,
+            "labelExpr": "slice(datum.label, 2, 4) + '–' + slice(datum.label, 7, 9)"
+          }
+        },
+        "y": {
+          "field": "catch_up",
+          "type": "quantitative",
+          "scale": {
+            "zero": true,
+            "nice": true
+          },
+          "axis": {
+            "title": "Catching up, points/yr",
+            "titleFontSize": 9,
+            "titleFontWeight": 400,
+            "labelFontSize": 9,
+            "tickCount": 5,
+            "gridColor": "#e7e5e4",
+            "titleColor": "#5d6671"
+          }
+        },
+        "opacity": {
+          "field": "funds_per_person",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              800
+            ],
+            "range": [
+              0.35,
+              1
+            ],
+            "clamp": true
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "period_label",
+            "title": "Period"
+          },
+          {
+            "field": "catch_up",
+            "title": "Catching up, points per year",
+            "format": "+.2f"
+          },
+          {
+            "field": "funds_per_person",
+            "title": "EU funds, € per person per year (2020 prices)",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#111827",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "y": {
+          "datum": 0
+        }
+      }
+    }
+  ],
+  "config": {
+    "background": null,
+    "font": "Public Sans, system-ui, sans-serif",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#5d6671",
+      "domainColor": "#c9c5bb",
+      "tickColor": "#c9c5bb"
+    }
+  }
+}
