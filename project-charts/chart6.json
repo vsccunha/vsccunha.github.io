@@ -1,0 +1,331 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Employment rate, tertiary education and early leavers from education in Portugal's NUTS 2 regions, with Portugal and the EU average. Data: Eurostat.",
+  "width": "container",
+  "height": 400,
+  "autosize": {"type": "fit-x", "contains": "padding"},
+  "padding": {"left": 5, "top": 24, "right": 85, "bottom": 5},
+  "params": [
+    {
+      "name": "indicator",
+      "value": "Employment rate, ages 20-64 (%)",
+      "bind": {
+        "input": "select",
+        "options": [
+          "Employment rate, ages 20-64 (%)",
+          "Tertiary education, ages 25-64 (%)",
+          "Early leavers from education, ages 18-24 (%, lower is better)"
+        ],
+        "labels": [
+          "Employment rate (20–64)",
+          "Tertiary education (25–64)",
+          "Early leavers from education (18–24, lower is better)"
+        ],
+        "name": "Indicator: ",
+        "element": "#chart6-controls"
+      }
+    },
+    {
+      "name": "show_lisbon",
+      "value": false,
+      "bind": {
+        "input": "checkbox",
+        "name": "Lisbon",
+        "element": "#chart6-controls"
+      }
+    },
+    {
+      "name": "show_algarve",
+      "value": false,
+      "bind": {
+        "input": "checkbox",
+        "name": "Algarve",
+        "element": "#chart6-controls"
+      }
+    },
+    {
+      "name": "show_madeira",
+      "value": false,
+      "bind": {
+        "input": "checkbox",
+        "name": "Madeira",
+        "element": "#chart6-controls"
+      }
+    },
+    {
+      "name": "show_alentejo",
+      "value": false,
+      "bind": {
+        "input": "checkbox",
+        "name": "Alentejo",
+        "element": "#chart6-controls"
+      }
+    },
+    {
+      "name": "show_centro",
+      "value": false,
+      "bind": {
+        "input": "checkbox",
+        "name": "Centro",
+        "element": "#chart6-controls"
+      }
+    },
+    {
+      "name": "show_norte",
+      "value": false,
+      "bind": {
+        "input": "checkbox",
+        "name": "Norte",
+        "element": "#chart6-controls"
+      }
+    },
+    {
+      "name": "show_azores",
+      "value": false,
+      "bind": {
+        "input": "checkbox",
+        "name": "Azores",
+        "element": "#chart6-controls"
+      }
+    },
+    {
+      "name": "show_portugal",
+      "value": true,
+      "bind": {
+        "input": "checkbox",
+        "name": "Portugal",
+        "element": "#chart6-controls"
+      }
+    },
+    {
+      "name": "show_eu",
+      "value": true,
+      "bind": {
+        "input": "checkbox",
+        "name": "EU average",
+        "element": "#chart6-controls"
+      }
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "scale": {"nice": false, "zero": false, "domainMin": 1997.5},
+      "axis": {"format": "d", "title": null, "tickCount": 6, "grid": false}
+    }
+  },
+  "layer": [
+    {
+      "description": "EU-IMF financial assistance programme (bailout), 2011-2014",
+      "data": {"values": [{"start": 2011, "end": 2014, "label": "Bailout"}]},
+      "layer": [
+        {
+          "mark": {
+            "type": "rect",
+            "color": "#ece8e1",
+            "y": 0,
+            "y2": {"expr": "height"}
+          },
+          "encoding": {
+            "x": {"field": "start", "type": "quantitative"},
+            "x2": {"field": "end"}
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "y": -8,
+            "fontSize": 10,
+            "fontWeight": 600,
+            "color": "#5d6671",
+            "align": "center"
+          },
+          "transform": [
+            {"calculate": "(datum.start + datum.end) / 2", "as": "mid"}
+          ],
+          "encoding": {
+            "x": {"field": "mid", "type": "quantitative"},
+            "text": {"field": "label"}
+          }
+        }
+      ]
+    },
+    {
+      "description": "Milestones: euro (1999) and COVID-19 (2020)",
+      "data": {
+        "values": [
+          {"year": 1999, "label": "Joins euro"},
+          {"year": 2020, "label": "COVID-19"}
+        ]
+      },
+      "layer": [
+        {
+          "mark": {"type": "rule", "strokeDash": [2, 3], "color": "#5d6671"},
+          "encoding": {"x": {"field": "year", "type": "quantitative"}}
+        },
+        {
+          "mark": {
+            "type": "text",
+            "y": -8,
+            "fontSize": 10,
+            "fontWeight": 600,
+            "color": "#5d6671",
+            "align": "center"
+          },
+          "encoding": {
+            "x": {"field": "year", "type": "quantitative"},
+            "text": {"field": "label"}
+          }
+        }
+      ]
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/vsccunha/vsccunha.github.io/refs/heads/main/project-data/chart6_beyond_gdp.csv",
+        "format": {
+          "type": "csv",
+          "parse": {"year": "number", "value": "number"}
+        }
+      },
+      "transform": [
+        {"filter": "datum.indicator === indicator"},
+        {
+          "filter": "(datum.region_name === 'Lisbon' && show_lisbon) || (datum.region_name === 'Algarve' && show_algarve) || (datum.region_name === 'Madeira' && show_madeira) || (datum.region_name === 'Alentejo' && show_alentejo) || (datum.region_name === 'Centro' && show_centro) || (datum.region_name === 'Norte' && show_norte) || (datum.region_name === 'Azores' && show_azores) || (datum.region_name === 'Portugal' && show_portugal) || (datum.region_name === 'EU average' && show_eu)"
+        },
+        {
+          "calculate": "datum.region_id === 'EU' || datum.region_id === 'PT' ? 'reference' : 'region'",
+          "as": "kind"
+        }
+      ],
+      "encoding": {
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "scale": {"zero": false, "padding": 10},
+          "axis": {
+            "title": null,
+            "titleFontWeight": 400,
+            "titleColor": "#5d6671",
+            "gridColor": "#e0ddd3"
+          }
+        },
+        "color": {
+          "field": "region_name",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Lisbon",
+              "Algarve",
+              "Madeira",
+              "Alentejo",
+              "Centro",
+              "Norte",
+              "Azores",
+              "EU average",
+              "Portugal"
+            ],
+            "range": [
+              "#24527a",
+              "#e69f00",
+              "#cc79a7",
+              "#d55e00",
+              "#009e73",
+              "#56b4e9",
+              "#8c6d31",
+              "#222222",
+              "#8a8f96"
+            ]
+          },
+          "legend": null
+        }
+      },
+      "layer": [
+        {
+          "mark": {"type": "line", "strokeWidth": 2},
+          "encoding": {
+            "strokeDash": {
+              "field": "kind",
+              "type": "nominal",
+              "scale": {
+                "domain": ["region", "reference"],
+                "range": [[1, 0], [5, 4]]
+              },
+              "legend": null
+            },
+            "strokeWidth": {
+              "condition": {"test": "datum.region_id === 'EU'", "value": 2.5},
+              "value": 2
+            },
+            "opacity": {
+              "condition": {
+                "test": "!length(data('hover_store')) || indata('hover_store', 'region_name', datum.region_name)",
+                "value": 1
+              },
+              "value": 0.15
+            }
+          }
+        },
+        {
+          "params": [
+            {
+              "name": "hover",
+              "select": {
+                "type": "point",
+                "fields": ["region_name"],
+                "on": "pointerover",
+                "clear": "pointerout"
+              }
+            }
+          ],
+          "mark": {"type": "point", "size": 90, "opacity": 0},
+          "encoding": {
+            "tooltip": [
+              {"field": "region_name", "title": "Region"},
+              {"field": "year", "title": "Year", "format": "d"},
+              {"field": "value", "title": "Value", "format": ",.3~f"},
+              {"field": "source", "title": "Source"}
+            ]
+          }
+        },
+        {
+          "transform": [
+            {
+              "joinaggregate": [{"op": "max", "field": "year", "as": "last"}],
+              "groupby": ["region_name"]
+            },
+            {"filter": "datum.year === datum.last"}
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 6,
+            "fontSize": 11,
+            "fontWeight": 600
+          },
+          "encoding": {
+            "text": {"field": "region_name"},
+            "opacity": {
+              "condition": {
+                "test": "!length(data('hover_store')) || indata('hover_store', 'region_name', datum.region_name)",
+                "value": 1
+              },
+              "value": 0.15
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "config": {
+    "background": null,
+    "font": "Public Sans, system-ui, sans-serif",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#5d6671",
+      "labelFontSize": 11,
+      "domainColor": "#c9c5bb",
+      "tickColor": "#c9c5bb"
+    }
+  }
+}
