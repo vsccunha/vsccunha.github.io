@@ -236,7 +236,7 @@
           "type": "nominal",
           "scale": {
             "domain": ["Portugal", "Spain", "Greece", "Ireland"],
-            "range": ["#1e40af", "#f59e0b", "#f59e0b", "#ec4899"]
+            "range": ["#1e40af", "#f59e0b", "#059669", "#ec4899"]
           },
           "legend": null
         }
