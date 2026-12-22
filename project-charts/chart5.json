@@ -120,8 +120,8 @@
             "range": ["diamond", "circle"]
           },
           "legend": {
-            "title": null,
-            "orient": "top",
+            "title": "Countries",
+            "orient": "top/right",
             "direction": "horizontal",
             "labelLimit": 250
           }
