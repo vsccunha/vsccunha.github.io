@@ -1,0 +1,5 @@
+sample,model,n,coef_per_100eur,std_error,p_value,r_squared
+"Portugal, Spain and Greece",Simple,195,0.1,0.039,0.01,0.025
+"Portugal, Spain and Greece",With controls,195,-0.036,0.034,0.281,0.683
+Portugal only,Simple,35,0.005,0.073,0.941,0.0
+Portugal only,With controls,35,0.141,0.043,0.001,0.824
