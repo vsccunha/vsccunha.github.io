@@ -118,7 +118,7 @@
             "color": {
               "field": "value",
               "type": "quantitative",
-              "scale": {"scheme": "blues", "zero": true},
+              "scale": {"range": ["#dbeafe", "#1e3a8a"], "zero": true},
               "legend": {
                 "title": "€ per person per year (2020 prices)",
                 "orient": "bottom",
