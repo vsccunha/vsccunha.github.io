@@ -79,7 +79,14 @@
   .indicator-below { margin: .75rem 0 0 calc(150px + 1rem); font-size: .9rem; color: #5d6671; }
 .indicator-below .vega-bind-name { font-weight: 600; color: #222; margin-right: .4rem; }
 @media (max-width: 767px) { .indicator-below { margin-left: 0; } }
-  
+
+.funds-key { display: grid; grid-template-columns: auto 160px; grid-template-rows: auto auto; column-gap: .75rem; align-items: center; font-size: .85rem; color: #5d6671; margin-bottom: 1.5rem; }
+.funds-key > span:first-child { grid-row: span 2; }
+.funds-key-bar { height: 10px; border-radius: 2px; background: linear-gradient(to right, rgba(17, 24, 39, .25), #111827); }
+.funds-key > span:nth-child(3), .funds-key > span:nth-child(4) { grid-row: 2; font-size: .75rem; }
+.funds-key > span:nth-child(3) { grid-column: 2; justify-self: start; }
+.funds-key > span:nth-child(4) { grid-column: 2; justify-self: end; }
+    
   </style>
 </head>
 <body class="font-sans antialiased">
@@ -279,7 +286,12 @@
       <div class="relative z-10 mx-auto max-w-[1200px]">
         <div class="mb-12">
           <p class="mb-6 font-sans text-xs font-medium uppercase tracking-[0.3px] text-neutral-500" data-animate>Region by region</p>
-          <h2 class="max-w-[22ch] text-4xl font-normal leading-[1.1] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">[Your heading]</h2>
+          <h2 class="max-w-[22ch] text-4xl font-normal leading-[1.1] tracking-[-0.025em] md:text-5xl lg:text-[64px] lg:leading-[70px]" data-animate data-delay="1">Each region tells a slightly different version</h2>
+          <div class="funds-key">
+            <span>Colour strength: EU funds per person per year</span>
+            <span class="funds-key-bar"></span>
+            <span>less</span><span>more</span>
+          </div>
         </div>
         <div
           class="carousel -mr-[calc(50vw-50%)] snap-x snap-mandatory overflow-x-auto scroll-smooth pb-4 pr-4"
