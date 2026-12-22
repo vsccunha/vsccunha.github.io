@@ -22,7 +22,7 @@
           "Early leavers from education (18–24, lower is better)"
         ],
         "name": "Indicator: ",
-        "element": "#chart6-controls"
+        "element": "#chart6-indicator"
       }
     },
     {
