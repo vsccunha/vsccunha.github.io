@@ -102,6 +102,21 @@
           }
         },
         {
+      "description": "Bailout: EU-IMF financial assistance programme, 2011-2014",
+      "data": {"values": [{"start": 2011, "end": 2014, "label": "Bailout"}]},
+      "layer": [
+        {
+          "mark": {"type": "rect", "color": "#a8a29e", "opacity": 0.3, "y": 0, "y2": {"expr": "height"}},
+          "encoding": {"x": {"field": "start", "type": "quantitative"}, "x2": {"field": "end"}}
+        },
+        {
+          "transform": [{"calculate": "(datum.start + datum.end) / 2", "as": "mid"}],
+          "mark": {"type": "text", "y": -8, "fontSize": 10, "fontWeight": 600, "color": "#5d6671", "align": "center"},
+          "encoding": {"x": {"field": "mid", "type": "quantitative"}, "text": {"field": "label"}}
+        }
+      ]
+    },
+        {
           "mark": {
             "type": "text",
             "y": 10,
@@ -123,7 +138,8 @@
       "data": {
         "values": [
           {"year": 1986, "label": "Joins EU"},
-          {"year": 1999, "label": "Joins euro"}
+          {"year": 1999, "label": "Joins euro"},
+          {"year": 2004, "label": "EU enlarges"}
         ]
       },
       "layer": [
